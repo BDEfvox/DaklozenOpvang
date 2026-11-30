@@ -12,7 +12,7 @@
    "precision": "street",
    "q": "[\"lorentzplein\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Lorentzplein",
    "area_m2": 80,
@@ -272,7 +272,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -678,7 +678,7 @@
    "precision": "street",
    "q": "[\"dbuserf\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "D. Buserf",
    "area_m2": 61,
@@ -730,7 +730,7 @@
    "precision": "street",
    "q": "[\"tafelbergstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Tafelbergstraat",
    "area_m2": 204,
@@ -782,7 +782,7 @@
    "precision": "street",
    "q": "[\"fahrenheitstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Fahrenheitstraat",
    "area_m2": 89,
@@ -1252,7 +1252,7 @@
    "precision": "address",
    "q": "[\"arentjanszoonernststraat\",\"1089\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Arent Janszoon Ernststraat 1089",
    "area_m2": null,
@@ -1358,7 +1358,7 @@
    "precision": "address",
    "q": "[\"deperponcherstraat\",\"100b\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "De Perponcherstraat 100 B",
    "area_m2": null,
@@ -2147,7 +2147,7 @@
    "precision": "street",
    "q": "[\"amstel\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Amstel",
    "area_m2": 70,
@@ -3073,7 +3073,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -3132,7 +3132,7 @@
    "precision": "postcode",
    "q": "[\"vierambachtsstraat54c01\",\"\",\"3023ap\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Vierambachtsstraat 54C-01",
    "area_m2": 90,
@@ -3194,7 +3194,7 @@
    "precision": "address",
    "q": "[\"mathenesserdijk\",\"261\",\"3027bn\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Mathenesserdijk 261",
    "area_m2": 45,
@@ -3252,7 +3252,7 @@
    "precision": "address",
    "q": "[\"dekempenaerstraat\",\"4\",\"3038vr\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "De Kempenaerstraat 4",
    "area_m2": 54,
@@ -3351,6 +3351,63 @@
   ],
   "price_drop_from": null
  },
+ "kamernet:2421970": {
+  "best_tier": "great",
+  "evidence": {
+   "min_age": "Aantal huurders: Niet belangrijk · Leeftijd: 21 - 99 jaar · Geslacht: Niet belangrijk · Bezigheid: Iedereen welkom"
+  },
+  "first_seen": "2026-11-30T10:43:33Z",
+  "flags": [
+   "min_age:21",
+   "short_term",
+   "utilities_included"
+  ],
+  "geo": {
+   "lat": 51.87138469,
+   "lon": 4.48754647,
+   "precision": "address",
+   "q": "[\"schoonegge\",\"271\",\"3085cv\",\"rotterdam\"]"
+  },
+  "last_seen": "2026-11-30T10:43:33Z",
+  "listing": {
+   "address": "Schoonegge 271",
+   "area_m2": 70,
+   "available_from": "2027-01-01",
+   "available_until": "2027-06-30",
+   "bedrooms": 2,
+   "city": "rotterdam",
+   "description": "Gemeubileerd appartement (70 m²) met 2 slaapkamers\nIk verhuur tijdelijk mijn appartement vlakbij de Slinge in Rotterdam van januari t/m juni 2027.\nHet appartement is ongeveer 70 m² en beschikt over een ruime woonkamer, een grote en een kleinere slaapkamer en zowel een balkon aan de voor- als achterkant. Beneden is er bovendien een redelijk ruime berging.\nHet appartement wordt volledig gemeubileerd verhuurd, waardoor je er direct kunt intrekken.\nIk zoek iemand die voor deze periode een fijne tijdelijke woonplek zoekt en netjes met mijn woning en spullen omgaat.\nLet op: Inschrijven op dit adres is helaas niet mogelijk!\nInteresse? Stuur me gerust een berichtje!\nFurnished apartment (70 m²) with 2 bedrooms\nI'm temporarily renting out my apartment near Slinge metro station in Rotterdam, from January to June 2027.\nThe apartment is approximately 70 m² and features a spacious living room, one large and one smaller bedroom, and two balconies (front and back). There is also a fairly spacious storage room downstairs.\nThe apartment is fully furnished, so you can move in straight away.\nI'm looking for someone who needs a comfortable temporary place to stay during this period and will take good care of my apartment and belongings.\nPlease note: registration at this address is not possible!\nInterested? Feel free to send me a message!",
+   "extra": {
+    "deposit": 1250,
+    "site_facts": "Aantal huurders: Niet belangrijk · Leeftijd: 21 - 99 jaar · Geslacht: Niet belangrijk · Bezigheid: Iedereen welkom",
+    "site_min_age": 21,
+    "student_house": false
+   },
+   "furnished": "furnished",
+   "image_url": "https://resources.kamernet.nl/image/ed09908a-585a-4796-9173-6046cb400231/resize/422-225",
+   "postcode": "3085CV",
+   "posted_at": null,
+   "price_includes_utilities": true,
+   "price_total": 1250,
+   "property_type": "apartment",
+   "rooms": null,
+   "source": "kamernet",
+   "source_id": "2421970",
+   "title": "Appartement te huur: Schoonegge",
+   "uid": "kamernet:2421970",
+   "url": "https://kamernet.nl/huren/appartement-rotterdam/schoonegge/appartement-2421970"
+  },
+  "matches": [
+   {
+    "extra_pp": 0,
+    "persons": 2,
+    "price_pp": 625,
+    "search": "2 people",
+    "tier": "great"
+   }
+  ],
+  "price_drop_from": null
+ },
  "livresidential:karel-de-stouteplein-15-a-3082rm-rotterdam": {
   "best_tier": "great",
   "evidence": {
@@ -3368,7 +3425,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -3427,7 +3484,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -3486,7 +3543,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -3602,7 +3659,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -3712,7 +3769,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -3765,7 +3822,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -3824,7 +3881,7 @@
    "precision": "address",
    "q": "[\"rietdijk\",\"23\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Rietdijk 23",
    "area_m2": 103,
@@ -4351,7 +4408,7 @@
    "precision": "address",
    "q": "[\"laanvanwateringseveld\",\"644\",\"2548cm\",\"denhaag\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Laan van Wateringse Veld 644",
    "area_m2": 109,
@@ -4767,7 +4824,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"217\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 217",
    "area_m2": 53,
@@ -4884,7 +4941,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"61\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 61",
    "area_m2": 68,
@@ -4947,7 +5004,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"305\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 305",
    "area_m2": 53,
@@ -5006,7 +5063,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -5065,7 +5122,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -5244,7 +5301,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-11-30T10:33:38Z",
+  "last_seen": "2026-11-30T10:43:33Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
