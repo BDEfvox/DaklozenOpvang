@@ -272,7 +272,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"oudemansstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Oudemansstraat",
    "area_m2": 119,
@@ -834,7 +834,7 @@
    "precision": "street",
    "q": "[\"fahrenheitstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Fahrenheitstraat",
    "area_m2": 89,
@@ -1090,7 +1090,7 @@
    "precision": "street",
    "q": "[\"nunspeetlaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Nunspeetlaan",
    "area_m2": 116,
@@ -1460,7 +1460,7 @@
    "precision": "address",
    "q": "[\"arentjanszoonernststraat\",\"1089\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Arent Janszoon Ernststraat 1089",
    "area_m2": null,
@@ -1513,7 +1513,7 @@
    "precision": "address",
    "q": "[\"olgadehaasstraat\",\"277\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Olga De Haasstraat 277",
    "area_m2": 69,
@@ -1619,7 +1619,7 @@
    "precision": "address",
    "q": "[\"deperponcherstraat\",\"100b\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "De Perponcherstraat 100 B",
    "area_m2": null,
@@ -1982,7 +1982,7 @@
    "precision": "address",
    "q": "[\"bennekomstraat\",\"36\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Bennekomstraat 36",
    "area_m2": 67,
@@ -2461,7 +2461,7 @@
    "precision": "street",
    "q": "[\"amstel\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Amstel",
    "area_m2": 70,
@@ -2633,7 +2633,7 @@
    "precision": "address",
    "q": "[\"rontgenweg\",\"80\",\"2624be\",\"delft\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Rontgenweg 80",
    "area_m2": 78,
@@ -2804,7 +2804,7 @@
    "precision": "address",
    "q": "[\"louispregerkade\",\"256\",\"3071az\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Louis Pregerkade 256",
    "area_m2": 82,
@@ -3559,7 +3559,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -3680,7 +3680,7 @@
    "precision": "address",
    "q": "[\"mathenesserdijk\",\"261\",\"3027bn\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Mathenesserdijk 261",
    "area_m2": 45,
@@ -3738,7 +3738,7 @@
    "precision": "address",
    "q": "[\"dekempenaerstraat\",\"4\",\"3038vr\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "De Kempenaerstraat 4",
    "area_m2": 54,
@@ -3854,7 +3854,7 @@
    "precision": "address",
    "q": "[\"schoonegge\",\"271\",\"3085cv\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Schoonegge 271",
    "area_m2": 70,
@@ -3913,7 +3913,7 @@
    "precision": "address",
    "q": "[\"vierheemskinderenstraat\",\"41\",\"1055ll\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Vier Heemskinderenstraat 41",
    "area_m2": 60,
@@ -3970,7 +3970,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -4029,7 +4029,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -4088,7 +4088,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -4207,7 +4207,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -4317,7 +4317,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -4370,7 +4370,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -4429,7 +4429,7 @@
    "precision": "address",
    "q": "[\"rietdijk\",\"23\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Rietdijk 23",
    "area_m2": 103,
@@ -4575,6 +4575,65 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 663,
+    "search": "2 people",
+    "tier": "great"
+   }
+  ],
+  "price_drop_from": null
+ },
+ "vbtverhuur:amsterdam-pierre-lallementstraat-638": {
+  "best_tier": "great",
+  "evidence": {
+   "income_requirement": "Inkomensnormen en inschrijfdocumentatie",
+   "service_costs": "Servicekosten: € 50,- (listed next to the rent)"
+  },
+  "first_seen": "2026-12-01T21:26:19Z",
+  "flags": [
+   "income_requirement",
+   "service_costs:50"
+  ],
+  "geo": {
+   "lat": 52.34923892,
+   "lon": 4.92250148,
+   "precision": "address",
+   "q": "[\"pierrelallementstraat\",\"638\",\"1097jr\",\"amsterdam\"]"
+  },
+  "last_seen": "2026-12-01T21:26:19Z",
+  "listing": {
+   "address": "Pierre Lallementstraat 638",
+   "area_m2": 68,
+   "available_from": "2027-01-01",
+   "available_until": null,
+   "bedrooms": 2,
+   "city": "amsterdam",
+   "description": "Modern en comfortabel wonen in het populaire nieuwbouwproject Het Baken!\nIn dit verzorgde 3-kamerappartement geniet je van een lichte woonkamer met open keuken, twee praktisch ingedeelde slaapkamers en een nette badkamer. Dankzij de grote raampartijen stroomt het daglicht rijkelijk naar binnen, wat zorgt voor een ruimtelijke en aangename sfeer.\nDe woonkamer vormt het hart van de woning en biedt volop ruimte voor een gezellige zit- en eethoek. De open keuken sluit hier naadloos op aan en creëert een prettige leefomgeving. Daarnaast beschik je over twee slaapkamers van circa 15 m² en 9 m², ideaal als hoofdslaapkamer, thuiswerkplek of logeerkamer.\nEen bijzonder pluspunt is de loggia van circa 5 m². Hier kun je beschut genieten van een kop koffie of een ontspannen moment in de buitenlucht. Ook biedt de woning voldoende bergruimte en een praktische indeling die bijdraagt aan optimaal wooncomfort.\nDe woning ligt in een levendige en goed bereikbare omgeving in Amsterdam. Diverse winkels, voorzieningen, openbaar vervoer en uitvalswegen bevinden zich op korte afstand. Hier woon je comfortabel, met alle voordelen van de stad binnen handbereik.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**\nVanwege de drukte rondom de feestdagen kan de daadwerkelijke ingangsdatum afwijken.",
+   "extra": {
+    "min_stay_months": 12,
+    "reactions": 0,
+    "service_costs": 50,
+    "service_costs_note": "Servicekosten: € 50,- (listed next to the rent)",
+    "service_costs_on_top": true,
+    "status": "beschikbaar"
+   },
+   "furnished": null,
+   "image_url": "https://vbtverhuurmakelaars.nl/images/16dc81-w300-s-fwj/pierre-lallementstraat-638",
+   "postcode": "1097JR",
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1263,
+   "property_type": "apartment",
+   "rooms": 3,
+   "source": "vbtverhuur",
+   "source_id": "amsterdam-pierre-lallementstraat-638",
+   "title": "Appartement Pierre Lallementstraat 638, Amsterdam",
+   "uid": "vbtverhuur:amsterdam-pierre-lallementstraat-638",
+   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-pierre-lallementstraat-638"
+  },
+  "matches": [
+   {
+    "extra_pp": 25,
+    "persons": 2,
+    "price_pp": 632,
     "search": "2 people",
     "tier": "great"
    }
@@ -5372,7 +5431,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"217\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 217",
    "area_m2": 53,
@@ -5489,7 +5548,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"61\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 61",
    "area_m2": 68,
@@ -5611,7 +5670,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -5670,7 +5729,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -5849,7 +5908,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-01T21:15:09Z",
+  "last_seen": "2026-12-01T21:26:19Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
