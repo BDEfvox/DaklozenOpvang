@@ -272,7 +272,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"oudemansstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Oudemansstraat",
    "area_m2": 119,
@@ -834,7 +834,7 @@
    "precision": "street",
    "q": "[\"fahrenheitstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Fahrenheitstraat",
    "area_m2": 89,
@@ -1090,7 +1090,7 @@
    "precision": "street",
    "q": "[\"nunspeetlaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Nunspeetlaan",
    "area_m2": 116,
@@ -1248,7 +1248,7 @@
    "precision": "address",
    "q": "[\"schipholweg\",\"386\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Schipholweg 386",
    "area_m2": 82,
@@ -1513,7 +1513,7 @@
    "precision": "address",
    "q": "[\"arentjanszoonernststraat\",\"1089\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Arent Janszoon Ernststraat 1089",
    "area_m2": null,
@@ -1566,7 +1566,7 @@
    "precision": "address",
    "q": "[\"olgadehaasstraat\",\"277\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Olga De Haasstraat 277",
    "area_m2": 69,
@@ -1619,7 +1619,7 @@
    "precision": "address",
    "q": "[\"albatrospad\",\"118\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Albatrospad 118",
    "area_m2": null,
@@ -2088,7 +2088,7 @@
    "precision": "address",
    "q": "[\"bennekomstraat\",\"36\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Bennekomstraat 36",
    "area_m2": 67,
@@ -2141,7 +2141,7 @@
    "precision": "address",
    "q": "[\"oudemansstraat\",\"341\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Oudemansstraat 341",
    "area_m2": 73,
@@ -2334,6 +2334,59 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 510,
+    "search": "2 people",
+    "tier": "great"
+   }
+  ],
+  "price_drop_from": null
+ },
+ "email_alerts:pararius-3230203c": {
+  "best_tier": "great",
+  "evidence": {},
+  "first_seen": "2026-12-02T09:14:58Z",
+  "flags": [
+   "bedrooms_unconfirmed"
+  ],
+  "geo": {
+   "lat": 52.06522047,
+   "lon": 4.28631801,
+   "precision": "street",
+   "q": "[\"nunspeetlaan\",\"\",\"\",\"denhaag\"]"
+  },
+  "last_seen": "2026-12-02T09:14:58Z",
+  "listing": {
+   "address": "Nunspeetlaan",
+   "area_m2": 72,
+   "available_from": null,
+   "available_until": null,
+   "bedrooms": null,
+   "city": "den-haag",
+   "description": null,
+   "extra": {
+    "private_text": true,
+    "site": "pararius",
+    "site_prefiltered": true,
+    "via": "Pararius"
+   },
+   "furnished": null,
+   "image_url": null,
+   "postcode": null,
+   "posted_at": "2026-12-02T09:07:59Z",
+   "price_includes_utilities": null,
+   "price_total": 1343,
+   "property_type": null,
+   "rooms": 4,
+   "source": "email_alerts",
+   "source_id": "pararius-3230203c",
+   "title": "Pararius: Nunspeetlaan",
+   "uid": "email_alerts:pararius-3230203c",
+   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/3230203c/nunspeetlaan"
+  },
+  "matches": [
+   {
+    "extra_pp": 0,
+    "persons": 2,
+    "price_pp": 672,
     "search": "2 people",
     "tier": "great"
    }
@@ -2620,7 +2673,7 @@
    "precision": "street",
    "q": "[\"amstel\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Amstel",
    "area_m2": 70,
@@ -2792,7 +2845,7 @@
    "precision": "address",
    "q": "[\"rontgenweg\",\"80\",\"2624be\",\"delft\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Rontgenweg 80",
    "area_m2": 78,
@@ -2963,7 +3016,7 @@
    "precision": "address",
    "q": "[\"louispregerkade\",\"256\",\"3071az\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Louis Pregerkade 256",
    "area_m2": 82,
@@ -3718,7 +3771,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -3777,7 +3830,7 @@
    "precision": "postcode",
    "q": "[\"vierambachtsstraat54c01\",\"\",\"3023ap\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Vierambachtsstraat 54C-01",
    "area_m2": 90,
@@ -3839,7 +3892,7 @@
    "precision": "address",
    "q": "[\"mathenesserdijk\",\"261\",\"3027bn\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Mathenesserdijk 261",
    "area_m2": 45,
@@ -3897,7 +3950,7 @@
    "precision": "address",
    "q": "[\"dekempenaerstraat\",\"4\",\"3038vr\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "De Kempenaerstraat 4",
    "area_m2": 54,
@@ -4013,7 +4066,7 @@
    "precision": "address",
    "q": "[\"schoonegge\",\"271\",\"3085cv\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Schoonegge 271",
    "area_m2": 70,
@@ -4072,7 +4125,7 @@
    "precision": "address",
    "q": "[\"vierheemskinderenstraat\",\"41\",\"1055ll\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Vier Heemskinderenstraat 41",
    "area_m2": 60,
@@ -4134,7 +4187,7 @@
    "precision": "street",
    "q": "[\"hugodegrootplein\",\"34\",\"1052kv\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Hugo de Grootplein 34",
    "area_m2": 55,
@@ -4192,7 +4245,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -4251,7 +4304,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -4310,7 +4363,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -4429,7 +4482,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -4539,7 +4592,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -4592,7 +4645,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -4651,7 +4704,7 @@
    "precision": "address",
    "q": "[\"rietdijk\",\"23\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Rietdijk 23",
    "area_m2": 103,
@@ -4820,7 +4873,7 @@
    "precision": "address",
    "q": "[\"pierrelallementstraat\",\"638\",\"1097jr\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Pierre Lallementstraat 638",
    "area_m2": 68,
@@ -4831,7 +4884,7 @@
    "description": "Modern en comfortabel wonen in het populaire nieuwbouwproject Het Baken!\nIn dit verzorgde 3-kamerappartement geniet je van een lichte woonkamer met open keuken, twee praktisch ingedeelde slaapkamers en een nette badkamer. Dankzij de grote raampartijen stroomt het daglicht rijkelijk naar binnen, wat zorgt voor een ruimtelijke en aangename sfeer.\nDe woonkamer vormt het hart van de woning en biedt volop ruimte voor een gezellige zit- en eethoek. De open keuken sluit hier naadloos op aan en creëert een prettige leefomgeving. Daarnaast beschik je over twee slaapkamers van circa 15 m² en 9 m², ideaal als hoofdslaapkamer, thuiswerkplek of logeerkamer.\nEen bijzonder pluspunt is de loggia van circa 5 m². Hier kun je beschut genieten van een kop koffie of een ontspannen moment in de buitenlucht. Ook biedt de woning voldoende bergruimte en een praktische indeling die bijdraagt aan optimaal wooncomfort.\nDe woning ligt in een levendige en goed bereikbare omgeving in Amsterdam. Diverse winkels, voorzieningen, openbaar vervoer en uitvalswegen bevinden zich op korte afstand. Hier woon je comfortabel, met alle voordelen van de stad binnen handbereik.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst moge",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 149,
+    "reactions": 162,
     "service_costs": 50,
     "service_costs_note": "Servicekosten: € 50,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -5590,7 +5643,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"135\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 135",
    "area_m2": 63,
@@ -5653,7 +5706,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"217\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 217",
    "area_m2": 53,
@@ -5770,7 +5823,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"61\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 61",
    "area_m2": 68,
@@ -5892,7 +5945,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -5951,7 +6004,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -6130,7 +6183,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-02T09:00:32Z",
+  "last_seen": "2026-12-02T09:14:58Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
