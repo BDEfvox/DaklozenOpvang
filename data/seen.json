@@ -12,7 +12,7 @@
   "first_seen": "2026-12-07T11:12:28Z",
   "fp": "raoulwallenbergstraat|amsterdam|2350",
   "last_price": 2350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -30,7 +30,7 @@
   "first_seen": "2026-11-20T11:13:56Z",
   "fp": "topaaslaan|leiden|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -39,7 +39,7 @@
   "first_seen": "2026-12-03T09:34:46Z",
   "fp": "brabantseturfmarkt|delft|1936",
   "last_price": 1936,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -48,7 +48,7 @@
   "first_seen": "2026-12-04T18:06:55Z",
   "fp": "buitenbassinweg|rotterdam|1850",
   "last_price": 1850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -165,7 +165,7 @@
   "first_seen": "2026-11-19T11:08:18Z",
   "fp": "mariusmeijboomstraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -174,7 +174,7 @@
   "first_seen": "2026-11-19T12:08:27Z",
   "fp": "nidasenffstraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -183,7 +183,7 @@
   "first_seen": "2026-11-19T12:08:27Z",
   "fp": "nidasenffstraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -192,7 +192,7 @@
   "first_seen": "2026-11-20T11:34:32Z",
   "fp": "schaarbeekstraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -201,7 +201,7 @@
   "first_seen": "2026-11-20T17:37:18Z",
   "fp": "archimedesweg|amsterdam|3750",
   "last_price": 3750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -219,7 +219,7 @@
   "first_seen": "2026-12-03T10:36:41Z",
   "fp": "rokin|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "123wonen"
@@ -282,7 +282,7 @@
   "first_seen": "2026-12-07T15:32:49Z",
   "fp": "afokkerweg|leiden|100",
   "last_price": 100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -326,7 +326,7 @@
   "first_seen": "2026-11-26T18:07:11Z",
   "fp": "nschoolstraat|den-haag|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -380,7 +380,7 @@
   "first_seen": "2026-12-07T15:01:44Z",
   "fp": "regentesselaan|den-haag|657",
   "last_price": 657,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -416,7 +416,7 @@
   "first_seen": "2026-12-01T11:12:19Z",
   "fp": "beeklaan|den-haag|879",
   "last_price": 879,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -425,7 +425,7 @@
   "first_seen": "2026-11-30T15:00:07Z",
   "fp": "obrechtstraat|den-haag|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -443,7 +443,7 @@
   "first_seen": "2026-12-01T11:12:19Z",
   "fp": "valkenboslaan|den-haag|685",
   "last_price": 685,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -506,7 +506,7 @@
   "first_seen": "2026-11-30T15:00:07Z",
   "fp": "weimarstraat|den-haag|843",
   "last_price": 843,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -557,7 +557,7 @@
  "directwonen:509242": {
   "first_seen": "2026-12-04T08:46:25Z",
   "last_price": 2350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -575,7 +575,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "noordeinde|leiden|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -609,7 +609,7 @@
   "first_seen": "2026-12-03T10:47:15Z",
   "fp": "hoogstraat|rotterdam|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -618,7 +618,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|809",
   "last_price": 809,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -750,7 +750,7 @@
   "first_seen": "2026-12-07T18:10:32Z",
   "fp": "groenendaal|rotterdam|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -759,7 +759,7 @@
   "first_seen": "2026-11-26T16:15:31Z",
   "fp": "haarlemmerstraat|leiden|2245",
   "last_price": 2245,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -786,7 +786,7 @@
   "first_seen": "2026-12-03T10:57:13Z",
   "fp": "miltonstraat|rotterdam|550",
   "last_price": 550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -840,7 +840,7 @@
   "first_seen": "2026-12-04T15:12:59Z",
   "fp": "mercuriusweg|delft|1650",
   "last_price": 1650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -864,7 +864,7 @@
   "first_seen": "2026-12-04T12:54:27Z",
   "fp": "hazesprong|rotterdam|1200",
   "last_price": 1200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -899,7 +899,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "bachstraat|leiden|1445",
   "last_price": 1445,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -919,7 +919,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "odelft|delft|950",
   "last_price": 950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -937,7 +937,7 @@
   "first_seen": "2026-12-04T16:03:48Z",
   "fp": "cargadoorskade|rotterdam|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -955,7 +955,7 @@
   "first_seen": "2026-12-04T15:02:01Z",
   "fp": "fhendriklaan|den-haag|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -979,7 +979,7 @@
   "first_seen": "2026-12-01T11:12:19Z",
   "fp": "oudemansstraat|den-haag|1501",
   "last_price": 1501,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -990,7 +990,7 @@
   "first_seen": "2026-12-02T06:59:25Z",
   "fp": "weimarstraat|den-haag|470",
   "last_price": 470,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1026,7 +1026,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1825",
   "last_price": 1825,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1035,7 +1035,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1143,7 +1143,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "koornmarkt|delft|825",
   "last_price": 825,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1161,7 +1161,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "odelft|delft|1295",
   "last_price": 1295,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1197,7 +1197,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "koornmarkt|delft|3250",
   "last_price": 3250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1206,7 +1206,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "koornmarkt|delft|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1287,7 +1287,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1036",
   "last_price": 1036,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1304,7 +1304,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1180",
   "last_price": 1180,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1322,7 +1322,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1180",
   "last_price": 1180,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1331,7 +1331,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1180",
   "last_price": 1180,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1380,7 +1380,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "sumatrastraat|leiden|1024",
   "last_price": 1024,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1515,7 +1515,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mercuriuspad|delft|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1690,7 +1690,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "lmeitnerhof|leiden|1776",
   "last_price": 1776,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1816,7 +1816,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "lammermarkt|leiden|1000",
   "last_price": 1000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1879,7 +1879,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "houttuinen|delft|2150",
   "last_price": 2150,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1913,7 +1913,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "volmolengracht|leiden|2350",
   "last_price": 2350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1922,7 +1922,7 @@
   "first_seen": "2026-11-10T16:09:15Z",
   "fp": "rijnstraat|leiden|1155",
   "last_price": 1155,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1940,7 +1940,7 @@
   "first_seen": "2026-11-10T16:09:15Z",
   "fp": "vestestraat|leiden|781",
   "last_price": 781,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1949,7 +1949,7 @@
   "first_seen": "2026-11-10T16:09:15Z",
   "fp": "vestestraat|leiden|803",
   "last_price": 803,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -1958,7 +1958,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "binnenwatersloot|delft|1181",
   "last_price": 1181,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2012,7 +2012,7 @@
   "first_seen": "2026-11-11T13:59:12Z",
   "fp": "mruthplaats|leiden|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2021,7 +2021,7 @@
   "first_seen": "2026-11-11T13:59:12Z",
   "fp": "hogewoerd|leiden|1385",
   "last_price": 1385,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2030,7 +2030,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1051",
   "last_price": 1051,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2169,7 +2169,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mnijhofflaan|delft|1066",
   "last_price": 1066,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2219,7 +2219,7 @@
   "first_seen": "2026-11-13T11:00:02Z",
   "fp": "calandkade|den-haag|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2422,7 +2422,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "oostblok|delft|1365",
   "last_price": 1365,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2642,7 +2642,7 @@
   "first_seen": "2026-11-17T15:29:03Z",
   "fp": "herensingel|leiden|1750",
   "last_price": 1750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2769,7 +2769,7 @@
   "first_seen": "2026-11-17T19:39:08Z",
   "fp": "dbuserf|den-haag|1108",
   "last_price": 1108,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -2860,7 +2860,7 @@
   "first_seen": "2026-11-19T10:17:51Z",
   "fp": "soembastraat|leiden|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -2869,7 +2869,7 @@
   "first_seen": "2026-11-19T10:17:51Z",
   "fp": "herengracht|leiden|3575",
   "last_price": 3575,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3150,7 +3150,7 @@
   "first_seen": "2026-11-21T15:50:34Z",
   "fp": "middelweg|leiden|888",
   "last_price": 888,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3258,7 +3258,7 @@
   "first_seen": "2026-11-23T16:14:26Z",
   "fp": "zonneveldstraat|leiden|1400",
   "last_price": 1400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3267,7 +3267,7 @@
   "first_seen": "2026-11-23T16:25:33Z",
   "fp": "hrijndijk|leiden|2625",
   "last_price": 2625,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3321,7 +3321,7 @@
   "first_seen": "2026-11-24T15:10:08Z",
   "fp": "rapenburg|leiden|1100",
   "last_price": 1100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3429,7 +3429,7 @@
   "first_seen": "2026-11-25T11:13:03Z",
   "fp": "rapenburg|leiden|2350",
   "last_price": 2350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3564,7 +3564,7 @@
   "first_seen": "2026-11-25T16:27:50Z",
   "fp": "vboecopkade|den-haag|990",
   "last_price": 990,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3591,7 +3591,7 @@
   "first_seen": "2026-11-26T11:34:34Z",
   "fp": "haarlemmerstraat|leiden|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3681,7 +3681,7 @@
   "first_seen": "2026-11-26T18:48:02Z",
   "fp": "pkrugerlaan|den-haag|850",
   "last_price": 850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3735,7 +3735,7 @@
   "first_seen": "2026-11-27T15:48:09Z",
   "fp": "hogewoerd|leiden|1733",
   "last_price": 1733,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3771,7 +3771,7 @@
   "first_seen": "2026-11-28T11:38:30Z",
   "fp": "1lulofsdwarsstraat|den-haag|780",
   "last_price": 780,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3780,7 +3780,7 @@
   "first_seen": "2026-11-28T11:38:30Z",
   "fp": "hammarbystraat|amsterdam|880",
   "last_price": 880,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3789,7 +3789,7 @@
   "first_seen": "2026-11-28T11:48:34Z",
   "fp": "torenstraat|den-haag|3695",
   "last_price": 3695,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3798,7 +3798,7 @@
   "first_seen": "2026-11-28T11:38:30Z",
   "fp": "muzenplein|den-haag|2595",
   "last_price": 2595,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3807,7 +3807,7 @@
   "first_seen": "2026-11-30T10:23:25Z",
   "fp": "gibraltarstraat|amsterdam|2975",
   "last_price": 2975,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3816,7 +3816,7 @@
   "first_seen": "2026-11-30T10:23:25Z",
   "fp": "fzieglerstraat|amsterdam|2450",
   "last_price": 2450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3825,7 +3825,7 @@
   "first_seen": "2026-11-30T16:12:13Z",
   "fp": "maustriastraat|amsterdam|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3834,7 +3834,7 @@
   "first_seen": "2026-11-30T10:23:25Z",
   "fp": "maustriastraat|amsterdam|2100",
   "last_price": 2100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3843,7 +3843,7 @@
   "first_seen": "2026-11-30T10:23:25Z",
   "fp": "phendrikkade|amsterdam|3200",
   "last_price": 3200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3904,7 +3904,7 @@
   "first_seen": "2026-11-30T14:49:59Z",
   "fp": "oudeijselstraat|amsterdam|2395",
   "last_price": 2395,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3913,7 +3913,7 @@
   "first_seen": "2026-11-30T15:00:07Z",
   "fp": "drebbelstraat|den-haag|672",
   "last_price": 672,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3922,7 +3922,7 @@
   "first_seen": "2026-11-30T15:10:58Z",
   "fp": "eikstraat|den-haag|912",
   "last_price": 912,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3958,7 +3958,7 @@
   "first_seen": "2026-11-30T16:12:13Z",
   "fp": "ohmstraat|den-haag|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -3976,7 +3976,7 @@
   "first_seen": "2026-12-01T10:40:58Z",
   "fp": "newtonstraat|den-haag|3200",
   "last_price": 3200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4028,7 +4028,7 @@
   "first_seen": "2026-12-01T11:53:37Z",
   "fp": "nunspeetlaan|den-haag|1343",
   "last_price": 1343,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4039,7 +4039,7 @@
   "first_seen": "2026-12-01T12:14:46Z",
   "fp": "pascalstraat|amsterdam|2995",
   "last_price": 2995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4048,7 +4048,7 @@
   "first_seen": "2026-12-01T12:14:46Z",
   "fp": "jvlennepkade|amsterdam|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4057,7 +4057,7 @@
   "first_seen": "2026-12-01T12:45:25Z",
   "fp": "uiterwaardenstraat|amsterdam|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4066,7 +4066,7 @@
   "first_seen": "2026-12-01T12:14:46Z",
   "fp": "amstelkade|amsterdam|2900",
   "last_price": 2900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4075,7 +4075,7 @@
   "first_seen": "2026-12-01T12:04:14Z",
   "fp": "copernicusstraat|amsterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4084,7 +4084,7 @@
   "first_seen": "2026-12-01T11:43:13Z",
   "fp": "spuistraat|amsterdam|2050",
   "last_price": 2050,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4102,7 +4102,7 @@
   "first_seen": "2026-12-01T12:45:25Z",
   "fp": "mnijhofflaan|delft|1214",
   "last_price": 1214,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4120,7 +4120,7 @@
   "first_seen": "2026-12-01T20:53:57Z",
   "fp": "osdorpplein|amsterdam|2100",
   "last_price": 2100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4129,7 +4129,7 @@
   "first_seen": "2026-12-01T20:53:57Z",
   "fp": "brouwersgracht|amsterdam|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4138,7 +4138,7 @@
   "first_seen": "2026-12-01T20:53:57Z",
   "fp": "stadionkade|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4156,7 +4156,7 @@
   "first_seen": "2026-12-01T20:53:57Z",
   "fp": "haarlemmerstraat|leiden|746",
   "last_price": 746,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4192,7 +4192,7 @@
   "first_seen": "2026-12-02T12:49:02Z",
   "fp": "hstolleplantsoen|amsterdam|4495",
   "last_price": 4495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4219,7 +4219,7 @@
   "first_seen": "2026-12-02T16:04:28Z",
   "fp": "mvgeffenstraat|amsterdam|3195",
   "last_price": 3195,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4228,7 +4228,7 @@
   "first_seen": "2026-12-02T16:45:58Z",
   "fp": "boompjes|rotterdam|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4281,7 +4281,7 @@
   "first_seen": "2026-12-02T16:45:58Z",
   "fp": "kruiskade|rotterdam|2125",
   "last_price": 2125,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4290,7 +4290,7 @@
   "first_seen": "2026-12-02T16:45:58Z",
   "fp": "boezemsingel|rotterdam|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4299,7 +4299,7 @@
   "first_seen": "2026-12-02T17:06:05Z",
   "fp": "haspelsstraat|amsterdam|2100",
   "last_price": 2100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4308,7 +4308,7 @@
   "first_seen": "2026-12-03T09:24:09Z",
   "fp": "rapenburg|leiden|1575",
   "last_price": 1575,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4335,7 +4335,7 @@
   "first_seen": "2026-12-03T09:24:09Z",
   "fp": "ablamansingel|amsterdam|2100",
   "last_price": 2100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4344,7 +4344,7 @@
   "first_seen": "2026-12-03T10:16:33Z",
   "fp": "bturfmarkt|delft|1936",
   "last_price": 1936,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4353,7 +4353,7 @@
   "first_seen": "2026-12-03T10:57:13Z",
   "fp": "koningsplein|amsterdam|3775",
   "last_price": 3775,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4362,7 +4362,7 @@
   "first_seen": "2026-12-03T12:10:00Z",
   "fp": "rapenburg|leiden|1575",
   "last_price": 1575,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4386,7 +4386,7 @@
   "first_seen": "2026-12-03T13:57:56Z",
   "fp": "boezemsingel|rotterdam|1542",
   "last_price": 1542,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4397,7 +4397,7 @@
   "first_seen": "2026-12-03T14:43:55Z",
   "fp": "ankerstraat|den-haag|1223",
   "last_price": 1223,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4406,7 +4406,7 @@
   "first_seen": "2026-12-04T08:05:46Z",
   "fp": "jobrechtstraat|amsterdam|2850",
   "last_price": 2850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4415,7 +4415,7 @@
   "first_seen": "2026-12-04T08:05:46Z",
   "fp": "krugerstraat|amsterdam|2850",
   "last_price": 2850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4439,7 +4439,7 @@
   "first_seen": "2026-12-04T11:00:44Z",
   "fp": "schiedamseweg|rotterdam|1127",
   "last_price": 1127,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4450,7 +4450,7 @@
   "first_seen": "2026-12-04T11:00:44Z",
   "fp": "azaleastraat|rotterdam|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4459,7 +4459,7 @@
   "first_seen": "2026-12-04T11:12:22Z",
   "fp": "havenkade|den-haag|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4468,7 +4468,7 @@
   "first_seen": "2026-12-04T12:54:27Z",
   "fp": "hazesprong|rotterdam|995",
   "last_price": 995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4493,7 +4493,7 @@
   "first_seen": "2026-12-04T15:12:59Z",
   "fp": "wolweversgaarde|den-haag|1395",
   "last_price": 1395,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4519,7 +4519,7 @@
   "first_seen": "2026-12-04T15:33:24Z",
   "fp": "dheemstraat|den-haag|1396",
   "last_price": 1396,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4530,7 +4530,7 @@
   "first_seen": "2026-12-04T15:33:24Z",
   "fp": "avddoeslaan|rotterdam|740",
   "last_price": 740,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4539,7 +4539,7 @@
   "first_seen": "2026-12-04T15:53:44Z",
   "fp": "phendrikkade|amsterdam|3000",
   "last_price": 3000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4548,7 +4548,7 @@
   "first_seen": "2026-12-05T11:52:33Z",
   "fp": "buitenbassinweg|rotterdam|1850",
   "last_price": 1850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4557,7 +4557,7 @@
   "first_seen": "2026-12-05T11:42:32Z",
   "fp": "colenbranderstraat|leiden|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4566,7 +4566,7 @@
   "first_seen": "2026-12-05T11:42:32Z",
   "fp": "bergweg|rotterdam|2850",
   "last_price": 2850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4575,7 +4575,7 @@
   "first_seen": "2026-12-05T11:52:33Z",
   "fp": "stroveer|rotterdam|2700",
   "last_price": 2700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4584,7 +4584,7 @@
   "first_seen": "2026-12-06T10:44:35Z",
   "fp": "seranggracht|amsterdam|2750",
   "last_price": 2750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4593,7 +4593,7 @@
   "first_seen": "2026-12-06T10:44:35Z",
   "fp": "watteaustraat|amsterdam|4000",
   "last_price": 4000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4616,7 +4616,7 @@
   "first_seen": "2026-12-07T12:56:52Z",
   "fp": "stuyvesantstraat|den-haag|1100",
   "last_price": 1100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4627,7 +4627,7 @@
   "first_seen": "2026-12-07T12:56:52Z",
   "fp": "bovenstraat|rotterdam|656",
   "last_price": 656,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4636,7 +4636,7 @@
   "first_seen": "2026-12-07T12:56:52Z",
   "fp": "cdvrieselaan|rotterdam|859",
   "last_price": 859,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4645,7 +4645,7 @@
   "first_seen": "2026-12-07T12:56:52Z",
   "fp": "cdvrieselaan|rotterdam|780",
   "last_price": 780,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4670,7 +4670,7 @@
   "first_seen": "2026-12-07T12:56:52Z",
   "fp": "zuidplein|rotterdam|1350",
   "last_price": 1350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -4681,7 +4681,7 @@
   "first_seen": "2026-12-07T14:31:07Z",
   "fp": "gdeynootweg|den-haag|2675",
   "last_price": 2675,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4690,7 +4690,7 @@
   "first_seen": "2026-12-07T14:31:07Z",
   "fp": "rwallenbergstraat|amsterdam|2350",
   "last_price": 2350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4699,7 +4699,7 @@
   "first_seen": "2026-12-07T17:18:28Z",
   "fp": "conradstraat|amsterdam|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4708,7 +4708,7 @@
   "first_seen": "2026-12-07T17:18:28Z",
   "fp": "sgravendijkwal|rotterdam|2750",
   "last_price": 2750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4717,7 +4717,7 @@
   "first_seen": "2026-12-07T17:07:14Z",
   "fp": "capadosestraat|den-haag|366",
   "last_price": 366,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4726,7 +4726,7 @@
   "first_seen": "2026-12-07T17:07:14Z",
   "fp": "lambertusstraat|rotterdam|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4735,7 +4735,7 @@
   "first_seen": "2026-12-07T17:07:14Z",
   "fp": "adamshofstraat|rotterdam|1775",
   "last_price": 1775,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4744,7 +4744,7 @@
   "first_seen": "2026-12-07T17:07:14Z",
   "fp": "sikkelstraat|rotterdam|1850",
   "last_price": 1850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4753,7 +4753,7 @@
   "first_seen": "2026-12-07T17:18:28Z",
   "fp": "formosastraat|leiden|610",
   "last_price": 610,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4762,7 +4762,7 @@
   "first_seen": "2026-12-07T17:18:28Z",
   "fp": "westerbeekstraat|rotterdam|3500",
   "last_price": 3500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4771,7 +4771,7 @@
   "first_seen": "2026-12-07T18:20:31Z",
   "fp": "stadhoudersweg|rotterdam|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -4780,7 +4780,7 @@
   "first_seen": "2026-12-07T18:20:31Z",
   "fp": "bergselaan|rotterdam|672",
   "last_price": 672,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "directwonen"
@@ -8358,7 +8358,7 @@
   "first_seen": "2026-12-07T14:00:07Z",
   "fp": "vanhoytemastraat51|den-haag|1075",
   "last_price": 1075,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "heimstaden"
@@ -8395,7 +8395,7 @@
   "first_seen": "2026-11-18T01:09:05Z",
   "fp": "beemsterstraat542e2|amsterdam|1400",
   "last_price": 1400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-18T01:09:05Z",
   "source": "heimstaden"
@@ -8424,7 +8424,7 @@
   "first_seen": "2026-12-07T09:48:57Z",
   "fp": "fanniusscholtenstraat|amsterdam|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8444,7 +8444,7 @@
   "first_seen": "2026-12-03T06:47:39Z",
   "fp": "fultonstraat|den-haag|1300",
   "last_price": 1300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8464,7 +8464,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "valkenboskade|den-haag|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8474,7 +8474,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mariniersweg|rotterdam|1700",
   "last_price": 1700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8484,7 +8484,7 @@
   "first_seen": "2026-11-19T16:49:29Z",
   "fp": "jurriaankokstraat|den-haag|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8513,7 +8513,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "laanvanmeerdervoort|den-haag|2924",
   "last_price": 2924,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8533,7 +8533,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "bredestraat|rotterdam|4000",
   "last_price": 4000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8543,7 +8543,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "westersingel|rotterdam|4000",
   "last_price": 4000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8573,7 +8573,7 @@
   "first_seen": "2026-11-20T05:11:58Z",
   "fp": "boompjes|rotterdam|2990",
   "last_price": 2990,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8592,7 +8592,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "mariottestraat|den-haag|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8688,7 +8688,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "westeinde|den-haag|2550",
   "last_price": 2550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8698,7 +8698,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "noordeinde|den-haag|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8708,7 +8708,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "noordeinde|den-haag|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8718,7 +8718,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "noordeinde|den-haag|3499",
   "last_price": 3499,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8738,7 +8738,7 @@
   "first_seen": "2026-11-15T21:27:24Z",
   "fp": "runstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8758,7 +8758,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "valkenboslaan|den-haag|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8768,7 +8768,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "avenueconcordia|rotterdam|1335",
   "last_price": 1335,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8798,7 +8798,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "prinsengracht|amsterdam|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8808,7 +8808,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mathenesserlaan|rotterdam|3720",
   "last_price": 3720,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8818,7 +8818,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mathenesserlaan|rotterdam|3023",
   "last_price": 3023,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8828,7 +8828,7 @@
   "first_seen": "2026-12-01T00:05:23Z",
   "fp": "langegeer|delft|525",
   "last_price": 525,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8838,7 +8838,7 @@
   "first_seen": "2026-12-03T08:41:21Z",
   "fp": "saftlevenstraat|rotterdam|2726",
   "last_price": 2726,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8868,7 +8868,7 @@
   "first_seen": "2026-12-06T08:49:44Z",
   "fp": "saftlevenstraat|rotterdam|2478",
   "last_price": 2478,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8888,7 +8888,7 @@
   "first_seen": "2026-11-16T02:07:30Z",
   "fp": "langeleidsedwarsstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8898,7 +8898,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3372",
   "last_price": 3372,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8908,7 +8908,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3442",
   "last_price": 3442,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8918,7 +8918,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3442",
   "last_price": 3442,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8928,7 +8928,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3372",
   "last_price": 3372,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8938,7 +8938,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3372",
   "last_price": 3372,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8948,7 +8948,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3299",
   "last_price": 3299,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8958,7 +8958,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "janvannassaustraat|den-haag|3299",
   "last_price": 3299,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8968,7 +8968,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "henegouwerlaan|rotterdam|2610",
   "last_price": 2610,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8978,7 +8978,7 @@
   "first_seen": "2026-12-01T00:05:23Z",
   "fp": "bennostokvisstraat|amsterdam|1350",
   "last_price": 1350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -8998,7 +8998,7 @@
   "first_seen": "2026-11-23T08:49:49Z",
   "fp": "sgravendijkwal|rotterdam|4030",
   "last_price": 4030,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9008,7 +9008,7 @@
   "first_seen": "2026-11-23T08:49:49Z",
   "fp": "sgravendijkwal|rotterdam|3627",
   "last_price": 3627,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9018,7 +9018,7 @@
   "first_seen": "2026-11-23T08:49:49Z",
   "fp": "saftlevenstraat|rotterdam|2748",
   "last_price": 2748,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9038,7 +9038,7 @@
   "first_seen": "2026-11-19T05:22:59Z",
   "fp": "vanbossestraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9078,7 +9078,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "soestdijksekade|den-haag|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9088,7 +9088,7 @@
   "first_seen": "2026-11-20T20:45:04Z",
   "fp": "hunze|rotterdam|999",
   "last_price": 999,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9117,7 +9117,7 @@
   "first_seen": "2026-12-05T08:45:51Z",
   "fp": "sgravendijkwal|rotterdam|3906",
   "last_price": 3906,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9137,7 +9137,7 @@
   "first_seen": "2026-12-01T17:29:16Z",
   "fp": "rombouthogerbeetsstraat|amsterdam|1900",
   "last_price": 1900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9157,7 +9157,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "mauritsweg|rotterdam|2976",
   "last_price": 2976,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9223,7 +9223,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "eefkamerbeekstraat|amsterdam|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9233,7 +9233,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "wijnbrugstraat|rotterdam|3490",
   "last_price": 3490,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9253,7 +9253,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "willemdezwijgerlaan|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9263,7 +9263,7 @@
   "first_seen": "2026-12-07T14:41:16Z",
   "fp": "karperweg|amsterdam|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9364,7 +9364,7 @@
   "first_seen": "2026-12-07T09:48:57Z",
   "fp": "prinsengracht|amsterdam|3100",
   "last_price": 3100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9383,7 +9383,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "gerarddoustraat|amsterdam|3000",
   "last_price": 3000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9412,7 +9412,7 @@
   "first_seen": "2026-11-11T11:29:14Z",
   "fp": "entrepotdok|amsterdam|2780",
   "last_price": 2780,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9513,7 +9513,7 @@
   "first_seen": "2026-11-18T14:31:03Z",
   "fp": "declercqstraat|amsterdam|3400",
   "last_price": 3400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9532,7 +9532,7 @@
   "first_seen": "2026-11-25T02:05:49Z",
   "fp": "sassenheimstraat|amsterdam|2850",
   "last_price": 2850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9604,7 +9604,7 @@
   "first_seen": "2026-11-20T08:59:20Z",
   "fp": "leliegracht|amsterdam|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9634,7 +9634,7 @@
   "first_seen": "2026-11-22T11:15:25Z",
   "fp": "westersingel|rotterdam|2290",
   "last_price": 2290,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9654,7 +9654,7 @@
   "first_seen": "2026-12-03T17:28:31Z",
   "fp": "conradkade|den-haag|3250",
   "last_price": 3250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9664,7 +9664,7 @@
   "first_seen": "2026-11-27T08:59:10Z",
   "fp": "conradkade|den-haag|2450",
   "last_price": 2450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9684,7 +9684,7 @@
   "first_seen": "2026-11-30T10:12:40Z",
   "fp": "rapenburg|leiden|3600",
   "last_price": 3600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9694,7 +9694,7 @@
   "first_seen": "2026-11-30T08:48:00Z",
   "fp": "jozefisralslaan|den-haag|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9704,7 +9704,7 @@
   "first_seen": "2026-12-06T08:49:44Z",
   "fp": "schiedamsesingel|rotterdam|4030",
   "last_price": 4030,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9714,7 +9714,7 @@
   "first_seen": "2026-11-30T08:58:04Z",
   "fp": "msvanriemsdijkweg|amsterdam|1800",
   "last_price": 1800,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9724,7 +9724,7 @@
   "first_seen": "2026-12-01T08:46:27Z",
   "fp": "simonstevinstraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9734,7 +9734,7 @@
   "first_seen": "2026-12-03T08:51:39Z",
   "fp": "bonistraat|amsterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9785,7 +9785,7 @@
   "first_seen": "2026-12-03T08:21:01Z",
   "fp": "amprestraat|den-haag|1495",
   "last_price": 1495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9815,7 +9815,7 @@
   "first_seen": "2026-12-07T08:56:32Z",
   "fp": "gerarddoustraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9825,7 +9825,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "waterloostraat|rotterdam|1595",
   "last_price": 1595,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9835,7 +9835,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "waterloostraat|rotterdam|1595",
   "last_price": 1595,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9855,7 +9855,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "waterloostraat|rotterdam|1575",
   "last_price": 1575,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9885,7 +9885,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "vanhallstraat|delft|1266",
   "last_price": 1266,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9895,7 +9895,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "rijndijkstraat|leiden|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "price_basis": "from",
@@ -9934,7 +9934,7 @@
   "first_seen": "2026-12-07T14:31:07Z",
   "fp": "ttvasumweg32b5|amsterdam|2320",
   "last_price": 2320,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -10192,7 +10192,7 @@
   "first_seen": "2026-12-07T08:35:24Z",
   "fp": "fritstouwstraat19|rotterdam|1485",
   "last_price": 1485,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -10408,7 +10408,7 @@
   "first_seen": "2026-12-07T13:07:13Z",
   "fp": "eefkamerbeekstraat54|amsterdam|1221",
   "last_price": 1221,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -10470,7 +10470,7 @@
   "first_seen": "2026-12-07T08:45:43Z",
   "fp": "paviljoensgracht1d1|den-haag|1094",
   "last_price": 1094,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -10557,7 +10557,7 @@
   "first_seen": "2026-12-07T13:39:41Z",
   "fp": "olgadehaasstraat445|amsterdam|1321",
   "last_price": 1321,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -10743,7 +10743,7 @@
   "first_seen": "2026-12-04T15:43:40Z",
   "fp": "amstelvlietstraat688|amsterdam|2281",
   "last_price": 2281,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -10783,7 +10783,7 @@
   "first_seen": "2026-12-07T13:50:00Z",
   "fp": "buikslotermeerplein1700|amsterdam|1263",
   "last_price": 1263,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -11074,7 +11074,7 @@
   "first_seen": "2026-12-07T13:18:33Z",
   "fp": "olgadehaasstraat321|amsterdam|1235",
   "last_price": 1235,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -11206,7 +11206,7 @@
   "first_seen": "2026-12-07T16:03:25Z",
   "fp": "rinusmichelslaan61|amsterdam|1448",
   "last_price": 1448,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -11271,7 +11271,7 @@
   "first_seen": "2026-12-04T07:45:22Z",
   "fp": "oostenburgermiddenstraat305|amsterdam|2048",
   "last_price": 2048,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -11406,7 +11406,7 @@
   "first_seen": "2026-12-07T15:01:44Z",
   "fp": "karlweisbardstraat325|rotterdam|1598",
   "last_price": 1598,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -11518,7 +11518,7 @@
   "first_seen": "2026-12-04T11:32:40Z",
   "fp": "titusvanrijnstraat284|amsterdam|2761",
   "last_price": 2761,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -11592,7 +11592,7 @@
   "first_seen": "2026-12-04T15:33:24Z",
   "fp": "welnapad14|amsterdam|2341",
   "last_price": 2341,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -11916,7 +11916,7 @@
   "first_seen": "2026-12-07T12:36:12Z",
   "fp": "olgadehaasstraat329|amsterdam|1225",
   "last_price": 1225,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -12070,7 +12070,7 @@
   "first_seen": "2026-12-04T10:09:39Z",
   "fp": "radarweg253h|amsterdam|1500",
   "last_price": 1500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -12157,7 +12157,7 @@
   "first_seen": "2026-12-04T10:29:46Z",
   "fp": "bercylaan269|amsterdam|2485",
   "last_price": 2485,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -12166,7 +12166,7 @@
   "first_seen": "2026-12-04T09:06:35Z",
   "fp": "solitudolaan154|amsterdam|1649",
   "last_price": 1649,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "ikwilhuren"
@@ -12352,7 +12352,7 @@
   "first_seen": "2026-12-06T09:43:45Z",
   "fp": "waldeckpyrmontkade|den-haag|1650",
   "last_price": 1650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -12388,7 +12388,7 @@
   "first_seen": "2026-11-21T08:00:20Z",
   "fp": "haarlemmerweg|leiden|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -13331,7 +13331,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "crooswijksestraat148|rotterdam|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -14066,7 +14066,7 @@
   "first_seen": "2026-11-14T11:19:47Z",
   "fp": "mariottestraat|den-haag|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -14322,7 +14322,7 @@
   "first_seen": "2026-11-16T14:15:20Z",
   "fp": "maaswijkstraat10|den-haag|1400",
   "last_price": 1400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-16T14:15:20Z",
   "source": "kamernet"
@@ -14722,7 +14722,7 @@
   "first_seen": "2026-11-19T08:33:06Z",
   "fp": "sneeuwbalstraat48|den-haag|1500",
   "last_price": 1500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -14977,7 +14977,7 @@
   "first_seen": "2026-11-19T10:37:55Z",
   "fp": "vankinsbergenstraat83q|den-haag|2195",
   "last_price": 2195,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -15260,7 +15260,7 @@
   "first_seen": "2026-11-20T13:38:23Z",
   "fp": "noordeinde|delft|2450",
   "last_price": 2450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -15380,7 +15380,7 @@
   "first_seen": "2026-11-23T12:02:06Z",
   "fp": "brahmslaan|leiden|1698",
   "last_price": 1698,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -15607,7 +15607,7 @@
   "first_seen": "2026-11-22T08:41:21Z",
   "fp": "cartesiusstraat120|den-haag|1000",
   "last_price": 1000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -15839,7 +15839,7 @@
   "first_seen": "2026-11-23T11:51:52Z",
   "fp": "brahmslaan|leiden|1698",
   "last_price": 1698,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -15986,7 +15986,7 @@
   "first_seen": "2026-11-24T08:03:50Z",
   "fp": "octavialaan|leiden|3600",
   "last_price": 3600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -16238,7 +16238,7 @@
   "first_seen": "2026-11-25T07:52:20Z",
   "fp": "vanloostraat|den-haag|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -16347,7 +16347,7 @@
   "first_seen": "2026-11-25T09:29:14Z",
   "fp": "hooigracht|leiden|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -16916,7 +16916,7 @@
   "first_seen": "2026-11-27T09:30:52Z",
   "fp": "vroesenlaan|rotterdam|1250",
   "last_price": 1250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -16934,7 +16934,7 @@
   "first_seen": "2026-11-27T06:37:32Z",
   "fp": "rhenenstraat|den-haag|1765",
   "last_price": 1765,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17200,7 +17200,7 @@
   "first_seen": "2026-11-30T10:02:09Z",
   "fp": "laanvanvandergaag|delft|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17309,7 +17309,7 @@
   "first_seen": "2026-11-30T10:43:33Z",
   "fp": "schoonegge271|rotterdam|1250",
   "last_price": 1250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -17390,7 +17390,7 @@
   "first_seen": "2026-11-30T11:34:35Z",
   "fp": "veenendaalkade|den-haag|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17453,7 +17453,7 @@
   "first_seen": "2026-12-01T15:52:12Z",
   "fp": "rustenburgerstraat|amsterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17462,7 +17462,7 @@
   "first_seen": "2026-11-30T14:18:52Z",
   "fp": "paetsstraat|rotterdam|3099",
   "last_price": 3099,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17521,7 +17521,7 @@
   "first_seen": "2026-11-30T15:31:08Z",
   "fp": "vlietpark|leiden|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17557,7 +17557,7 @@
   "first_seen": "2026-12-01T09:06:49Z",
   "fp": "galvanistraat|rotterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17593,7 +17593,7 @@
   "first_seen": "2026-12-01T10:40:58Z",
   "fp": "leerdamhof|amsterdam|1900",
   "last_price": 1900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17655,7 +17655,7 @@
   "first_seen": "2026-12-01T10:51:25Z",
   "fp": "ohmstraat|den-haag|2950",
   "last_price": 2950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17664,7 +17664,7 @@
   "first_seen": "2026-12-01T10:51:25Z",
   "fp": "newtonstraat|den-haag|3200",
   "last_price": 3200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17682,7 +17682,7 @@
   "first_seen": "2026-12-01T14:18:01Z",
   "fp": "westzeedijk|rotterdam|1700",
   "last_price": 1700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17700,7 +17700,7 @@
   "first_seen": "2026-12-01T14:59:19Z",
   "fp": "bierstraat|rotterdam|2100",
   "last_price": 2100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17709,7 +17709,7 @@
   "first_seen": "2026-12-07T15:22:43Z",
   "fp": "rigelstraat|amsterdam|3450",
   "last_price": 3450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17856,7 +17856,7 @@
   "first_seen": "2026-12-02T08:24:56Z",
   "fp": "oosteinde242|delft|1050",
   "last_price": 1050,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -17985,7 +17985,7 @@
   "first_seen": "2026-12-02T17:16:57Z",
   "fp": "oudesingel14|leiden|1480",
   "last_price": 1480,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -18005,7 +18005,7 @@
   "first_seen": "2026-12-03T07:49:19Z",
   "fp": "carnegieplein|den-haag|2450",
   "last_price": 2450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18014,7 +18014,7 @@
   "first_seen": "2026-12-02T17:57:35Z",
   "fp": "regentesselaan|den-haag|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18113,7 +18113,7 @@
   "first_seen": "2026-12-03T14:18:40Z",
   "fp": "henegouwerlaan|rotterdam|2800",
   "last_price": 2800,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18122,7 +18122,7 @@
   "first_seen": "2026-12-03T14:29:28Z",
   "fp": "henegouwerlaan|rotterdam|2800",
   "last_price": 2800,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18131,7 +18131,7 @@
   "first_seen": "2026-12-03T14:29:28Z",
   "fp": "mathenesserlaan|rotterdam|2600",
   "last_price": 2600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18140,7 +18140,7 @@
   "first_seen": "2026-12-03T14:54:12Z",
   "fp": "mathenesserlaan|rotterdam|2700",
   "last_price": 2700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18180,7 +18180,7 @@
   "first_seen": "2026-12-04T09:18:47Z",
   "fp": "boergoensevliet48a|rotterdam|550",
   "last_price": 550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18207,7 +18207,7 @@
   "first_seen": "2026-12-03T19:42:00Z",
   "fp": "polderlaan|rotterdam|1912",
   "last_price": 1912,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18509,7 +18509,7 @@
   "first_seen": "2026-12-05T11:12:04Z",
   "fp": "vrolikstraat|amsterdam|1650",
   "last_price": 1650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18527,7 +18527,7 @@
   "first_seen": "2026-12-05T13:34:33Z",
   "fp": "huidekoperstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18536,7 +18536,7 @@
   "first_seen": "2026-12-05T15:46:16Z",
   "fp": "groenburgwal|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18545,7 +18545,7 @@
   "first_seen": "2026-12-06T08:29:17Z",
   "fp": "mathenesserweg|rotterdam|1395",
   "last_price": 1395,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18554,7 +18554,7 @@
   "first_seen": "2026-12-05T16:36:57Z",
   "fp": "hoogstraat|rotterdam|1700",
   "last_price": 1700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18563,7 +18563,7 @@
   "first_seen": "2026-12-06T08:39:34Z",
   "fp": "iepenweg|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18572,7 +18572,7 @@
   "first_seen": "2026-12-07T11:00:47Z",
   "fp": "vanthofflaan|amsterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18610,7 +18610,7 @@
   "first_seen": "2026-12-06T09:43:45Z",
   "fp": "staalmeesterslaan168|amsterdam|1500",
   "last_price": 1500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18619,7 +18619,7 @@
   "first_seen": "2026-12-06T14:48:10Z",
   "fp": "zijdewindestraat|rotterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18686,7 +18686,7 @@
   "first_seen": "2026-12-06T17:20:31Z",
   "fp": "doornstraat152|den-haag|1500",
   "last_price": 1500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -18727,7 +18727,7 @@
   "first_seen": "2026-12-07T08:25:03Z",
   "fp": "robijnstraat48|rotterdam|1590",
   "last_price": 1590,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18774,7 +18774,7 @@
   "first_seen": "2026-12-06T23:14:29Z",
   "fp": "aafbouberstraat142|amsterdam|1400",
   "last_price": 1400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18783,7 +18783,7 @@
   "first_seen": "2026-12-07T08:35:24Z",
   "fp": "dewittenkade|amsterdam|1450",
   "last_price": 1450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18820,7 +18820,7 @@
   "first_seen": "2026-12-07T08:45:43Z",
   "fp": "passeerdersgracht1|amsterdam|1600",
   "last_price": 1600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18829,7 +18829,7 @@
   "first_seen": "2026-12-07T08:35:24Z",
   "fp": "noordeinde|delft|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18838,7 +18838,7 @@
   "first_seen": "2026-12-07T10:20:24Z",
   "fp": "bankwerkerij|amsterdam|1700",
   "last_price": 1700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18847,7 +18847,7 @@
   "first_seen": "2026-12-07T10:30:32Z",
   "fp": "ruysdaelkade|amsterdam|2570",
   "last_price": 2570,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18896,7 +18896,7 @@
   "first_seen": "2026-12-07T10:50:46Z",
   "fp": "seinpostduin3|den-haag|1323",
   "last_price": 1323,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18905,7 +18905,7 @@
   "first_seen": "2026-12-07T11:12:28Z",
   "fp": "badhuiskade|amsterdam|1350",
   "last_price": 1350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18947,7 +18947,7 @@
   "first_seen": "2026-12-07T12:25:59Z",
   "fp": "janvangalenstraat323|amsterdam|1600",
   "last_price": 1600,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18956,7 +18956,7 @@
   "first_seen": "2026-12-07T14:31:07Z",
   "fp": "bloysvantreslongstraat|amsterdam|1750",
   "last_price": 1750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18965,7 +18965,7 @@
   "first_seen": "2026-12-07T15:22:43Z",
   "fp": "giessenburg|amsterdam|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18974,7 +18974,7 @@
   "first_seen": "2026-12-07T17:39:09Z",
   "fp": "vanspilbergenstraat|amsterdam|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "kamernet"
@@ -18983,7 +18983,7 @@
   "first_seen": "2026-12-02T10:02:27Z",
   "fp": "augustallebplein107|amsterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -18992,7 +18992,7 @@
   "first_seen": "2026-12-02T10:23:25Z",
   "fp": "augustallebplein173|amsterdam|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19010,7 +19010,7 @@
   "first_seen": "2026-12-02T10:02:27Z",
   "fp": "augustallebplein81|amsterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19028,7 +19028,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "bolestein658|amsterdam|2275",
   "last_price": 2275,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19055,7 +19055,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "faaswilkesstraat167c|amsterdam|2550",
   "last_price": 2550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19073,7 +19073,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "ijburglaan635|amsterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19091,7 +19091,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "ijburglaan711|amsterdam|2200",
   "last_price": 2200,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19100,7 +19100,7 @@
   "first_seen": "2026-12-03T12:20:09Z",
   "fp": "insulindeweg1051|amsterdam|2700",
   "last_price": 2700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19109,7 +19109,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "insulindeweg111h|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19118,7 +19118,7 @@
   "first_seen": "2026-11-23T16:46:21Z",
   "fp": "jorisivensplein80|amsterdam|2175",
   "last_price": 2175,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19151,7 +19151,7 @@
   "first_seen": "2026-11-23T14:50:00Z",
   "fp": "kareldestouteplein15a|rotterdam|1050",
   "last_price": 1050,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -19162,7 +19162,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "kareldoormanstraat113|rotterdam|1910",
   "last_price": 1910,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19171,7 +19171,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "kareldoormanstraat135|rotterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19207,7 +19207,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "karspeldreef4c157|amsterdam|1815",
   "last_price": 1815,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19242,7 +19242,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "kleiweg249a1|rotterdam|1541",
   "last_price": 1541,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -19253,7 +19253,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "kleiweg249a2|rotterdam|1853",
   "last_price": 1853,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19262,7 +19262,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "lombokstraat11b1|rotterdam|768",
   "last_price": 768,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19271,7 +19271,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "sannesanneshof18|amsterdam|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19289,7 +19289,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "schaepmanstraat15b1|rotterdam|768",
   "last_price": 768,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19322,7 +19322,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "spoorsingel70b1|rotterdam|1228",
   "last_price": 1228,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -19342,7 +19342,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "termini369|amsterdam|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19351,7 +19351,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "tweedemiddellandstraat12a1|rotterdam|843",
   "last_price": 843,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19360,7 +19360,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "vanspilbergenstraat81|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19369,7 +19369,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "vierambachtsstraat28a03|rotterdam|1425",
   "last_price": 1425,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19378,7 +19378,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "vierambachtsstraat28a2|rotterdam|1860",
   "last_price": 1860,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19387,7 +19387,7 @@
   "first_seen": "2026-12-04T14:19:40Z",
   "fp": "waldorpstraat1104|den-haag|850",
   "last_price": 850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19396,7 +19396,7 @@
   "first_seen": "2026-12-04T16:24:35Z",
   "fp": "waldorpstraat1228|den-haag|850",
   "last_price": 850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19405,7 +19405,7 @@
   "first_seen": "2026-12-03T12:30:17Z",
   "fp": "waldorpstraat1346|den-haag|843",
   "last_price": 843,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19423,7 +19423,7 @@
   "first_seen": "2026-12-02T15:54:20Z",
   "fp": "waldorpstraat435a|den-haag|823",
   "last_price": 823,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19432,7 +19432,7 @@
   "first_seen": "2026-12-04T16:24:35Z",
   "fp": "waldorpstraat471a|den-haag|850",
   "last_price": 850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19450,7 +19450,7 @@
   "first_seen": "2026-12-03T15:45:45Z",
   "fp": "waldorpstraat582|den-haag|1780",
   "last_price": 1780,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19459,7 +19459,7 @@
   "first_seen": "2026-12-03T15:15:15Z",
   "fp": "waldorpstraat762|den-haag|836",
   "last_price": 836,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19468,7 +19468,7 @@
   "first_seen": "2026-12-03T15:35:44Z",
   "fp": "waldorpstraat772|den-haag|843",
   "last_price": 843,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19486,7 +19486,7 @@
   "first_seen": "2026-12-03T15:15:15Z",
   "fp": "waldorpstraat950|den-haag|816",
   "last_price": 816,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "livresidential"
@@ -19566,7 +19566,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|775",
   "last_price": 775,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19575,7 +19575,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|809",
   "last_price": 809,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19584,7 +19584,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|796",
   "last_price": 796,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19593,7 +19593,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|775",
   "last_price": 775,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19602,7 +19602,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|768",
   "last_price": 768,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19611,7 +19611,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "medemblikstraat|den-haag|768",
   "last_price": 768,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -19620,7 +19620,7 @@
   "first_seen": "2026-11-24T11:43:34Z",
   "fp": "medemblikstraat|den-haag|775",
   "last_price": 775,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "nederwoon"
@@ -20273,7 +20273,7 @@
   "first_seen": "2026-11-19T09:03:04Z",
   "fp": "degenestetstraat|delft|250",
   "last_price": 250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20282,7 +20282,7 @@
   "first_seen": "2026-11-19T09:03:04Z",
   "fp": "koornmarkt|delft|2700",
   "last_price": 2700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20322,7 +20322,7 @@
  "rotsvast:h1025411934": {
   "first_seen": "2026-11-10T13:14:32Z",
   "last_price": null,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20330,7 +20330,7 @@
  "rotsvast:h1025411935": {
   "first_seen": "2026-11-10T13:14:32Z",
   "last_price": null,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20357,7 +20357,7 @@
   "first_seen": "2026-11-20T11:55:11Z",
   "fp": "ferdinandbolstraat|amsterdam|3100",
   "last_price": 3100,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20366,7 +20366,7 @@
   "first_seen": "2026-11-20T11:55:11Z",
   "fp": "spuistraat|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20375,7 +20375,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "vaneeghenstraat|amsterdam|3650",
   "last_price": 3650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20384,7 +20384,7 @@
   "first_seen": "2026-11-17T15:19:11Z",
   "fp": "stadionkade|amsterdam|3250",
   "last_price": 3250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20393,7 +20393,7 @@
   "first_seen": "2026-12-08T00:06:08Z",
   "fp": "gerarddoustraat|amsterdam|3450",
   "last_price": 3450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20402,7 +20402,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "wolbrantskerkweg|amsterdam|2250",
   "last_price": 2250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20411,7 +20411,7 @@
   "first_seen": "2026-11-23T17:38:44Z",
   "fp": "tweedejacobvancampenstraat|amsterdam|3250",
   "last_price": 3250,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20420,7 +20420,7 @@
   "first_seen": "2026-11-16T17:56:06Z",
   "fp": "rozenstraat|amsterdam|2750",
   "last_price": 2750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20447,7 +20447,7 @@
   "first_seen": "2026-11-12T11:49:29Z",
   "fp": "haarlemmerhouttuinen|amsterdam|2500",
   "last_price": 2500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20456,7 +20456,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "ariananozemanstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20465,7 +20465,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "ariananozemanstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20474,7 +20474,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "henripolaklaan|amsterdam|2975",
   "last_price": 2975,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20492,7 +20492,7 @@
   "first_seen": "2026-11-16T17:56:06Z",
   "fp": "rozenstraat|amsterdam|2800",
   "last_price": 2800,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20501,7 +20501,7 @@
   "first_seen": "2026-11-18T08:49:01Z",
   "fp": "ariananozemanstraat|amsterdam|3450",
   "last_price": 3450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20510,7 +20510,7 @@
   "first_seen": "2026-11-25T03:57:56Z",
   "fp": "declercqstraat|amsterdam|2850",
   "last_price": 2850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20528,7 +20528,7 @@
   "first_seen": "2026-12-04T08:46:25Z",
   "fp": "tweedejansteenstraat|amsterdam|3000",
   "last_price": 3000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20537,7 +20537,7 @@
   "first_seen": "2026-12-05T14:55:26Z",
   "fp": "ariananozemanstraat|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotsvast"
@@ -20770,7 +20770,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "vanvollenhovenstraat382b|rotterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20779,7 +20779,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "vanvollenhovenstraat381c|rotterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20788,7 +20788,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "laanopzuid432|rotterdam|2395",
   "last_price": 2395,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20797,7 +20797,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "molenvijver22|rotterdam|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20806,7 +20806,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "calandstraat35|rotterdam|2495",
   "last_price": 2495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20815,7 +20815,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "siciliboulevard122|rotterdam|3500",
   "last_price": 3500,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20824,7 +20824,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "baan34a17|rotterdam|2995",
   "last_price": 2995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20833,7 +20833,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "jansonjstraat25|rotterdam|1900",
   "last_price": 1900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20842,7 +20842,7 @@
   "first_seen": "2026-12-02T07:30:28Z",
   "fp": "jansonjstraat25a|rotterdam|2650",
   "last_price": 2650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20851,7 +20851,7 @@
   "first_seen": "2026-12-02T11:56:43Z",
   "fp": "vanvollenhovenstraat382a|rotterdam|2300",
   "last_price": 2300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "rotterdamrentalservice"
@@ -20860,7 +20860,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "rijnlandlaan337|amsterdam|2459",
   "last_price": 2459,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20869,7 +20869,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "berghaus|amsterdam|900",
   "last_price": 900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20878,7 +20878,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "pigmentstraat19|amsterdam|1994",
   "last_price": 1994,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20909,7 +20909,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "lorriestraat49|amsterdam|2172",
   "last_price": 2172,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20929,7 +20929,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquiusweg85m|amsterdam|887",
   "last_price": 887,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20938,7 +20938,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade196|amsterdam|1840",
   "last_price": 1840,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20947,7 +20947,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade116|amsterdam|2905",
   "last_price": 2905,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -20965,7 +20965,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "wijnsilostraat92|amsterdam|2330",
   "last_price": 2330,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21053,7 +21053,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "berthaanstrakade552|amsterdam|1550",
   "last_price": 1550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -21064,7 +21064,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "mortelstraat42|amsterdam|1785",
   "last_price": 1785,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21082,7 +21082,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade89|amsterdam|1173",
   "last_price": 1173,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21134,7 +21134,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade249|amsterdam|1173",
   "last_price": 1173,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21166,7 +21166,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "zeeburgerkade1258|amsterdam|1735",
   "last_price": 1735,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-16T12:45:10Z",
   "source": "vanderlinden"
@@ -21187,7 +21187,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquiusweg85c|amsterdam|1682",
   "last_price": 1682,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21235,7 +21235,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "berthaanstrakade880|amsterdam|1370",
   "last_price": 1370,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -21246,7 +21246,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "borgloonstraat83|amsterdam|1615",
   "last_price": 1615,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21273,7 +21273,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade369|amsterdam|1173",
   "last_price": 1173,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21282,7 +21282,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "krijntaconiskade289|amsterdam|1175",
   "last_price": 1175,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21300,7 +21300,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "berthaanstrakade784|amsterdam|1660",
   "last_price": 1660,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21368,7 +21368,7 @@
   "first_seen": "2026-11-11T16:49:13Z",
   "fp": "bottelarijstraat311|amsterdam|1745",
   "last_price": 1745,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21390,7 +21390,7 @@
   "first_seen": "2026-11-11T16:49:13Z",
   "fp": "cruquiusweg87h|amsterdam|978",
   "last_price": 978,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-11T16:49:13Z",
   "source": "vanderlinden"
@@ -21412,7 +21412,7 @@
   "first_seen": "2026-11-11T16:49:13Z",
   "fp": "cruquiusweg85r|amsterdam|966",
   "last_price": 966,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-11T16:49:13Z",
   "source": "vanderlinden"
@@ -21434,7 +21434,7 @@
   "first_seen": "2026-11-11T16:49:13Z",
   "fp": "cruquiusweg87c|amsterdam|858",
   "last_price": 858,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-11T16:49:13Z",
   "source": "vanderlinden"
@@ -21456,7 +21456,7 @@
   "first_seen": "2026-11-11T16:49:13Z",
   "fp": "cruquiusweg87b|amsterdam|887",
   "last_price": 887,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": "2026-11-11T16:49:13Z",
   "source": "vanderlinden"
@@ -21492,7 +21492,7 @@
   "first_seen": "2026-11-12T16:49:47Z",
   "fp": "krijntaconiskade439|amsterdam|1173",
   "last_price": 1173,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21510,7 +21510,7 @@
   "first_seen": "2026-11-12T16:49:47Z",
   "fp": "cruquiusweg102c3|amsterdam|1314",
   "last_price": 1314,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21569,7 +21569,7 @@
   "first_seen": "2026-11-23T17:07:26Z",
   "fp": "zeeburgerkade1310|amsterdam|2400",
   "last_price": 2400,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21587,7 +21587,7 @@
   "first_seen": "2026-11-13T16:59:44Z",
   "fp": "gaasterlandstraat58|amsterdam|1640",
   "last_price": 1640,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21596,7 +21596,7 @@
   "first_seen": "2026-11-17T17:09:06Z",
   "fp": "zeeburgerkade1354|amsterdam|2725",
   "last_price": 2725,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21623,7 +21623,7 @@
   "first_seen": "2026-11-18T11:09:05Z",
   "fp": "bottelarijstraat229|amsterdam|1635",
   "last_price": 1635,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21670,7 +21670,7 @@
   "first_seen": "2026-11-23T17:07:26Z",
   "fp": "krijntaconiskade86|amsterdam|1410",
   "last_price": 1410,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -21681,7 +21681,7 @@
   "first_seen": "2026-11-23T17:07:26Z",
   "fp": "berthaanstrakade778|amsterdam|1605",
   "last_price": 1605,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21690,7 +21690,7 @@
   "first_seen": "2026-11-27T14:06:08Z",
   "fp": "cruquiusweg93b|amsterdam|863",
   "last_price": 863,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21708,7 +21708,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "westblock|amsterdam|840",
   "last_price": 840,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21717,7 +21717,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "timberhouse|amsterdam|1199",
   "last_price": 1199,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21726,7 +21726,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "studios070sgravenzandelaan|den-haag|800",
   "last_price": 800,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21735,7 +21735,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "sgravendijkwal|rotterdam|930",
   "last_price": 930,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21744,7 +21744,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquius14|amsterdam|1189",
   "last_price": 1189,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21762,7 +21762,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "newwest|amsterdam|1035",
   "last_price": 1035,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21771,7 +21771,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquiusweg85l|amsterdam|813",
   "last_price": 813,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21780,7 +21780,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquiusweg87a|amsterdam|824",
   "last_price": 824,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21789,7 +21789,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "cruquiusweg85p|amsterdam|943",
   "last_price": 943,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21798,7 +21798,7 @@
   "first_seen": "2026-11-25T17:08:12Z",
   "fp": "defred|amsterdam|1166",
   "last_price": 1166,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21807,7 +21807,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "xavier|amsterdam|1583",
   "last_price": 1583,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21815,7 +21815,7 @@
  "vanderlinden:862": {
   "first_seen": "2026-11-10T13:14:32Z",
   "last_price": 932,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21824,7 +21824,7 @@
   "first_seen": "2026-11-10T13:14:32Z",
   "fp": "jeruzalemstaete|amsterdam|700",
   "last_price": 700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vanderlinden"
@@ -21914,7 +21914,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "rooseveltstraat211|leiden|1990",
   "last_price": 1990,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22040,7 +22040,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "maanplein114g|den-haag|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22049,7 +22049,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "mient350|den-haag|1945",
   "last_price": 1945,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22058,7 +22058,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "maanplein112s|den-haag|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22067,7 +22067,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "haarlemmerweg334|amsterdam|1850",
   "last_price": 1850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22076,7 +22076,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "tasmanstraat11|amsterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22085,7 +22085,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "walenburgerweg39b|rotterdam|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22103,7 +22103,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "vanbeethovensingel49|rotterdam|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22112,7 +22112,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan526|delft|1525",
   "last_price": 1525,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22197,7 +22197,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "hiraistraat5b31|amsterdam|1350",
   "last_price": 1350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22249,7 +22249,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "pietsmitkade432|rotterdam|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22267,7 +22267,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "valkenboskade530|den-haag|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22328,7 +22328,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan2n11|delft|1036",
   "last_price": 1036,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22337,7 +22337,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan400|delft|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22346,7 +22346,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "fijnjekade58|den-haag|1650",
   "last_price": 1650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22368,7 +22368,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan2r3|delft|1180",
   "last_price": 1180,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland",
@@ -22379,7 +22379,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan2l1|delft|1180",
   "last_price": 1180,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22388,7 +22388,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "prinshendriklaan19b|rotterdam|1750",
   "last_price": 1750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22406,7 +22406,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "johnblankensteinstraat129b|amsterdam|1650",
   "last_price": 1650,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22451,7 +22451,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "rijnstraat8a|leiden|1155",
   "last_price": 1155,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22460,7 +22460,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "baan6b32|rotterdam|1840",
   "last_price": 1840,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22487,7 +22487,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "martinusnijhofflaan2d10|delft|1052",
   "last_price": 1052,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22587,7 +22587,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "lauwersmeer64|rotterdam|1675",
   "last_price": 1675,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22605,7 +22605,7 @@
   "first_seen": "2026-11-20T00:21:57Z",
   "fp": "weimarstraat295|den-haag|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22641,7 +22641,7 @@
   "first_seen": "2026-11-24T13:37:21Z",
   "fp": "schiekade81d|rotterdam|1327",
   "last_price": 1327,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22650,7 +22650,7 @@
   "first_seen": "2026-11-26T15:23:56Z",
   "fp": "1elulofsdwarsstraat12h|den-haag|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22668,7 +22668,7 @@
   "first_seen": "2026-11-30T13:57:26Z",
   "fp": "laanvanmeerdervoort52m|den-haag|1900",
   "last_price": 1900,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22677,7 +22677,7 @@
   "first_seen": "2026-11-30T13:57:26Z",
   "fp": "adelheidstraat153|den-haag|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22686,7 +22686,7 @@
   "first_seen": "2026-11-30T13:57:26Z",
   "fp": "pieterstraat30|den-haag|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22695,7 +22695,7 @@
   "first_seen": "2026-11-30T14:18:52Z",
   "fp": "bergsedorpsstraat26a02|rotterdam|1880",
   "last_price": 1880,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22704,7 +22704,7 @@
   "first_seen": "2026-12-01T09:34:02Z",
   "fp": "martinusnijhofflaan2p3|delft|1214",
   "last_price": 1214,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22713,7 +22713,7 @@
   "first_seen": "2026-12-01T12:04:14Z",
   "fp": "groenendaal117|rotterdam|1695",
   "last_price": 1695,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22731,7 +22731,7 @@
   "first_seen": "2026-12-02T10:02:27Z",
   "fp": "vandespiegelstraat19t|den-haag|1850",
   "last_price": 1850,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22740,7 +22740,7 @@
   "first_seen": "2026-12-02T10:44:04Z",
   "fp": "beijerlandselaan106a|rotterdam|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22749,7 +22749,7 @@
   "first_seen": "2026-12-03T09:13:48Z",
   "fp": "burgemeesterhogguerstraat395g|amsterdam|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22758,7 +22758,7 @@
   "first_seen": "2026-12-03T09:24:09Z",
   "fp": "ungerplein2b09|rotterdam|1702",
   "last_price": 1702,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22767,7 +22767,7 @@
   "first_seen": "2026-12-03T09:45:41Z",
   "fp": "groenendaal97|rotterdam|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22776,7 +22776,7 @@
   "first_seen": "2026-12-03T15:04:44Z",
   "fp": "valkenboslaan189c|den-haag|1950",
   "last_price": 1950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22785,7 +22785,7 @@
   "first_seen": "2026-12-03T15:04:44Z",
   "fp": "martinusnijhofflaan676|delft|1495",
   "last_price": 1495,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22794,7 +22794,7 @@
   "first_seen": "2026-12-03T16:06:34Z",
   "fp": "martinusnijhofflaan2t6|delft|1257",
   "last_price": 1257,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22803,7 +22803,7 @@
   "first_seen": "2026-12-04T13:15:56Z",
   "fp": "palaceplein147|den-haag|1995",
   "last_price": 1995,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22812,7 +22812,7 @@
   "first_seen": "2026-12-04T14:29:44Z",
   "fp": "vijzelgracht611|amsterdam|2000",
   "last_price": 2000,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -22844,7 +22844,7 @@
   "first_seen": "2026-12-07T08:35:24Z",
   "fp": "zuidplein272|rotterdam|1350",
   "last_price": 1350,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -22855,7 +22855,7 @@
   "first_seen": "2026-12-07T14:31:07Z",
   "fp": "calandkade86|den-haag|1795",
   "last_price": 1795,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vastgoednederland"
@@ -23008,7 +23008,7 @@
   "first_seen": "2026-12-03T15:15:15Z",
   "fp": "grasweg3f4|amsterdam|1755",
   "last_price": 1755,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23017,7 +23017,7 @@
   "first_seen": "2026-12-04T21:15:55Z",
   "fp": "grasweg3g3|amsterdam|1940",
   "last_price": 1940,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23035,7 +23035,7 @@
   "first_seen": "2026-12-04T15:12:59Z",
   "fp": "grasweg3m2|amsterdam|1965",
   "last_price": 1965,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23098,7 +23098,7 @@
   "first_seen": "2026-12-03T15:15:15Z",
   "fp": "hartnibbrigstraat34|amsterdam|2406",
   "last_price": 2406,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23217,7 +23217,7 @@
   "first_seen": "2026-12-02T21:13:46Z",
   "fp": "hiraistraat9b8|amsterdam|933",
   "last_price": 933,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23482,7 +23482,7 @@
   "first_seen": "2026-12-03T22:05:29Z",
   "fp": "sausalitolaan274|amsterdam|1975",
   "last_price": 1975,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23836,7 +23836,7 @@
   "first_seen": "2026-12-03T22:05:29Z",
   "fp": "bredehilledijk410|rotterdam|1980",
   "last_price": 1980,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23937,7 +23937,7 @@
   "first_seen": "2026-12-03T22:05:29Z",
   "fp": "hanoistraat67|rotterdam|1797",
   "last_price": 1797,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -23972,7 +23972,7 @@
   "first_seen": "2026-12-03T22:05:29Z",
   "fp": "hanoistraat87|rotterdam|1523",
   "last_price": 1523,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -24193,7 +24193,7 @@
   "first_seen": "2026-12-07T21:43:45Z",
   "fp": "kasteellaan955|den-haag|1654",
   "last_price": 1654,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -24333,7 +24333,7 @@
   "first_seen": "2026-12-03T22:05:29Z",
   "fp": "stadhoudersplantsoen234g|den-haag|1895",
   "last_price": 1895,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vbtverhuur"
@@ -24666,7 +24666,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "buitenbassinweg320|rotterdam|1450",
   "last_price": 1450,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -24817,7 +24817,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "admiraalderuyterweg135|rotterdam|1153",
   "last_price": 1153,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -24858,7 +24858,7 @@
   "first_seen": "2026-11-24T18:56:17Z",
   "fp": "admiraalderuyterweg217|rotterdam|1164",
   "last_price": 1164,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -24904,7 +24904,7 @@
   "first_seen": "2026-11-25T11:02:15Z",
   "fp": "albertinasisulupad4|rotterdam|1023",
   "last_price": 1023,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vesteda"
@@ -24991,7 +24991,7 @@
   "first_seen": "2026-11-25T13:47:48Z",
   "fp": "elzenhagensingel1047|amsterdam|1550",
   "last_price": 1550,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vesteda"
@@ -25082,7 +25082,7 @@
   "first_seen": "2026-12-04T14:19:40Z",
   "fp": "laanopzuid1732|rotterdam|1379",
   "last_price": 1379,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -25153,7 +25153,7 @@
   "first_seen": "2026-12-07T09:27:29Z",
   "fp": "elzenhagensingel1145|amsterdam|1595",
   "last_price": 1595,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vesteda"
@@ -25255,7 +25255,7 @@
   "first_seen": "2026-11-18T12:39:04Z",
   "fp": "watertorenweg411|rotterdam|1520",
   "last_price": 1520,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -25366,7 +25366,7 @@
   "first_seen": "2026-11-27T11:52:49Z",
   "fp": "watertorenweg533|rotterdam|1545",
   "last_price": 1545,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -25503,7 +25503,7 @@
   "first_seen": "2026-12-07T11:00:47Z",
   "fp": "nieuwehaven158|rotterdam|1570",
   "last_price": 1570,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vesteda"
@@ -25674,7 +25674,7 @@
   "first_seen": "2026-11-26T14:42:59Z",
   "fp": "betaplein68|leiden|1475",
   "last_price": 1475,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [
    "2 people"
   ],
@@ -25685,7 +25685,7 @@
   "first_seen": "2026-11-30T09:42:01Z",
   "fp": "betaplein182|leiden|1380",
   "last_price": 1380,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "vesteda"
@@ -25775,7 +25775,7 @@
   "first_seen": "2026-12-01T09:06:49Z",
   "fp": "cycladenlaan|amsterdam|3300",
   "last_price": 3300,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "viadaan"
@@ -25784,7 +25784,7 @@
   "first_seen": "2026-12-03T13:05:52Z",
   "fp": "lodewijkboisotstraat|amsterdam|4950",
   "last_price": 4950,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "viadaan"
@@ -25793,7 +25793,7 @@
   "first_seen": "2026-12-07T13:07:13Z",
   "fp": "marnixkade11|amsterdam|3750",
   "last_price": 3750,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "viadaan"
@@ -25802,7 +25802,7 @@
   "first_seen": "2026-12-07T16:03:25Z",
   "fp": "nassaukade|amsterdam|2700",
   "last_price": 2700,
-  "last_seen": "2026-12-08T04:21:45Z",
+  "last_seen": "2026-12-08T04:31:58Z",
   "matched": [],
   "notified_at": null,
   "source": "viadaan"
