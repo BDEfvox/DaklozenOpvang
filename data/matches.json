@@ -64,7 +64,7 @@
    "precision": "street",
    "q": "[\"fazantstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Fazantstraat",
    "area_m2": 141,
@@ -116,7 +116,7 @@
    "precision": "street",
    "q": "[\"loosduinseweg\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loosduinseweg",
    "area_m2": 144,
@@ -480,7 +480,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -1457,7 +1457,7 @@
    "precision": "street",
    "q": "[\"wolweversgaarde\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Wolweversgaarde",
    "area_m2": 83,
@@ -1509,7 +1509,7 @@
    "precision": "street",
    "q": "[\"dheemstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "D. Heemstraat",
    "area_m2": 161,
@@ -1561,7 +1561,7 @@
    "precision": "street",
    "q": "[\"stuyvesantstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Stuyvesantstraat",
    "area_m2": 67,
@@ -1665,7 +1665,7 @@
    "precision": "street",
    "q": "[\"loenensestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loenensestraat",
    "area_m2": 90,
@@ -1717,7 +1717,7 @@
    "precision": "street",
    "q": "[\"vkinsbergenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "V. Kinsbergenstraat",
    "area_m2": 90,
@@ -1821,7 +1821,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 83,
@@ -1873,7 +1873,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 89,
@@ -1925,7 +1925,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -1977,7 +1977,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -2029,7 +2029,7 @@
    "precision": "address",
    "q": "[\"robijnhof\",\"17\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Robijnhof 17",
    "area_m2": 78,
@@ -3240,7 +3240,7 @@
    "precision": "address",
    "q": "[\"loenensestraat\",\"119\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loenensestraat 119",
    "area_m2": 71,
@@ -3293,7 +3293,7 @@
    "precision": "address",
    "q": "[\"eastonstraat\",\"65\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Eastonstraat 65",
    "area_m2": 80,
@@ -3346,7 +3346,7 @@
    "precision": "street",
    "q": "[\"loenensestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loenensestraat",
    "area_m2": 71,
@@ -3505,7 +3505,7 @@
    "precision": "street",
    "q": "[\"loosduinseweg\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loosduinseweg",
    "area_m2": 48,
@@ -3823,7 +3823,7 @@
    "precision": "street",
    "q": "[\"eastonstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Eastonstraat",
    "area_m2": 80,
@@ -3984,7 +3984,7 @@
    "precision": "street",
    "q": "[\"vankinsbergenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Van Kinsbergenstraat",
    "area_m2": 68,
@@ -4425,7 +4425,7 @@
    "precision": "address",
    "q": "[\"loosduinseweg\",\"69c\",\"2571aa\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Loosduinseweg 69 C",
    "area_m2": 82,
@@ -5226,7 +5226,7 @@
    "precision": "postcode",
    "q": "[\"ttvasumweg36l2\",\"\",\"1033sc\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Tt. Vasumweg 36 L2",
    "area_m2": 48,
@@ -5283,7 +5283,7 @@
    "precision": "address",
    "q": "[\"huidenclubplein\",\"76\",\"3029pb\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Huidenclubplein 76",
    "area_m2": 60,
@@ -5630,7 +5630,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6224,7 +6224,7 @@
    "precision": "address",
    "q": "[\"oudesingel\",\"14\",\"2312ra\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Oude Singel 14",
    "area_m2": 75,
@@ -6282,7 +6282,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6341,7 +6341,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6400,7 +6400,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6525,7 +6525,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6582,7 +6582,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6635,7 +6635,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6675,60 +6675,6 @@
   ],
   "price_drop_from": null
  },
- "vanderlinden:2612": {
-  "best_tier": "ok",
-  "evidence": {
-   "income_requirement": "Inkomensrichtlijnen"
-  },
-  "first_seen": "2026-11-10T13:14:32Z",
-  "flags": [
-   "income_requirement",
-   "rent_unclear"
-  ],
-  "geo": {
-   "lat": 52.36899116,
-   "lon": 4.95273618,
-   "precision": "address",
-   "q": "[\"zeeburgerkade\",\"1334\",\"\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-11-13T11:09:47Z",
-  "listing": {
-   "address": "Zeeburgerkade 1334",
-   "area_m2": 74,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "amsterdam",
-   "description": "*** English below *** Per direct beschikbaar! - Wonen aan de Zeeburgerkade in Amsterdam - Welkom aan de Zeeburgerkade in Amsterdam: een bijzondere woonlocatie waar comfortabel wonen, de dynamiek van de stad en de rust van het water samenkomen. Het complex biedt een aantrekkelijke variatie aan woningen, geschikt voor verschillende woonwensen. De woningen beschikken over een eigentijdse uitstraling en zijn ontworpen met aandacht voor comfort, functionaliteit en een prettige leefomgeving. Of je nu alleen woont, samenwoont of op zoek bent naar een fijne plek voor het hele gezin: aan de Zeeburgerkade is ruimte voor verschillende manieren van wonen. Lees verder - Een aantrekkelijke woonomgeving - De Zeeburgerkade ligt in een karakteristiek deel van Amsterdam, met het water en de stad binnen handbereik. De omgeving combineert stedelijke voorzieningen met ruimte om te ontspannen en te genieten van de buitenlucht. Cruquius in Amsterdam-Oost transformeert van een voormalige industriële zone naar een nieuw en levendig woon- een werkgebied. Gevarieerde architectuur wordt afgewisseld met gerestaureerde historische gebouwen. Er is veel aandacht voor groen, biodiversiteit en duurzaamheid. En het omringende water speelt een hoofdrol op Cruquius met zijn nieuwe boardwalk aan de Entrepothaven. Een geweldige nieuwe plek in Amsterdam. In de nabijheid vind je diverse voorzieningen, zoals winkels, horeca, sportfaciliteiten en recreatiemogelijkheden. Ook het centrum van Amsterdam en andere delen van de stad zijn goed bereikbaar met het openbaar vervoer, de fiets en de auto. - Comfortabel wonen - De woningen vormen samen met de gemeenschappelijke omgeving een eigentijds wooncomplex met een prettige uitstraling. Er is aandacht voor een goede balans tussen privacy en verbondenheid, waardoor bewoners hier op een comfortabele manier hun eigen plek kunnen creëren. De combinatie van de ligging, de uitstraling van het complex en de diversiteit aan woningen maakt de Zeeburgerkade tot een aantrekkelijke plek om te wonen in Amsterdam. Ontdek de woningen aan de Zeeburgerkade en ervaar zelf het gemak en de kwaliteit van wonen op deze bijzondere Amsterdamse locatie. - Zeeburgerkade 1334 - • Gelegen op de 1e • Woonoppervlakte ca. 74 m2 • 3-kamerappartement • 2 slaapkamers • Balkon op het zuid-westen • Energielabel A - Inkomensrichtlijnen - • Om in aanmerking te komen voor deze woning is het goed te weten dat we hiervoor inkomensrichtlijnen hanteren. Als alleenverdiener bedraagt je bruto maands",
-   "extra": {
-    "income_requirement": true,
-    "label": "direct beschikbaar"
-   },
-   "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2184033.jpg",
-   "postcode": null,
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1580,
-   "property_type": null,
-   "rooms": 3,
-   "source": "vanderlinden",
-   "source_id": "2612",
-   "title": "Zeeburgerkade 1334, Amsterdam",
-   "uid": "vanderlinden:2612",
-   "url": "https://www.vanderlinden.nl/huurwoning/Zeeburgerkade-1334-Amsterdam/2612/"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": null,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "vanderlinden:2642": {
   "best_tier": "great",
   "evidence": {
@@ -6745,7 +6691,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6798,7 +6744,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6911,7 +6857,7 @@
    "precision": "address",
    "q": "[\"zuidplein\",\"272\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Zuidplein 272",
    "area_m2": 98,
@@ -7679,7 +7625,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7737,7 +7683,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -7855,7 +7801,7 @@
    "precision": "address",
    "q": "[\"buitenbassinweg\",\"320\",\"3063tc\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Buitenbassinweg 320",
    "area_m2": 81,
@@ -8397,7 +8343,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -8456,7 +8402,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -8574,7 +8520,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -8694,7 +8640,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-13T11:05:57Z",
+  "last_seen": "2026-12-13T11:16:09Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
