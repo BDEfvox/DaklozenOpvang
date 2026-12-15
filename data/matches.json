@@ -116,7 +116,7 @@
    "precision": "street",
    "q": "[\"loosduinseweg\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Loosduinseweg",
    "area_m2": 144,
@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -532,7 +532,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -1665,7 +1665,7 @@
    "precision": "street",
    "q": "[\"loenensestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Loenensestraat",
    "area_m2": 90,
@@ -1717,7 +1717,7 @@
    "precision": "street",
    "q": "[\"vkinsbergenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "V. Kinsbergenstraat",
    "area_m2": 90,
@@ -1821,7 +1821,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 83,
@@ -1873,7 +1873,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 89,
@@ -1925,7 +1925,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -1977,7 +1977,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -2029,7 +2029,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -2081,7 +2081,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -2292,7 +2292,7 @@
    "precision": "address",
    "q": "[\"nicolaasruychaverstraat\",\"88\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Nicolaas Ruychaverstraat 88",
    "area_m2": null,
@@ -4582,7 +4582,7 @@
    "precision": "address",
    "q": "[\"loosduinseweg\",\"69c\",\"2571aa\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Loosduinseweg 69 C",
    "area_m2": 82,
@@ -5205,7 +5205,7 @@
    "precision": "address",
    "q": "[\"verhulstplein\",\"16q\",\"2517sc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Verhulstplein 16 Q",
    "area_m2": 78,
@@ -5958,7 +5958,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6253,7 +6253,7 @@
    "precision": "address",
    "q": "[\"burgemeesterbosstraat\",\"51\",\"3043gb\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Burgemeester Bosstraat 51",
    "area_m2": 70,
@@ -6610,7 +6610,7 @@
    "precision": "address",
    "q": "[\"oudesingel\",\"14\",\"2312ra\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Oude Singel 14",
    "area_m2": 75,
@@ -6794,7 +6794,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6853,7 +6853,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6912,7 +6912,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -7037,7 +7037,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -7094,7 +7094,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -7147,7 +7147,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -7203,7 +7203,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7256,7 +7256,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7369,7 +7369,7 @@
    "precision": "address",
    "q": "[\"zuidplein\",\"272\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Zuidplein 272",
    "area_m2": 98,
@@ -7664,7 +7664,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"25\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-15T21:03:59Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Maria Vincentiastraat 25",
    "area_m2": 73,
@@ -7675,7 +7675,7 @@
    "description": "Modern 3-kamerappartement op centrale locatie in Delft\nDit ruime 3-kamerappartement heeft een woonoppervlakte van 73 m² en biedt een comfortabele en moderne woonomgeving. De woning is voorzien van een stijlvolle afwerking en beschikt over alle gemakken voor prettig wonen.\nWoonkamer\nDe lichte woonkamer vormt het hart van de woning en biedt voldoende ruimte voor een gezellige zit- en eethoek. Dankzij de praktische indeling creëer je eenvoudig een comfortabel thuis.\nKeuken\nDe moderne, volledig ingerichte keuken is uitgerust met vijf inbouwapparaten en biedt alles wat je nodig hebt om uitgebreid te koken en te genieten van een maaltijd.\nSlaapkamers\nHet appartement beschikt over twee goed bemeten slaapkamers die naar wens kunnen worden ingericht als slaap-, werk- of hobbyruimte.\nBadkamer\nDe volledig betegelde badkamer is voorzien van een douche, een wastafel met spiegel en comfortabele vloerverwarming, wat zorgt voor extra gemak en luxe.\nOmgeving\nIn Bethelpark woon je op een ideale locatie, waar groen en stedelijke voorzieningen samenkomen. Het historische centrum van Delft bereik je al binnen 10 minuten fietsen, terwijl je in de directe omgeving volop kunt genieten van rust, natuur en alle dagelijkse voorzieningen.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 103,
+    "reactions": 104,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -7723,7 +7723,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7842,7 +7842,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"368\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-15T21:03:59Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Theodora Eigemanpad 368",
    "area_m2": 66,
@@ -7853,7 +7853,7 @@
    "description": "Modern 3-kamer appartement van circa 66 m²\nDit moderne 3-kamer appartement beschikt over een woonoppervlakte van circa 66 m² en biedt een comfortabele woonomgeving op een centrale locatie in Delft. De woning is voorzien van een complete keuken, een stijlvolle badkamer en een praktische indeling, waardoor je direct kunt genieten van comfortabel wonen.\nWoonkamer\nDe woonkamer is licht en ruim opgezet en biedt voldoende ruimte voor een gezellige zit- en eethoek. Dankzij de praktische indeling vormt deze ruimte het centrale punt van de woning.\nKeuken\nDe moderne keuken is volledig ingericht en voorzien van vijf inbouwapparaten. Hierdoor beschik je over alle gemakken die je nodig hebt voor het bereiden van dagelijkse maaltijden.\nSlaapkamer\nHet appartement beschikt over twee slaapkamers die naar wens kunnen worden ingericht als hoofdslaapkamer, kinderkamer, werkkamer of logeerkamer.\nBadkamer\nDe volledig betegelde badkamer is voorzien van een douche, wastafel met spiegel en comfortabele vloerverwarming, wat zorgt voor extra gemak en comfort.\nOmgeving\nIn Bethelpark woon je op een ideale locatie tussen stad en groen. Je geniet hier van een rustige woonomgeving met diverse voorzieningen binnen handbereik. Daarnaast bereik je het historische centrum van Delft binnen ongeveer 10 minuten fietsen, waar je kunt genieten van een breed aanbod aan winkels, horeca en culturele voorzieningen.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaa",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 97,
+    "reactions": 100,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -8136,7 +8136,7 @@
    "precision": "address",
    "q": "[\"laanvanwateringseveld\",\"644\",\"2548cm\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:03:59Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Laan van Wateringse Veld 644",
    "area_m2": 109,
@@ -8196,7 +8196,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8254,7 +8254,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8973,7 +8973,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -9032,7 +9032,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -9152,7 +9152,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -9213,7 +9213,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -9333,7 +9333,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-15T21:55:48Z",
+  "last_seen": "2026-12-15T22:05:53Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
