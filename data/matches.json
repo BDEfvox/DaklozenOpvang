@@ -116,7 +116,7 @@
    "precision": "street",
    "q": "[\"loosduinseweg\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Loosduinseweg",
    "area_m2": 144,
@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -532,7 +532,7 @@
    "precision": "street",
    "q": "[\"bachstraat\",\"\",\"\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Bachstraat",
    "area_m2": 68,
@@ -1665,7 +1665,7 @@
    "precision": "street",
    "q": "[\"loenensestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Loenensestraat",
    "area_m2": 90,
@@ -1717,7 +1717,7 @@
    "precision": "street",
    "q": "[\"vkinsbergenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "V. Kinsbergenstraat",
    "area_m2": 90,
@@ -1821,7 +1821,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 83,
@@ -1873,7 +1873,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 89,
@@ -1925,7 +1925,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -1977,7 +1977,7 @@
    "precision": "street",
    "q": "[\"mauritsstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Mauritsstraat",
    "area_m2": 37,
@@ -2029,7 +2029,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -2081,7 +2081,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -2292,7 +2292,7 @@
    "precision": "address",
    "q": "[\"nicolaasruychaverstraat\",\"88\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Nicolaas Ruychaverstraat 88",
    "area_m2": null,
@@ -5205,7 +5205,7 @@
    "precision": "address",
    "q": "[\"verhulstplein\",\"16q\",\"2517sc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:05:20Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Verhulstplein 16 Q",
    "area_m2": 78,
@@ -5958,7 +5958,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6253,7 +6253,7 @@
    "precision": "address",
    "q": "[\"burgemeesterbosstraat\",\"51\",\"3043gb\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Burgemeester Bosstraat 51",
    "area_m2": 70,
@@ -6610,7 +6610,7 @@
    "precision": "address",
    "q": "[\"oudesingel\",\"14\",\"2312ra\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Oude Singel 14",
    "area_m2": 75,
@@ -6777,6 +6777,69 @@
   ],
   "price_drop_from": null
  },
+ "kamernet:2426078": {
+  "best_tier": "ok",
+  "evidence": {
+   "max_age": "Aantal huurders: 3 personen · Leeftijd: 18 - 28 jaar · Geslacht: Niet belangrijk · Bezigheid: Student",
+   "max_persons": "Aantal huurders: 3 personen · Leeftijd: 18 - 28 jaar · Geslacht: Niet belangrijk · Bezigheid: Student",
+   "students_only": "Aantal huurders: 3 personen · Leeftijd: 18 - 28 jaar · Geslacht: Niet belangrijk · Bezigheid: Student"
+  },
+  "first_seen": "2026-12-16T08:26:14Z",
+  "flags": [
+   "students_only",
+   "max_age:28",
+   "max_persons:3",
+   "short_term",
+   "suspicious_price",
+   "rent_unclear"
+  ],
+  "geo": {
+   "lat": 52.10575571,
+   "lon": 4.27835198,
+   "precision": "address",
+   "q": "[\"marcelisstraat\",\"87\",\"2586rs\",\"denhaag\"]"
+  },
+  "last_seen": "2026-12-16T08:26:14Z",
+  "listing": {
+   "address": "Marcelisstraat 87",
+   "area_m2": 83,
+   "available_from": "2027-02-15",
+   "available_until": "2027-07-22",
+   "bedrooms": 3,
+   "city": "den-haag",
+   "description": "APARTMENT FOR INTERNATIONAL STUDENTS IN THE HAGUE\nAbout the accommodation\nDiscover this inviting and well-designed apartment that perfectly balances comfort, functionality, and privacy. With a convenient ground-floor entrance leading to a first-floor living space, this fully furnished accommodation offers everything you need for a relaxed lifestyle. The bright and cozy living area features a comfortable sofa, TV, coffee table, and a dedicated workstation, making it ideal for both relaxation and productivity. A dining area is also thoughtfully included for shared meals. The apartment includes well-sized bedrooms with wardrobes, and the landlord can accommodate up to three tenants by adding an extra bed. A unique mezzanine level adds charm and provides additional storage space. Step onto your private rooftop terrace, perfect for fresh air, study breaks, or simply enjoying the sun.\nMoreover, this spacious property features two regular bedrooms and one semi-studio bedroom equipped with its own kitchen, offering both comfort and flexibility. It also includes two bathrooms and two separate toilets, ensuring convenience for three occupants.\nThe apartment is complemented by a fully equipped open kitchen with modern appliances, including a combi-microwave and induction cooktop. The private bathroom features a walk-in shower, washbasin with mirror, heating rack, and a washing machine for your convenience. All private areas, including the living room, bedrooms, bathroom, and terrace, are secured with a digital code lock and key tag, ensuring both comfort and safety. This property is an excellent choice for those seeking a stylish, practical, and flexible living space.\nLocation\nSituated in the charming Visserijbuurt neighborhood, this apartment offers an ideal location for students attending Hotelschool The Hague or any other university. With public transportation just a few minutes away, including tram lines 1, 9, and bus 22, easy access to your campus is guaranteed. The stunning Scheveningen beach is within walking distance, allowing you to enjoy leisurely strolls or soak up the sun whenever you desire. Immerse yourself in the vibrant coastal atmosphere and take advantage of the nearby attractions and activities. For your everyday needs, you'll find a range of shops conveniently located in the vicinity, such as Albert Heijn supermarket (4 minutes on foot).\nDistance to\nHotelschool The Hague by bike 4 min (1,2km)\nLeiden University by bike 17 min (5,1km)\nInHolland University by bike 19 min (6,2km)\nTHUAS by bike 20 min (6,3km)\nSupermarket Albert Heijn by foot 2 min (350m)\nTram 1 by foot 2 min (350m)\nBus 22 by foot 2 min (220m)\nDen Haag Central Train Station by bike 15 min (4,8km)",
+   "extra": {
+    "max_persons": 3,
+    "site_facts": "Aantal huurders: 3 personen · Leeftijd: 18 - 28 jaar · Geslacht: Niet belangrijk · Bezigheid: Student",
+    "site_max_age": 28,
+    "site_students_only": true,
+    "student_house": false
+   },
+   "furnished": "furnished",
+   "image_url": "https://resources.kamernet.nl/image/d3e72b83-0465-4547-b5db-bcfcbcab0d92/resize/422-225",
+   "postcode": "2586RS",
+   "posted_at": null,
+   "price_includes_utilities": false,
+   "price_total": 28,
+   "property_type": "apartment",
+   "rooms": null,
+   "source": "kamernet",
+   "source_id": "2426078",
+   "title": "Appartement te huur: Marcelisstraat",
+   "uid": "kamernet:2426078",
+   "url": "https://kamernet.nl/huren/appartement-den-haag/marcelisstraat/appartement-2426078"
+  },
+  "matches": [
+   {
+    "extra_pp": 0,
+    "persons": 2,
+    "price_pp": null,
+    "search": "2 people",
+    "tier": "ok"
+   }
+  ],
+  "price_drop_from": null
+ },
  "livresidential:karel-de-stouteplein-15-a-3082rm-rotterdam": {
   "best_tier": "great",
   "evidence": {
@@ -6794,7 +6857,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6853,7 +6916,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6912,7 +6975,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -7037,7 +7100,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -7094,7 +7157,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -7147,7 +7210,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -7203,7 +7266,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7256,7 +7319,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7369,7 +7432,7 @@
    "precision": "address",
    "q": "[\"zuidplein\",\"272\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Zuidplein 272",
    "area_m2": 98,
@@ -7723,7 +7786,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -8196,7 +8259,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8254,7 +8317,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8915,7 +8978,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"411\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Watertorenweg 411",
    "area_m2": 103,
@@ -8974,7 +9037,7 @@
    "precision": "address",
    "q": "[\"watertorenweg\",\"533\",\"3063hd\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Watertorenweg 533",
    "area_m2": 95,
@@ -9094,7 +9157,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -9155,7 +9218,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -9275,7 +9338,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-16T08:16:02Z",
+  "last_seen": "2026-12-16T08:26:14Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
