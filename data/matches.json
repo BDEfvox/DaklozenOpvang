@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -617,57 +617,6 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 751,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "directwonen:521556": {
-  "best_tier": "ok",
-  "evidence": {},
-  "first_seen": "2026-11-18T12:50:24Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 51.88889904,
-   "lon": 4.49017308,
-   "precision": "street",
-   "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-18T13:00:52Z",
-  "listing": {
-   "address": "Zuidplein",
-   "area_m2": 85,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "rotterdam",
-   "description": "Een geweldig 3-kamer appartement beschikbaar gelegen aan het grootste winkelcentrum van Rotterdam; Zuidplein!\nRotterdam Zuid is een veelzijdige wijk die moderniteit, geschiedenis, culturele rijkdom en een scala aan uitgaansmogelijkheden combineert. Of je nu geïnteresseerd bent in het verkennen van hedendaagse stedelijke ontwikkelingen of je wilt onderdompelen in de diverse cultuur en geschiedenis van de stad, Rotterdam Zuid biedt een unieke en dynamische ervaring. Rotterdam Zuid is goed bereikbaar met verschillende vormen van openbaar vervoer, zoals trams, bussen en metrolijnen. Hierdoor is de woning gemakkelijk te bereiken vanuit andere delen van de stad.",
-   "extra": {
-    "age": "39 dagen geleden",
-    "smart_only": false
-   },
-   "furnished": "upholstered",
-   "image_url": "https://resources.directwonen.nl/image/a10cfb24-aa5d-461d-acfc-0c953209e1d0",
-   "postcode": null,
-   "posted_at": null,
-   "price_includes_utilities": false,
-   "price_total": 1475,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "directwonen",
-   "source_id": "521556",
-   "title": "Appartement Zuidplein, Rotterdam",
-   "uid": "directwonen:521556",
-   "url": "https://directwonen.nl/huurwoningen-huren/rotterdam/zuidplein/appartement-521556"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 738,
     "search": "2 people",
     "tier": "ok"
    }
@@ -1873,7 +1822,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 89,
@@ -2029,7 +1978,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -2081,7 +2030,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -2133,7 +2082,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -2185,7 +2134,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -2396,7 +2345,7 @@
    "precision": "address",
    "q": "[\"nicolaasruychaverstraat\",\"88\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Nicolaas Ruychaverstraat 88",
    "area_m2": null,
@@ -4086,7 +4035,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -5830,60 +5779,6 @@
   ],
   "price_drop_from": null
  },
- "kamernet:2419433": {
-  "best_tier": "ok",
-  "evidence": {},
-  "first_seen": "2026-11-18T12:50:24Z",
-  "flags": [
-   "max_persons:8",
-   "short_term",
-   "utilities_included"
-  ],
-  "geo": {
-   "lat": 52.07792525,
-   "lon": 4.26524676,
-   "precision": "address",
-   "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-18T13:00:52Z",
-  "listing": {
-   "address": "Sneeuwbalstraat 48",
-   "area_m2": 98,
-   "available_from": "2026-12-20",
-   "available_until": "2027-01-03",
-   "bedrooms": 2,
-   "city": "den-haag",
-   "description": "Tijdelijke gemeubileerd appartement te huur Wil je rond Kerst en Oud&Nieuw tijd doorbrengen in Den Haag, vlakbij de duinen en zee? Dan ben je hier op het goede adres! Wij verhuren ons fijne appartement in de bloemenbuurt voor twee weken. Het appartement heeft twee slaapkamers en één kleding/werkkamer, een badkamer, separaat toilet en een mooie open woonkeuken. Het is een hele fijne buurt met de Fahrenheitstraat (incl Albert Heijn) op 5 minuten lopen vanaf het appartement. Mocht je interesse hebben, neem dan contact op! :)",
-   "extra": {
-    "deposit": 8,
-    "max_persons": 8,
-    "student_house": false
-   },
-   "furnished": "furnished",
-   "image_url": "https://resources.kamernet.nl/image/507eeddd-036f-4bd3-a9a8-e066534a014f/resize/422-225",
-   "postcode": "2565WC",
-   "posted_at": null,
-   "price_includes_utilities": true,
-   "price_total": 1500,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "kamernet",
-   "source_id": "2419433",
-   "title": "Appartement te huur: Sneeuwbalstraat",
-   "uid": "kamernet:2419433",
-   "url": "https://kamernet.nl/huren/appartement-den-haag/sneeuwbalstraat/appartement-2419433"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 750,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "kamernet:2419482": {
   "best_tier": "ok",
   "evidence": {
@@ -5903,7 +5798,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6198,7 +6093,7 @@
    "precision": "address",
    "q": "[\"burgemeesterbosstraat\",\"51\",\"3043gb\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Burgemeester Bosstraat 51",
    "area_m2": 70,
@@ -6802,7 +6697,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6861,7 +6756,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6920,7 +6815,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -7045,7 +6940,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -7102,7 +6997,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -7155,7 +7050,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -7211,7 +7106,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7264,7 +7159,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7278,7 +7173,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/thumb.php?fileid=2305462&soort=huur&map=414x276&output=1",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2305462.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -7731,7 +7626,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -8204,7 +8099,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8262,7 +8157,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -9102,7 +8997,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -9163,7 +9058,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -9283,7 +9178,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T12:58:58Z",
+  "last_seen": "2026-12-18T13:10:02Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
