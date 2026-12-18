@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1978,7 +1978,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -2030,7 +2030,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -2082,7 +2082,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -2092,7 +2092,7 @@
    "city": "rotterdam",
    "description": null,
    "extra": {
-    "age": null,
+    "age": "2 dagen geleden",
     "details_unavailable": true,
     "smart_only": true
    },
@@ -2134,7 +2134,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -2186,7 +2186,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -2397,7 +2397,7 @@
    "precision": "address",
    "q": "[\"nicolaasruychaverstraat\",\"88\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Nicolaas Ruychaverstraat 88",
    "area_m2": null,
@@ -4087,7 +4087,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -5850,7 +5850,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6145,7 +6145,7 @@
    "precision": "address",
    "q": "[\"burgemeesterbosstraat\",\"51\",\"3043gb\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Burgemeester Bosstraat 51",
    "area_m2": 70,
@@ -6749,7 +6749,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6808,7 +6808,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6867,7 +6867,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6992,7 +6992,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -7102,7 +7102,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -7158,7 +7158,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7211,7 +7211,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7225,7 +7225,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2305684.jpg",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2305758.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -7619,7 +7619,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"25\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-18T14:03:28Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Maria Vincentiastraat 25",
    "area_m2": 73,
@@ -7630,7 +7630,7 @@
    "description": "Modern 3-kamerappartement op centrale locatie in Delft\nDit ruime 3-kamerappartement heeft een woonoppervlakte van 73 m² en biedt een comfortabele en moderne woonomgeving. De woning is voorzien van een stijlvolle afwerking en beschikt over alle gemakken voor prettig wonen.\nWoonkamer\nDe lichte woonkamer vormt het hart van de woning en biedt voldoende ruimte voor een gezellige zit- en eethoek. Dankzij de praktische indeling creëer je eenvoudig een comfortabel thuis.\nKeuken\nDe moderne, volledig ingerichte keuken is uitgerust met vijf inbouwapparaten en biedt alles wat je nodig hebt om uitgebreid te koken en te genieten van een maaltijd.\nSlaapkamers\nHet appartement beschikt over twee goed bemeten slaapkamers die naar wens kunnen worden ingericht als slaap-, werk- of hobbyruimte.\nBadkamer\nDe volledig betegelde badkamer is voorzien van een douche, een wastafel met spiegel en comfortabele vloerverwarming, wat zorgt voor extra gemak en luxe.\nOmgeving\nIn Bethelpark woon je op een ideale locatie, waar groen en stedelijke voorzieningen samenkomen. Het historische centrum van Delft bereik je al binnen 10 minuten fietsen, terwijl je in de directe omgeving volop kunt genieten van rust, natuur en alle dagelijkse voorzieningen.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 107,
+    "reactions": 108,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -7678,7 +7678,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7689,7 +7689,7 @@
    "description": "Op zoek naar een comfortabel appartement met twee slaapkamers en een fijne buitenruimte? In het Bethelpark in Delft vind je dit appartement met een woonoppervlakte van circa 65 à 66 m². De woning beschikt over een praktische indeling, een lichte woonkamer met open keuken en een balkon van circa 6 m².\nIndeling\nBij binnenkomst kom je in de hal, die toegang biedt tot de verschillende vertrekken. De woonkamer vormt samen met de open keuken een prettige leefruimte, waar je voldoende mogelijkheden hebt om een gezellige zithoek en een eethoek te creëren. Vanuit de woonkamer heb je toegang tot het balkon, waar je heerlijk buiten kunt zitten.\nHet appartement beschikt over twee slaapkamers. De hoofdslaapkamer biedt ruimte voor een tweepersoonsbed en een kledingkast. De tweede slaapkamer is ideaal als werk-, logeer- of extra slaapkamer.\nDe badkamer is bereikbaar vanuit de hal. Daarnaast beschikt de woning over een separaat toilet en een praktische inpandige berging met aansluitingen voor een wasmachine en droger.\nBuitenruimte\nHet balkon van circa 6 m² vormt een fijne aanvulling op de woonruimte. Hier kun je genieten van de buitenlucht en een gezellig zitje creëren.\nOmgeving\nHet appartement is gelegen aan het Theodora Eigemanpad in het Bethelpark in Delft. Hier geniet je van een woonomgeving met de stad binnen bereik.\nBijzonderheden\nMet twee slaapkamers, een open keuken, een praktische berging en een eigen balkon biedt dit appartement een comfortabele woonruimte. Een fijne plek voor wie op zoek is naar een appartement in Delft!\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 99,
+    "reactions": 100,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -7797,7 +7797,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"368\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-18T14:03:28Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Theodora Eigemanpad 368",
    "area_m2": 66,
@@ -7808,7 +7808,7 @@
    "description": "Modern 3-kamer appartement van circa 66 m²\nDit moderne 3-kamer appartement beschikt over een woonoppervlakte van circa 66 m² en biedt een comfortabele woonomgeving op een centrale locatie in Delft. De woning is voorzien van een complete keuken, een stijlvolle badkamer en een praktische indeling, waardoor je direct kunt genieten van comfortabel wonen.\nWoonkamer\nDe woonkamer is licht en ruim opgezet en biedt voldoende ruimte voor een gezellige zit- en eethoek. Dankzij de praktische indeling vormt deze ruimte het centrale punt van de woning.\nKeuken\nDe moderne keuken is volledig ingericht en voorzien van vijf inbouwapparaten. Hierdoor beschik je over alle gemakken die je nodig hebt voor het bereiden van dagelijkse maaltijden.\nSlaapkamer\nHet appartement beschikt over twee slaapkamers die naar wens kunnen worden ingericht als hoofdslaapkamer, kinderkamer, werkkamer of logeerkamer.\nBadkamer\nDe volledig betegelde badkamer is voorzien van een douche, wastafel met spiegel en comfortabele vloerverwarming, wat zorgt voor extra gemak en comfort.\nOmgeving\nIn Bethelpark woon je op een ideale locatie tussen stad en groen. Je geniet hier van een rustige woonomgeving met diverse voorzieningen binnen handbereik. Daarnaast bereik je het historische centrum van Delft binnen ongeveer 10 minuten fietsen, waar je kunt genieten van een breed aanbod aan winkels, horeca en culturele voorzieningen.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaa",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 107,
+    "reactions": 110,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -8091,7 +8091,7 @@
    "precision": "address",
    "q": "[\"laanvanwateringseveld\",\"644\",\"2548cm\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T14:03:28Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Laan van Wateringse Veld 644",
    "area_m2": 109,
@@ -8151,7 +8151,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8209,7 +8209,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8220,7 +8220,7 @@
    "description": "Modern wonen met comfort in Den Haag!\nOp zoek naar een modern appartement op een fijne locatie in Den Haag? Dan is dit driekamerappartement in het appartementencomplex De Stadhouders zeker een kijkje waard! Met een woonoppervlakte van ca. 59 m², twee slaapkamers en een heerlijk balkon heb je hier alles voor comfortabel wonen.\nVia de hal bereik je de verschillende vertrekken. De ruime woonkamer staat in open verbinding met de luxe witte Olympia Bruynzeel keuken, voorzien van diverse inbouwapparatuur. Vanuit de woonkamer heb je direct toegang tot het balkon. Verder beschikt het appartement over twee slaapkamers, een moderne badkamer met inloopdouche en wastafel, een separaat toilet en een praktische wasruimte. Ook aan comfort is gedacht: de woning is voorzien van vloerverwarming.\nDe ligging maakt het plaatje compleet! Op korte loopafstand vind je de gezellige Frederik Hendriklaan, ook wel bekend als De Fred. Hier kun je terecht voor diverse winkels, speciaalzaken, supermarkten en horecagelegenheden. Ook het centrum van Den Haag en het strand van Scheveningen zijn eenvoudig bereikbaar met de fiets of het openbaar vervoer.\nBij het appartement hoort een verplichte parkeerplaats in de ondergrondse parkeergarage.\nLet op: De getoonde foto's zijn van een ander appartement van hetzelfde type en dienen ter illustratie.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail ge",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 65,
+    "reactions": 67,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -9049,7 +9049,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -9110,7 +9110,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -9230,7 +9230,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-18T14:55:16Z",
+  "last_seen": "2026-12-18T15:05:27Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
