@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1776,7 +1776,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -2299,7 +2299,7 @@
    "precision": "address",
    "q": "[\"nicolaasruychaverstraat\",\"88\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Nicolaas Ruychaverstraat 88",
    "area_m2": null,
@@ -3830,7 +3830,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -3883,7 +3883,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -4042,7 +4042,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -5699,7 +5699,7 @@
    "precision": "address",
    "q": "[\"sneeuwbalstraat\",\"48\",\"2565wc\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Sneeuwbalstraat 48",
    "area_m2": 98,
@@ -6598,7 +6598,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6657,7 +6657,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6716,7 +6716,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6841,7 +6841,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6898,7 +6898,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6951,7 +6951,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -7007,7 +7007,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7060,7 +7060,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7468,7 +7468,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"25\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-19T12:01:14Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Maria Vincentiastraat 25",
    "area_m2": 73,
@@ -7527,7 +7527,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7646,7 +7646,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"368\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-19T12:01:14Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Theodora Eigemanpad 368",
    "area_m2": 66,
@@ -8000,7 +8000,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8058,7 +8058,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8397,64 +8397,6 @@
     "price_pp": 582,
     "search": "2 people",
     "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "vesteda:185954": {
-  "best_tier": "ok",
-  "evidence": {
-   "service_costs": "Servicekosten p.m.: € 108,- (Vesteda lists them next to the rent)"
-  },
-  "first_seen": "2026-11-19T09:42:19Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:108"
-  ],
-  "geo": {
-   "lat": 52.06647072,
-   "lon": 4.34645206,
-   "precision": "street",
-   "q": "[\"saturnusstraat\",\"241204\",\"2516ah\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-19T12:58:58Z",
-  "listing": {
-   "address": "Saturnusstraat 241204",
-   "area_m2": 80,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "den-haag",
-   "description": "Geniet van alle gemakken van nieuwbouw en kies voor Binck Poort.\nDit fijne huurappartement biedt u een harmonieuze mix van comfort en stijl. Deze woning heeft een oppervlakte van 79 m² waar u heerlijk kunt wonen.\nGeniet van de aangrenzende balkongelegen op het zuidoosten. De zonnestralen dansen door de grote ramen en verlichten de open woonkamer. De keuken is van vele gemakken voorzien. Een kunststof aanrechtblad in stoer beton grijs vormt het podium voor uw culinaire creaties. De keuken heeft een koelkast met vriesvak, vaatwasser, oven-magnetroncombi, een inductiekookplaat en spoelbak.\nDe hoofdslaapkamer is groot genoeg voor een tweepersoonsbed en een elegante kledingkast. De moderne badkamer heeft een inloopdouche en een wastafel. De andere slaapkamer kan als kinderkamer, thuiskantoor of hobbykamer worden ingevuld.\nEr is ook een apart toilet, een meterkast en een handige berging voor uw wasmachine, droger en andere installaties. Alles netjes op zijn plek. De woning is voorzien van vloerverwarming wat zorgt voor een aangenaam binnenklimaat.",
-   "extra": {
-    "complex": "Binck Poort",
-    "income_requirement": true,
-    "service_costs": 108,
-    "service_costs_note": "Servicekosten p.m.: € 108,- (Vesteda lists them next to the rent)",
-    "service_costs_on_top": true,
-    "status": 1
-   },
-   "furnished": null,
-   "image_url": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/bd/bd22cdb3031326082f72d42f1e231d52/o/1a3a8657-edit.jpg?rmode=crop&width=570&height=276&hmac=14adc5fad59ee178b753d3e03e48c809378e875dbfa2b782668e261984608f66",
-   "postcode": "2516AH",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1445,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "vesteda",
-   "source_id": "185954",
-   "title": "Appartement Saturnusstraat 241204, 's-gravenhage",
-   "uid": "vesteda:185954",
-   "url": "https://www.vesteda.com/nl/huurwoningen-den-haag/binck-poort/saturnusstraat-241204-s-gravenhage-185954"
-  },
-  "matches": [
-   {
-    "extra_pp": 54,
-    "persons": 2,
-    "price_pp": 723,
-    "search": "2 people",
-    "tier": "ok"
    }
   ],
   "price_drop_from": null
@@ -8898,7 +8840,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8959,7 +8901,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"52\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Betaplein 52",
    "area_m2": 76,
@@ -9079,7 +9021,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-19T12:52:52Z",
+  "last_seen": "2026-12-19T13:03:05Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
