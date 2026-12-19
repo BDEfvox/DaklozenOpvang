@@ -2,8 +2,8 @@
  "email_links": {},
  "household_private": true,
  "last_digest_date": "2026-12-19",
- "last_run": "2026-12-19T11:10:04Z",
- "last_write": "2026-12-19T11:10:04Z",
+ "last_run": "2026-12-19T11:20:28Z",
+ "last_write": "2026-12-19T11:20:28Z",
  "new_matches": {
   "2026-12-05": {
    "den-haag": 3
@@ -63,7 +63,7 @@
   },
   "2026-12-19": {
    "amsterdam": 1,
-   "den-haag": 1
+   "den-haag": 2
   }
  }
 }
