@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1776,7 +1776,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -3830,7 +3830,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -3883,7 +3883,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -4042,7 +4042,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -5214,63 +5214,6 @@
     "price_pp": 717,
     "search": "2 people",
     "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "ikwilhuren:b1b38e764c10bfbc6b96a585c77bafde": {
-  "best_tier": "great",
-  "evidence": {
-   "service_costs": "Servicekosten € € 52,- /mnd per maand (MVGM lists them next to the rent)"
-  },
-  "first_seen": "2026-11-19T16:49:29Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:52"
-  ],
-  "geo": {
-   "lat": 51.9075954,
-   "lon": 4.52447054,
-   "precision": "address",
-   "q": "[\"hogefilterweg\",\"658\",\"3063km\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-20T13:17:45Z",
-  "listing": {
-   "address": "Hoge Filterweg 658",
-   "area_m2": 84,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Bent u op zoek naar een ruime woning op een prettige locatie? Dan is deze woning aan de Hoge Filterweg 658 wellicht iets voor u!\nDeze woning beschikt over een woonoppervlakte van 84 m² en biedt 2 slaapkamers. De praktische indeling zorgt voor voldoende leefruimte en maakt de woning geschikt voor zowel alleenstaanden, stellen als kleine gezinnen.\nDe huurprijs bedraagt € 1.250,- per maand, exclusief € 52,- servicekosten per maand.\nDe woning heeft een energielabel D.\nOmgeving\nDe woning is gelegen in een prettige woonomgeving met diverse voorzieningen in de nabije omgeving. Winkels, openbaar vervoer, scholen en uitvalswegen zijn goed bereikbaar, wat zorgt voor een comfortabele en praktische woonlocatie. Daarnaast zijn er verschillende recreatiemogelijkheden in de omgeving aanwezig.\nBeschikbaarheid\nDe woning is per direct beschikbaar.\nInteresse?\nBent u geïnteresseerd in deze woning? Dan kunt u eenvoudig een bezichtigingsaanvraag indienen via onze website. Wij nemen vervolgens zo spoedig mogelijk contact met u op over de verdere procedure.\nGraag wijzen wij u erop dat de informatie en afbeeldingen op de website ter indicatie zijn en dat hieraan geen rechten kunnen worden ontleend.",
-   "extra": {
-    "availability": "Direct beschikbaar",
-    "income_requirement": true,
-    "service_costs": 52,
-    "service_costs_note": "Servicekosten € € 52,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://b.static.nbo.nl/media/d3/d33b7015e1acd7ec352938c137c5cf12/768x510/thumb.jpg",
-   "postcode": "3063KM",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1250,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "b1b38e764c10bfbc6b96a585c77bafde",
-   "title": "Appartement Hoge Filterweg 658, Rotterdam",
-   "uid": "ikwilhuren:b1b38e764c10bfbc6b96a585c77bafde",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3063km-658-hoge-filterweg-b1b38e764c10bfbc6b96a585c77bafde/"
-  },
-  "matches": [
-   {
-    "extra_pp": 26,
-    "persons": 2,
-    "price_pp": 625,
-    "search": "2 people",
-    "tier": "great"
    }
   ],
   "price_drop_from": null
@@ -6540,7 +6483,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6599,7 +6542,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6658,7 +6601,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6783,7 +6726,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6840,7 +6783,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6893,7 +6836,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6949,7 +6892,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -7002,7 +6945,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7469,7 +7412,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7942,7 +7885,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -8000,7 +7943,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8782,7 +8725,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8963,7 +8906,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:15:23Z",
+  "last_seen": "2026-12-20T13:26:10Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
