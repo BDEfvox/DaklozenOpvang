@@ -272,7 +272,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1724,7 +1724,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -1776,7 +1776,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -2915,59 +2915,6 @@
   ],
   "price_drop_from": null
  },
- "email_alerts:funda-80049521": {
-  "best_tier": "great",
-  "evidence": {},
-  "first_seen": "2026-11-16T03:47:25Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.30686778,
-   "lon": 4.97965987,
-   "precision": "address",
-   "q": "[\"leusdenhof\",\"326\",\"\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-11-20T23:39:33Z",
-  "listing": {
-   "address": "Leusdenhof 326",
-   "area_m2": 88,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "amsterdam",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "funda",
-    "site_prefiltered": true,
-    "via": "Funda"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-16T03:43:56Z",
-   "price_includes_utilities": null,
-   "price_total": 1095,
-   "property_type": "apartment",
-   "rooms": 4,
-   "source": "email_alerts",
-   "source_id": "funda-80049521",
-   "title": "Funda: Leusdenhof 326",
-   "uid": "email_alerts:funda-80049521",
-   "url": "https://www.funda.nl/detail/huur/amsterdam/appartement-leusdenhof-326/80049521"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 548,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "email_alerts:funda-80056397": {
   "best_tier": "great",
   "evidence": {},
@@ -3778,7 +3725,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -3831,7 +3778,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -3990,7 +3937,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -6317,7 +6264,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6376,7 +6323,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6435,7 +6382,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6560,7 +6507,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6617,7 +6564,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6670,7 +6617,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6726,7 +6673,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6779,7 +6726,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7246,7 +7193,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7719,7 +7666,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7777,7 +7724,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8559,7 +8506,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8740,7 +8687,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T23:29:03Z",
+  "last_seen": "2026-12-20T23:49:29Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
