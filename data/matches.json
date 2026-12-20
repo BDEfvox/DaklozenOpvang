@@ -324,7 +324,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1776,7 +1776,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -3830,7 +3830,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -3883,7 +3883,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -4042,7 +4042,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -4583,63 +4583,6 @@
   ],
   "price_drop_from": null
  },
- "ikwilhuren:322f0095871659da6a7a35a41f209579": {
-  "best_tier": "great",
-  "evidence": {
-   "service_costs": "Servicekosten € € 85,- /mnd per maand (MVGM lists them next to the rent)"
-  },
-  "first_seen": "2026-11-19T16:49:29Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:85"
-  ],
-  "geo": {
-   "lat": 52.0394148,
-   "lon": 4.25175612,
-   "precision": "address",
-   "q": "[\"randveen\",\"808\",\"2544rm\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-20T13:28:09Z",
-  "listing": {
-   "address": "Randveen 808",
-   "area_m2": 70,
-   "available_from": "2026-12-22",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "den-haag",
-   "description": "Ruim en modern appartement aan de Randveen 808 in Den Haag\nAan de Randveen 808 in Den Haag bieden wij dit moderne appartement aan. De woning heeft een woonoppervlakte van circa 70 m² en biedt een prettige woonomgeving met diverse voorzieningen in de nabije omgeving.\nHet appartement is gelegen in een woonomgeving waar verschillende voorzieningen, zoals winkels, openbaar vervoer en andere dagelijkse faciliteiten, goed bereikbaar zijn. Ook zijn er in de omgeving diverse mogelijkheden om te wandelen en te recreëren. Hierdoor is de woning geschikt voor wie comfortabel wil wonen met voorzieningen binnen handbereik.\nDe woning beschikt over een energielabel A++, wat bijdraagt aan energiezuinig wonen.\nDe maandelijkse huurprijs bedraagt € 1.333,55.\nDe woning is beschikbaar per 22 december 2026.\nBent u geïnteresseerd in deze woning? Dan kunt u eenvoudig via onze website een bezichtigingsaanvraag indienen.\nLet op: De informatie en afbeeldingen op onze website zijn uitsluitend bedoeld ter indicatie. Aan de verstrekte informatie en getoonde afbeeldingen kunnen geen rechten worden ontleend.",
-   "extra": {
-    "availability": "Beschikbaar vanaf 22-12-2026",
-    "income_requirement": true,
-    "service_costs": 85,
-    "service_costs_note": "Servicekosten € € 85,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://c.static.nbo.nl/media/dd/ddfdbe5289dfaac2f94bed1d4146af08/768x510/thumb.jpg",
-   "postcode": "2544RM",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1249,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "322f0095871659da6a7a35a41f209579",
-   "title": "Appartement Randveen 808, Den Haag",
-   "uid": "ikwilhuren:322f0095871659da6a7a35a41f209579",
-   "url": "https://ikwilhuren.nu/object/den-haag-2544rm-808-randveen-322f0095871659da6a7a35a41f209579/"
-  },
-  "matches": [
-   {
-    "extra_pp": 42,
-    "persons": 2,
-    "price_pp": 625,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "ikwilhuren:37089435c11c287a4315d8393d85903e": {
   "best_tier": "great",
   "evidence": {
@@ -4807,63 +4750,6 @@
     "price_pp": 632,
     "search": "2 people",
     "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "ikwilhuren:6e62a6244ff15a2d04611908d347e7f6": {
-  "best_tier": "ok",
-  "evidence": {
-   "service_costs": "Servicekosten € € 100,- /mnd per maand (MVGM lists them next to the rent)"
-  },
-  "first_seen": "2026-11-19T16:49:29Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:100"
-  ],
-  "geo": {
-   "lat": 51.93507782,
-   "lon": 4.42850701,
-   "precision": "address",
-   "q": "[\"baanweg\",\"13e\",\"3042ab\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-20T13:28:09Z",
-  "listing": {
-   "address": "Baanweg 13 E",
-   "area_m2": 111,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 3,
-   "city": "rotterdam",
-   "description": "Op zoek naar een ruim en comfortabel appartement in Rotterdam? Dan is dit appartement aan de Baanweg 13-E wellicht precies wat u zoekt!\nDit ruime appartement beschikt over een woonoppervlakte van circa 111 m² en biedt dankzij de praktische indeling volop leefruimte. De woning beschikt over 3 slaapkamers, waardoor het appartement ideaal is voor wie behoefte heeft aan extra ruimte voor bijvoorbeeld een thuiswerkplek, logeerkamer of gezin.\nDe ruime woonkamer biedt voldoende mogelijkheden om een gezellige zit- en eethoek te creëren. De woning combineert comfortabel wonen met een praktische indeling en een prettige woonomgeving.\nDe omgeving\nHet appartement is gelegen in de wijk Overschie, in de buurt Kleinpolder. Deze omgeving kenmerkt zich door een combinatie van rustig wonen en goede bereikbaarheid.\nIn de directe omgeving vindt u diverse voorzieningen, waaronder supermarkten, winkels, scholen en horecagelegenheden. Ook zijn er verschillende mogelijkheden voor openbaar vervoer. Via de nabijgelegen uitvalswegen zijn andere delen van Rotterdam en omliggende steden goed bereikbaar.\nDankzij de gunstige ligging woont u hier op een praktische locatie, met dagelijkse voorzieningen binnen handbereik en het centrum van Rotterdam op relatief korte afstand.\nBent u enthousiast geworden over deze woning en wilt u graag een kijkje nemen?\nDan kunt u via onze website eenvoudig een bezichtigingsaanvraag indienen.\nGraag wijzen wij u erop dat de informatie en afbeeldingen op de website ter indicatie zijn en dat hieraan geen rechten kunnen worden ontleend.",
-   "extra": {
-    "availability": "Direct beschikbaar",
-    "income_requirement": true,
-    "service_costs": 100,
-    "service_costs_note": "Servicekosten € € 100,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://a.static.nbo.nl/media/dd/dd52515fdb734c3de5ba98d32258e830/768x510/thumb.jpg",
-   "postcode": "3042AB",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1450,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "6e62a6244ff15a2d04611908d347e7f6",
-   "title": "Appartement Baanweg 13 E, Rotterdam",
-   "uid": "ikwilhuren:6e62a6244ff15a2d04611908d347e7f6",
-   "url": "https://ikwilhuren.nu/object/rotterdam-3042ab-13-e-baanweg-6e62a6244ff15a2d04611908d347e7f6/"
-  },
-  "matches": [
-   {
-    "extra_pp": 50,
-    "persons": 2,
-    "price_pp": 725,
-    "search": "2 people",
-    "tier": "ok"
    }
   ],
   "price_drop_from": null
@@ -6483,7 +6369,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6542,7 +6428,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6601,7 +6487,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6726,7 +6612,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6783,7 +6669,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6836,7 +6722,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6892,7 +6778,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6945,7 +6831,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7412,7 +7298,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7885,7 +7771,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7943,7 +7829,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8725,7 +8611,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8906,7 +8792,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-20T13:26:10Z",
+  "last_seen": "2026-12-20T13:36:17Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
