@@ -272,7 +272,7 @@
    "precision": "street",
    "q": "[\"zuidplein\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Zuidplein",
    "area_m2": 86,
@@ -1724,7 +1724,7 @@
    "precision": "street",
    "q": "[\"beverstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Beverstraat",
    "area_m2": 70,
@@ -1776,7 +1776,7 @@
    "precision": "street",
    "q": "[\"baan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Baan",
    "area_m2": 68,
@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"beijerlandselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Beijerlandselaan",
    "area_m2": 80,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"franselaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Franselaan",
    "area_m2": 51,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -3725,7 +3725,7 @@
    "precision": "street",
    "q": "[\"eerstekeucheniusstraat\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Eerste Keucheniusstraat",
    "area_m2": 50,
@@ -3778,7 +3778,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -3937,7 +3937,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -6204,7 +6204,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6263,7 +6263,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6322,7 +6322,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6447,7 +6447,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6504,7 +6504,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6557,7 +6557,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-21T09:36:16Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6573,7 +6573,7 @@
     "site_facts": "Servicekosten €65,00 per maand"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2314211.jpg",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2314895.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -6613,7 +6613,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-21T09:36:16Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6627,7 +6627,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2314184.jpg",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2314881.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -6666,7 +6666,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-21T09:36:16Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6680,7 +6680,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2312728.jpg",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2314737.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -7133,7 +7133,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -7606,7 +7606,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7664,7 +7664,7 @@
    "precision": "address",
    "q": "[\"stadhoudersplantsoen\",\"228a\",\"2517sk\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Stadhoudersplantsoen 228 A",
    "area_m2": 60,
@@ -8188,6 +8188,65 @@
   ],
   "price_drop_from": null
  },
+ "vesteda:188676": {
+  "best_tier": "ok",
+  "evidence": {
+   "service_costs": "Servicekosten p.m.: € 57,- (Vesteda lists them next to the rent)"
+  },
+  "first_seen": "2026-12-21T09:56:53Z",
+  "flags": [
+   "income_requirement",
+   "service_costs:57"
+  ],
+  "geo": {
+   "lat": 51.8856435,
+   "lon": 4.50572902,
+   "precision": "address",
+   "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
+  },
+  "last_seen": "2026-12-21T09:56:53Z",
+  "listing": {
+   "address": "Groene Hilledijk 469 H",
+   "area_m2": 82,
+   "available_from": "2027-01-29",
+   "available_until": null,
+   "bedrooms": 3,
+   "city": "rotterdam",
+   "description": "Bent u op zoek naar een fijne woning met voldoende ruimte, een ruim balkon en alle gemakken van de stad binnen handbereik? Dan is deze woning aan de Groene Hilledijk in Rotterdam zeker iets voor u! Met een woonoppervlakte van circa 80 m², drie slaapkamers en energielabel A+++ heeft deze woning veel te bieden.\nDe woonkamer is een fijne plek om thuis te komen en staat in open verbinding met de keuken. Hierdoor lopen koken, eten en ontspannen op een natuurlijke manier in elkaar over. Daarnaast beschikt de woning over drie slaapkamers, ideaal voor een stel of een klein gezin. Ook is er een berging aanwezig voor het opbergen van extra spullen.\nHet ruime balkon is een heerlijke toevoeging aan de woning. Hier kunt u lekker buiten zitten, genieten van een kop koffie of na een lange dag even ontspannen.\nOok de omgeving heeft veel te bieden! De Groene Hilledijk ligt in Rotterdam-Zuid, waar u diverse winkels, supermarkten en andere dagelijkse voorzieningen vindt. Voor een middag winkelen kunt u terecht aan de Beijerlandselaan en voor een wandeling in het groen is Park de Valkeniersweide in Vreewijk een leuke bestemming. Ook de rest van Rotterdam biedt volop mogelijkheden voor een dagje uit, een gezellig diner of een bezoek aan een van de vele bezienswaardigheden.\nDe bereikbaarheid is eveneens prettig. Met het openbaar vervoer kunt u verschillende delen van Rotterdam bereiken. Reist u liever met de auto? Via de uitvalswegen richting de A15 en A16 kunt u verder reizen naar omliggende steden en andere bestemmingen.\nEnthousiast geworden? Schrijf u dan snel in en wie weet wordt dit binnenkort uw nieuwe thuis!\nComplex Aan de Dijk",
+   "extra": {
+    "api_notes": "Complex Aan de Dijk",
+    "complex": "Aan de Dijk",
+    "income_requirement": true,
+    "service_costs": 57,
+    "service_costs_note": "Servicekosten p.m.: € 57,- (Vesteda lists them next to the rent)",
+    "service_costs_on_top": true,
+    "status": 1
+   },
+   "furnished": null,
+   "image_url": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/51/5161467e556cee8ab52e46ef794e3466/o/aan-de-dijk.png?rmode=crop&width=570&height=276&hmac=5f90bbad7ae852d252c4a28e4a62fb35a19155b120ea00a1817ea7923d1ee649",
+   "postcode": "3075EA",
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1535,
+   "property_type": "apartment",
+   "rooms": null,
+   "source": "vesteda",
+   "source_id": "188676",
+   "title": "Appartement Groene Hilledijk 469 H, Rotterdam",
+   "uid": "vesteda:188676",
+   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/aan-de-dijk/groene-hilledijk-469-h-rotterdam-188676"
+  },
+  "matches": [
+   {
+    "extra_pp": 28,
+    "persons": 2,
+    "price_pp": 768,
+    "search": "2 people",
+    "tier": "ok"
+   }
+  ],
+  "price_drop_from": null
+ },
  "vesteda:2309": {
   "best_tier": "great",
   "evidence": {
@@ -8446,7 +8505,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8627,7 +8686,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-21T09:46:25Z",
+  "last_seen": "2026-12-21T09:56:53Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
