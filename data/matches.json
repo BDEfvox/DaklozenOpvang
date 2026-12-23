@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2069,6 +2069,58 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 793,
+    "search": "2 people",
+    "tier": "ok"
+   }
+  ],
+  "price_drop_from": null
+ },
+ "directwonen:525748": {
+  "best_tier": "ok",
+  "evidence": {},
+  "first_seen": "2026-12-23T15:15:58Z",
+  "flags": [
+   "bedrooms_unconfirmed"
+  ],
+  "geo": {
+   "lat": 51.91475712,
+   "lon": 4.43878876,
+   "precision": "street",
+   "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
+  },
+  "last_seen": "2026-12-23T15:15:58Z",
+  "listing": {
+   "address": "Mathenesserweg",
+   "area_m2": 60,
+   "available_from": null,
+   "available_until": null,
+   "bedrooms": null,
+   "city": "rotterdam",
+   "description": null,
+   "extra": {
+    "age": null,
+    "details_unavailable": true,
+    "smart_only": true
+   },
+   "furnished": null,
+   "image_url": "https://resources.directwonen.nl/image/dc67566c-804b-4ba3-a8f9-817a78a5147d",
+   "postcode": null,
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1500,
+   "property_type": "apartment",
+   "rooms": 3,
+   "source": "directwonen",
+   "source_id": "525748",
+   "title": "Appartement Mathenesserweg, Rotterdam",
+   "uid": "directwonen:525748",
+   "url": "https://directwonen.nl/huurwoningen-huren/rotterdam/mathenesserweg/appartement-525748"
+  },
+  "matches": [
+   {
+    "extra_pp": 0,
+    "persons": 2,
+    "price_pp": 750,
     "search": "2 people",
     "tier": "ok"
    }
@@ -3458,7 +3510,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3725,7 +3777,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -3831,7 +3883,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -4972,17 +5024,17 @@
    "precision": "address",
    "q": "[\"eefkamerbeekstraat\",\"206\",\"1095mp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Eef Kamerbeekstraat 206",
    "area_m2": 57,
-   "available_from": null,
+   "available_from": "2027-03-01",
    "available_until": null,
    "bedrooms": 2,
    "city": "amsterdam",
    "description": "Wonen in een nieuw en ruim appartement in het wooncomplex ‘’Woon&’’ op het Zeeburgereiland in de Sportheldenbuurt.\nHet appartement bevindt zich op de *1e* verdieping met een oppervlakte van ca. *58 m2*. Er is een ruime woonkamer met een open keuken en toegang tot een ruim balkon.\nOmgeving\nZeeburgereiland is een locatie volop in ontwikkeling, het sportpark wordt op dit moment gerealiseerd en ook de drie silo's op het eiland worden getransformeerd naar de \"Drie Koningen\". Een locatie waar je volop kan genieten, van sport, spel, horeca en voor de grotere winkelgebieden ben je in een mum van tijd op IJburg of in de Indische buurt.\nIndeling\nDe woning is gelegen op de eerste verdieping en te bereiken via een lift. Bij binnenkomst in de hal heb je toegang tot alle vertrekken, de woonkamer met open luxe keuken met Whirlpool apparatuur, te weten; afzuigkap, inductiekookplaat, vaatwasser en koelkast met vriesvak. grote openslaande deur naar het balkon geeft de woonkamer een licht en open gevoel. Tevens beschikt de woning over 1 slaapkamer met grote raampartijen, een luxe badkamer voorzien van wastafel en douche. In de hal kom je tevens bij de technische ruimte met de verdeler van de vloerverwarming, mechanische afzuiging en aansluiting van de wasmachine en droger. Daarnaast beschikt het appartement over een separaat toilet.\nBijzonderheden:\n- De inkomenseis voor deze woning is bij 1 bewoner 3,5x de kale huurprijs per maand en bij 2 bewoners 4,0x de kale huurprijs. Het tweede inkomen telt voor 100% mee in de berekening;\n- Lift aanwezig in complex;\n- Vloerverwarming in alle ruimtes, welke per ruimte geregeld kan worden;\n- 1 slaapkamer;\n- Ondergrondse parkeerplaats additioneel te huren voor € 150,- p/mnd.\nDe gebruikte foto's zijn ter indicatie, het appartement is momenteel nog bewoond.\nGraag wijzen wij u erop dat de informatie en afbeeldingen op de website ter indicatie zijn en dat hieraan geen rechten kunnen worden ontleend.",
    "extra": {
-    "availability": "Direct beschikbaar",
+    "availability": "Beschikbaar vanaf 01-03-2027",
     "income_requirement": true,
     "service_costs": 85,
     "service_costs_note": "Servicekosten € € 85,- /mnd per maand (MVGM lists them next to the rent)",
@@ -6160,7 +6212,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6219,7 +6271,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6278,7 +6330,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6341,7 +6393,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6451,7 +6503,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6507,7 +6559,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6560,7 +6612,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -8098,7 +8150,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8399,7 +8451,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8580,7 +8632,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T15:04:56Z",
+  "last_seen": "2026-12-23T15:15:58Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
