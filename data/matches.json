@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -3458,7 +3458,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3725,7 +3725,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -3831,7 +3831,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -4972,7 +4972,7 @@
    "precision": "address",
    "q": "[\"eefkamerbeekstraat\",\"206\",\"1095mp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Eef Kamerbeekstraat 206",
    "area_m2": 57,
@@ -6160,7 +6160,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6219,7 +6219,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6278,7 +6278,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6320,68 +6320,6 @@
   ],
   "price_drop_from": null
  },
- "nederwoon:38947": {
-  "best_tier": "ok",
-  "evidence": {
-   "max_persons": "Studenten toegestaan: Ja · Alleen studenten: Nee · Max aantal personen: 2 · Woningdelers: Ja",
-   "sharers_ok": "Studenten toegestaan: Ja · Alleen studenten: Nee · Max aantal personen: 2 · Woningdelers: Ja",
-   "students_ok": "Studenten toegestaan: Ja · Alleen studenten: Nee · Max aantal personen: 2 · Woningdelers: Ja"
-  },
-  "first_seen": "2026-11-20T00:21:57Z",
-  "flags": [
-   "sharers_ok",
-   "students_ok",
-   "max_persons:2",
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.14333099,
-   "lon": 4.48928953,
-   "precision": "street",
-   "q": "[\"artemisstraat\",\"\",\"2321la\",\"leiden\"]"
-  },
-  "last_seen": "2026-11-23T15:00:31Z",
-  "listing": {
-   "address": "Artemisstraat",
-   "area_m2": 67,
-   "available_from": "2026-12-01",
-   "available_until": null,
-   "bedrooms": null,
-   "city": "leiden",
-   "description": "Duurzaam wonen op een toplocatie in Leiden!\nBen jij op zoek naar een modern en duurzaam appartement op een bruisende locatie? Dan is HOF36 in Leiden iets voor jou! In de levendige stadswijk Lammenschansdriehoek vind je diverse comfortabele huurappartementen met een uitstekende bereikbaarheid en een groene, sociale woonomgeving.\nGroen, sociaal en ruimtelijk\nHOF36 is een plek waar groen, gezelligheid en ruimte hand in hand gaan. Het biedt jou als bewoner een duurzaam appartement in een groene omgeving met zelfs een gezamenlijke daktuin. En het mooie is: alles is op fietsafstand van de hotspots van het centrum van Leiden.\nBuitenleven in stijl\nDit appartement beschikt over een eigen buitenruimte.\nIdeale locatie:\nOf je nu kiest voor het openbaar vervoer, de fiets of de auto, de locatie is uitstekend bereikbaar. Met het bruisende centrum van Leiden op slechts 10 minuten fietsen, het nabijgelegen NS Station Lammenschans op loopafstand en de gunstige ligging nabij snelweg A4, ben je altijd in no-time onderweg naar jouw bestemming. Bovendien bevind je je op korte afstand van grote steden zoals Den Haag en Amsterdam, en ben je dicht bij de kust, Keukenhof en het Groene Hart. Zelfs luchthaven Schiphol is binnen twintig minuten te bereiken.\n• 8 min. lopen - NS Station Lammenschans\n• 10 min. fietsen - NS Station Leiden Centraal\n• 20. min met de auto – Strand Noordwijk\n• 10 min. Met de trein – Den Haag\nIndeling\nJe komt binnen in de hal met toegang tot de technische ruimte wat tevens ook als inpandige berging dient. De woonkamer is voorzien van een moderne keuken die beschikt over inbouwapparatuur, waaronder een inductie kookplaat, combi oven/magnetron, afzuigkap, vries/koelcombinatie en vaatwasmachine.\nDe badkamer is voorzien van een wastafel met spiegel, een handige douchewand en een handdoekradiator. Verder zit er een apart, zwevend toilet nabij de hal.\nDuurzaam wonen\nHet complex is gasvrij, voorzien van zonnepanelen en dit appartement beschikt over hebben energielabel A+++. Voor verwarming en warm water wordt gebruikgemaakt van een duurzame warmte-en-koudeopslag (WKO). De appartementen bieden daardoor niet alleen comfort, maar zijn ook nog eens duurzaam en milieuvriendelijk.\nBij NederWoon Verhuurmakelaars doen we ons best om betrouwbare en actuele informatie te geven. We streven naar foutloze en complete gegevens, maar we kunnen helaas niet garanderen dat alles altijd perfect is. Daarom kun je geen rechten ontlenen aan de informatie op onze website. Neem gerust contact met ons op voor de laatste updates.",
-   "extra": {
-    "max_persons": 2,
-    "price_label": "Kale huur/per maand",
-    "service_costs": 65,
-    "site_facts": "Studenten toegestaan: Ja · Alleen studenten: Nee · Max aantal personen: 2 · Woningdelers: Ja",
-    "site_sharers_ok": true,
-    "site_students_ok": true
-   },
-   "furnished": "unfurnished",
-   "image_url": "https://www.nederwoon.nl/media/vhe/155450.jpg",
-   "postcode": "2321LA",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1525,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "nederwoon",
-   "source_id": "38947",
-   "title": "Artemisstraat, Leiden",
-   "uid": "nederwoon:38947",
-   "url": "https://www.nederwoon.nl/huurwoning/leiden/38947/appartement-artemisstraat"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 763,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "nederwoon:39080": {
   "best_tier": "ok",
   "evidence": {
@@ -6403,7 +6341,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6513,7 +6451,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6569,7 +6507,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6622,7 +6560,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -8160,7 +8098,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8461,7 +8399,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8642,7 +8580,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-23T14:54:48Z",
+  "last_seen": "2026-12-23T15:04:56Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
