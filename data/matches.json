@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2438,59 +2438,6 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 773,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "email_alerts:funda-44687728": {
-  "best_tier": "ok",
-  "evidence": {},
-  "first_seen": "2026-11-18T04:19:03Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.0490962,
-   "lon": 4.28267243,
-   "precision": "address",
-   "q": "[\"loevesteinlaan\",\"483b\",\"\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-22T23:51:00Z",
-  "listing": {
-   "address": "Loevesteinlaan 483 B",
-   "area_m2": 110,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "den-haag",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "funda",
-    "site_prefiltered": true,
-    "via": "Funda"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-18T04:13:29Z",
-   "price_includes_utilities": null,
-   "price_total": 1492,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "email_alerts",
-   "source_id": "funda-44687728",
-   "title": "Funda: Loevesteinlaan 483 B",
-   "uid": "email_alerts:funda-44687728",
-   "url": "https://www.funda.nl/detail/huur/den-haag/appartement-loevesteinlaan-483-b/44687728"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 746,
     "search": "2 people",
     "tier": "ok"
    }
@@ -3829,7 +3776,7 @@
    "precision": "street",
    "q": "[\"krimpertplein\",\"\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Krimpertplein",
    "area_m2": 70,
@@ -3922,59 +3869,6 @@
   ],
   "price_drop_from": null
  },
- "email_alerts:pararius-d607f6f7": {
-  "best_tier": "great",
-  "evidence": {},
-  "first_seen": "2026-11-18T09:09:10Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.05667157,
-   "lon": 4.24957004,
-   "precision": "street",
-   "q": "[\"dirkbuserf\",\"\",\"\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-22T23:51:00Z",
-  "listing": {
-   "address": "Dirk Buserf",
-   "area_m2": 61,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "den-haag",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "pararius",
-    "site_prefiltered": true,
-    "via": "Pararius"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-18T09:01:46Z",
-   "price_includes_utilities": null,
-   "price_total": 1050,
-   "property_type": null,
-   "rooms": 3,
-   "source": "email_alerts",
-   "source_id": "pararius-d607f6f7",
-   "title": "Pararius: Dirk Buserf",
-   "uid": "email_alerts:pararius-d607f6f7",
-   "url": "https://www.pararius.nl/appartement-te-huur/den-haag/d607f6f7/dirk-buserf"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 525,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "email_alerts:pararius-d64667be": {
   "best_tier": "great",
   "evidence": {},
@@ -3988,7 +3882,7 @@
    "precision": "street",
    "q": "[\"hugodegrootstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Hugo De Grootstraat",
    "area_m2": 60,
@@ -4022,59 +3916,6 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 580,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "email_alerts:pararius-df39ac80": {
-  "best_tier": "great",
-  "evidence": {},
-  "first_seen": "2026-11-18T09:09:10Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.39682623,
-   "lon": 4.95128636,
-   "precision": "street",
-   "q": "[\"beemsterstraat\",\"\",\"\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-11-22T23:51:00Z",
-  "listing": {
-   "address": "Beemsterstraat",
-   "area_m2": 85,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "amsterdam",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "pararius",
-    "site_prefiltered": true,
-    "via": "Pararius"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-18T09:01:46Z",
-   "price_includes_utilities": null,
-   "price_total": 1400,
-   "property_type": null,
-   "rooms": 3,
-   "source": "email_alerts",
-   "source_id": "pararius-df39ac80",
-   "title": "Pararius: Beemsterstraat",
-   "uid": "email_alerts:pararius-df39ac80",
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/df39ac80/beemsterstraat"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 700,
     "search": "2 people",
     "tier": "great"
    }
@@ -4716,7 +4557,7 @@
    "precision": "address",
    "q": "[\"randveen\",\"162\",\"2544rm\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Randveen 162",
    "area_m2": 73,
@@ -6312,7 +6153,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6371,7 +6212,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6430,7 +6271,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6555,7 +6396,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6665,7 +6506,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6721,7 +6562,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6774,7 +6615,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -8312,7 +8153,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8613,7 +8454,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8794,7 +8635,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-22T23:28:14Z",
+  "last_seen": "2026-12-22T23:58:21Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
