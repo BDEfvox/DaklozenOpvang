@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -3456,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4279,7 +4279,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4507,7 +4507,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4564,7 +4564,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -5029,7 +5029,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6160,7 +6160,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6219,7 +6219,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6278,7 +6278,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6341,7 +6341,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6451,7 +6451,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6507,7 +6507,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6560,7 +6560,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7027,7 +7027,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7038,7 +7038,7 @@
    "description": "Welkom aan de Maria Vincentiastraat 31 in Delft. Dit comfortabele 3-kamerappartement in het moderne wooncomplex Bethelpark beschikt over een lichte woonkamer met open keuken, twee slaapkamers en een balkon van circa 6 m². Dankzij de praktische indeling en de grote raampartijen geniet je hier van een prettige lichtinval en een aangenaam wooncomfort. Daarnaast is de woning voorzien van een volledig ingerichte keuken, een moderne badkamer, een separate toiletruimte en een ruime inpandige berging. Hier combineer je duurzaam wonen met een aantrekkelijke ligging tussen het groen en de stad.\nDe woonkamer vormt het hart van het appartement en staat in open verbinding met de keuken. Met afmetingen van circa 3 bij 5 meter biedt deze ruimte voldoende plaats voor een comfortabele zithoek en een gezellige eethoek. De grote raampartij aan de balkonzijde zorgt voor een prettige lichtinval en versterkt het ruimtelijke gevoel. Dankzij de praktische, rechthoekige indeling kun je de woonkamer eenvoudig naar jouw eigen woonwensen inrichten.\nDe moderne open keuken bevindt zich langs de wand van de woonkamer en is uitgevoerd in een praktische rechte opstelling. De keuken is volledig ingericht en beschikt volgens de plattegrond over een kookplaat, spoelbak en kastruimte. Dankzij de open verbinding met de woonkamer blijf je tijdens het koken gemakkelijk in contact met je gasten. De keuken vormt daarmee een natuurlijk onderdeel van de leefruimte en biedt alle gemakken voor dagelijks gebruik.\nDe grootste slaapkamer heeft afmetingen van circa 3 bij 6 meter en bevindt zich aan de rechterzijde van het appartement. Dankzij de langgerekte indeling is er voldoende ruimte voor een tweepersoonsbed, nachtkastjes en een garderobekast. De grote raampartij zorgt voor natuurlijke lichtinval en maakt dit een fijne plek om tot rust te komen.\nDe tweede slaapkamer heeft afmetingen van circa 2 bij 5 meter en biedt verschillende indelingsmogelijkheden. Deze kamer is uitstekend geschikt als extra slaapkamer, logeerkamer, thuiswerkplek of hobbyruimte. Dankzij de langgerekte vorm kun je de ruimte efficiënt indelen en aanpassen aan jouw persoonlijke woonwensen.\nDe moderne badkamer is bereikbaar vanuit de centrale hal en heeft afmetingen van circa 2 bij 2 meter. Volgens de plattegrond beschikt de badkamer over een douche en wastafel. De praktische indeling zorgt ervoor dat de beschikbare ruimte optimaal wordt benut en biedt alle voorzieningen voor dagelijks comfort.\nHet appartement beschikt over een separ",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 34,
+    "reactions": 41,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -7360,64 +7360,6 @@
     "extra_pp": 55,
     "persons": 2,
     "price_pp": 692,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "vbtverhuur:rotterdam-hanoistraat-177": {
-  "best_tier": "ok",
-  "evidence": {
-   "income_requirement": "Inkomensnormen en inschrijfdocumentatie",
-   "service_costs": "Servicekosten: € 110,- (listed next to the rent)"
-  },
-  "first_seen": "2026-11-20T00:21:57Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:110"
-  ],
-  "geo": {
-   "lat": 51.90148352,
-   "lon": 4.49240865,
-   "precision": "address",
-   "q": "[\"hanoistraat\",\"177\",\"3072kc\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-24T20:59:30Z",
-  "listing": {
-   "address": "Hanoistraat 177",
-   "area_m2": 76,
-   "available_from": "2026-12-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Ruim en modern wonen op de 17e verdieping aan de Hanoistraat 177 in Rotterdam!\nOp zoek naar een ruim en comfortabel appartement met een prachtig uitzicht? Aan de Hanoistraat 177 in Rotterdam bevindt zich dit moderne 3-kamerappartement van circa 76 m², gelegen op de 17e verdieping. De woning beschikt over twee slaapkamers, een ruime woonkamer met open keuken en een heerlijk terras van circa 12 m². Met energielabel A++ en een eigen parkeerplaats, die bij de vraagprijs is inbegrepen, is dit een bijzonder complete woning.\nBij binnenkomst kom je in de hal, die toegang biedt tot de verschillende vertrekken van het appartement. De ruime woonkamer met open keuken heeft een oppervlakte van circa 36 m² en vormt het centrale punt van de woning. Dankzij de grote raampartijen geniet de woonkamer van een prettige lichtinval en een ruimtelijk gevoel. Er is voldoende ruimte voor zowel een comfortabele zithoek als een gezellige eethoek. De open keuken sluit mooi aan op de woonkamer en maakt het geheel tot een fijne plek om te koken, te ontspannen en gasten te ontvangen.\nVanuit de woonkamer stap je direct het terras op. Met een oppervlakte van 11,7 m² biedt deze buitenruimte volop mogelijkheden om heerlijk buiten te zitten en te genieten van het uitzicht vanaf de 17e verdieping.\nHet appartement beschikt over twee slaapkamers van 8,1 m² en 10,9 m². Beide kamers zijn praktisch in te delen en kunnen naast slaapkamer ook uitstekend dienen als werk-, hobby- of logeerkamer. De badkamer is voorzien van de benodigde sanitaire voorzieningen. Daarnaast is er een separaat toilet aanwezig. Ook beschikt de woning over een praktische inpandige berging met aansluitingen voor de wasmachine en droger en ruimte voor de technische installaties.\nEen belangrijk pluspunt van deze woning is het energielabel A++, wat zorgt voor een energiezuinige en comfortabele woonomgeving.\nKortom, een heerlijk ruim en compleet appartement op hoogte, met twee slaapkamers, een royaal terras, energielabel A++ en een eigen parkeerplaats. Een fijne plek voor wie comfortabel en energiezuinig wil wonen in Rotterdam!\n*Let op: de foto's kunnen afwijken van de werkelijkheid en dienen uitsluitend ter illustratie.*\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
-   "extra": {
-    "reactions": 195,
-    "service_costs": 110,
-    "service_costs_note": "Servicekosten: € 110,- (listed next to the rent)",
-    "service_costs_on_top": true,
-    "status": "i deze woning is momenteel aangeboden aan een kandidaat. je kunt nog reageren op deze woning, je komt dan op de wachtlijst. aangeboden"
-   },
-   "furnished": null,
-   "image_url": "https://vbtverhuurmakelaars.nl/images/c77bb9-w300-s-fwj/hanoistraat-177",
-   "postcode": "3072KC",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1432,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "vbtverhuur",
-   "source_id": "rotterdam-hanoistraat-177",
-   "title": "Appartement Hanoistraat 177, Rotterdam",
-   "uid": "vbtverhuur:rotterdam-hanoistraat-177",
-   "url": "https://vbtverhuurmakelaars.nl/woning/rotterdam-hanoistraat-177"
-  },
-  "matches": [
-   {
-    "extra_pp": 55,
-    "persons": 2,
-    "price_pp": 716,
     "search": "2 people",
     "tier": "ok"
    }
@@ -8099,7 +8041,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8162,7 +8104,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -8404,7 +8346,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8585,7 +8527,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T20:58:08Z",
+  "last_seen": "2026-12-24T21:08:44Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
