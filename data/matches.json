@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -3456,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4262,6 +4262,64 @@
   ],
   "price_drop_from": null
  },
+ "ikwilhuren:31fc1ac2e917e2c41ed84c0b3e844003": {
+  "best_tier": "great",
+  "evidence": {
+   "service_costs": "Servicekosten € € 80,- /mnd per maand (MVGM lists them next to the rent)"
+  },
+  "first_seen": "2026-12-24T13:45:28Z",
+  "flags": [
+   "income_requirement",
+   "service_costs:80",
+   "bedrooms_unknown"
+  ],
+  "geo": {
+   "lat": 52.00413018,
+   "lon": 4.35888286,
+   "precision": "address",
+   "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
+  },
+  "last_seen": "2026-12-24T13:45:28Z",
+  "listing": {
+   "address": "De Groene Haven 66",
+   "area_m2": 49,
+   "available_from": "2027-02-01",
+   "available_until": null,
+   "bedrooms": null,
+   "city": "delft",
+   "description": "Gelegen aan de De Groene Haven in Delft ligt dit prachtige appartement. De Groene Haven 66 is een bovenwoning en heeft een woonoppervlakte van 49 m2. De woning is gebouwd in 2020 en heeft een energielabel A.\nVergeleken met de straat is de woonoppervlakte van deze woning 36.4% kleiner dan het gemiddelde. Het energielabel A is gelijk aan het gemiddelde label in de straat.\nLeuk wonen in Delft, dan zit je hier goed. De Groene Haven 66 is gelegen in de gezellige buurt Wijk 27 Schieweg. Tevens is het een redelijk rustige omgeving gekeken naar de bevolkingsdichtheid.\nDe woning is goed bereikbaar met veel faciliteiten in de buurt. Gelegen op loopafstand van het centrum van Delft, loopafstand van een supermarkt en loopafstand van een treinstation. Verder is de eerste uitvalsweg in de nabije omgeving op slechts 3 minuten rijden.\nLet op! Foto's zijn ter indicatie.",
+   "extra": {
+    "availability": "1 februari 2027",
+    "income_requirement": true,
+    "service_costs": 80,
+    "service_costs_note": "Servicekosten € € 80,- /mnd per maand (MVGM lists them next to the rent)",
+    "service_costs_on_top": true
+   },
+   "furnished": null,
+   "image_url": "https://c.static.nbo.nl/media/5b/5b89187aea91d95358df16c37ff70975/768x510/thumb.jpg",
+   "postcode": "2627CD",
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1124,
+   "property_type": "apartment",
+   "rooms": null,
+   "source": "ikwilhuren",
+   "source_id": "31fc1ac2e917e2c41ed84c0b3e844003",
+   "title": "Appartement De Groene Haven 66, Delft",
+   "uid": "ikwilhuren:31fc1ac2e917e2c41ed84c0b3e844003",
+   "url": "https://ikwilhuren.nu/object/delft-2627cd-66-de-groene-haven-31fc1ac2e917e2c41ed84c0b3e844003/"
+  },
+  "matches": [
+   {
+    "extra_pp": 40,
+    "persons": 2,
+    "price_pp": 562,
+    "search": "2 people",
+    "tier": "great"
+   }
+  ],
+  "price_drop_from": null
+ },
  "ikwilhuren:37089435c11c287a4315d8393d85903e": {
   "best_tier": "great",
   "evidence": {
@@ -4506,7 +4564,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4563,7 +4621,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -5028,7 +5086,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6216,7 +6274,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6275,7 +6333,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6334,7 +6392,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6397,7 +6455,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6454,7 +6512,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6507,7 +6565,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6563,7 +6621,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6616,7 +6674,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7083,7 +7141,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8213,7 +8271,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8455,7 +8513,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8636,7 +8694,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T13:25:03Z",
+  "last_seen": "2026-12-24T13:45:28Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
