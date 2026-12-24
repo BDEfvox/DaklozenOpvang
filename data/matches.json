@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -3456,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4506,7 +4506,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4563,7 +4563,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -5007,6 +5007,64 @@
     "price_pp": 685,
     "search": "2 people",
     "tier": "ok"
+   }
+  ],
+  "price_drop_from": null
+ },
+ "ikwilhuren:d216b96744c1597af370af3714301d5d": {
+  "best_tier": "great",
+  "evidence": {
+   "income_requirement": "Met ingang van 1 juli 2025 geldt in Amsterdam een inkomensgrens voor nieuwe huurders in de middenhuur",
+   "service_costs": "Servicekosten € € 60,- /mnd per maand (MVGM lists them next to the rent)"
+  },
+  "first_seen": "2026-12-24T12:13:30Z",
+  "flags": [
+   "income_requirement",
+   "service_costs:60"
+  ],
+  "geo": {
+   "lat": 52.38478843,
+   "lon": 4.903341,
+   "precision": "address",
+   "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
+  },
+  "last_seen": "2026-12-24T12:13:30Z",
+  "listing": {
+   "address": "Bercylaan 11",
+   "area_m2": 87,
+   "available_from": "2027-02-01",
+   "available_until": null,
+   "bedrooms": 2,
+   "city": "amsterdam",
+   "description": "Te huur per 01-02-2027: MIDDENHUUR appartement\nMet ingang van 1 juli 2025 geldt in Amsterdam een inkomensgrens voor nieuwe huurders in de middenhuur. Maximaal jaarinkomen € 64.753,02 wie daarboven zit, mag geen middenhuurwoning betrekken.\nOp de de 6e etage van het complex B’Mine ligt dit ruime appartement met een oppervlakte van 87,6 m2. De woning beschikt over 2 ruime slaapkamers van ca 10,9m2 en 14,6m2. Vanuit de hal betreedt u de ruime woonkamer van 36,7m2 met een open keuken. De keuken is voorzien van luxe ATAG apparatuur: vaatwasser, koel-vriescombinatie, keramische kookplaat, combi-magnetron en een afzuigkap. Verder een luxe badkamer bad, inloop douche, 2e toilet en een wastafel. Vanuit de woonkamer heeft u toegang tot het grote balkon. Daarnaast is de woning voorzien van een separaat toilet en een berging voor wasmachine/droger.\nWonen, omringd door hotspots\nB'mine ligt op Overhoeks. Aan de zuidzijde van het IJ, naast de A'dam toren, Eye Filmmuseum en vele andere hotspots, zoals de Tolhuistuin, café de Pont en A-Lab. De metamorfose van het 'rauwe' werkterrein van Shell heeft geresulteerd in een schitterende woningbouw en een verrijking van het cultureel en culinaire aanbod in Amsterdam.\nAantrekkelijk in Noord\nWie in B'mine woont, kan letterlijk twee kanten op. In het oude Noord heeft 'hip en nieuw' een plek gekregen. Aan de Van der Pekstraat vindt u diverse leuke winkels en Smaaqt. Verder is Proeverij Landmarkt aan de Schellingwouderdijk een aanrader. Maak het uzelf gemakkelijk met een vers bereide maaltijd of laat je verleiden door de biologische spullen die speciaal worden ingekocht bij kleine ambachtelijke telers, boeren, eerlijk en dichtbij.\nDe stad aan je voeten\nHoewel Noord zelf al veel te bieden heeft, is het ook fijn om te weten dat je zo in hartje Amsterdam bent. Met het pontje ben je snel op Centraal Station of loop onder het station door en u bevindt zich direct in een heel andere wereld. Een stad die 24/7 leeft en nooit verveelt. Er is altijd wel een leuke tentoonstelling, leuk event, bijzondere voorstelling, concert of verassende markt. Bewoners van B'mine genieten hiervan wanneer ze willen. En daarna weer lekker naar huis, de drukte van de stad achter u latend.\nParkeren:\nOnder B'mine is een parkeergarage gelegen, plaatsen zijn te huur indien beschikbaar.\nLet op: De foto's geven slechts een impressie en zijn dus niet leidend. Aan de informatie kunnen geen rechten worden ontleend",
+   "extra": {
+    "availability": "1 februari 2027",
+    "income_requirement": true,
+    "service_costs": 60,
+    "service_costs_note": "Servicekosten € € 60,- /mnd per maand (MVGM lists them next to the rent)",
+    "service_costs_on_top": true
+   },
+   "furnished": null,
+   "image_url": "https://a.static.nbo.nl/media/d9/d95021d67a16cb2b7ab0674e39c88994/768x510/thumb.jpg",
+   "postcode": "1031KP",
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1199,
+   "property_type": "house",
+   "rooms": null,
+   "source": "ikwilhuren",
+   "source_id": "d216b96744c1597af370af3714301d5d",
+   "title": "Eengezinswoning Bercylaan 11, Amsterdam",
+   "uid": "ikwilhuren:d216b96744c1597af370af3714301d5d",
+   "url": "https://ikwilhuren.nu/object/amsterdam-1031kp-11-bercylaan-d216b96744c1597af370af3714301d5d/"
+  },
+  "matches": [
+   {
+    "extra_pp": 30,
+    "persons": 2,
+    "price_pp": 600,
+    "search": "2 people",
+    "tier": "great"
    }
   ],
   "price_drop_from": null
@@ -6158,7 +6216,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6217,7 +6275,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6276,7 +6334,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6339,7 +6397,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6449,7 +6507,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6505,7 +6563,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6558,7 +6616,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7025,7 +7083,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T11:52:16Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8155,7 +8213,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8397,7 +8455,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8578,7 +8636,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T12:02:41Z",
+  "last_seen": "2026-12-24T12:13:30Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
