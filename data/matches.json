@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -3456,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4490,6 +4490,63 @@
   ],
   "price_drop_from": null
  },
+ "ikwilhuren:5fc6df7f3fa78d31cf49105c9ddaab25": {
+  "best_tier": "great",
+  "evidence": {
+   "service_costs": "Servicekosten € € 57,50 /mnd per maand (MVGM lists them next to the rent)"
+  },
+  "first_seen": "2026-12-24T09:26:50Z",
+  "flags": [
+   "income_requirement",
+   "service_costs:58"
+  ],
+  "geo": {
+   "lat": 52.16927135,
+   "lon": 4.47404054,
+   "precision": "address",
+   "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
+  },
+  "last_seen": "2026-12-24T09:26:50Z",
+  "listing": {
+   "address": "Kolffpad 172",
+   "area_m2": 59,
+   "available_from": "2027-02-01",
+   "available_until": null,
+   "bedrooms": 2,
+   "city": "leiden",
+   "description": "Wonen midden in Leiden\nVijf minuten fietsen naar de binnenstad. Op loopafstand van treinstation Leiden Centraal. En met de auto in een paar minuten op de snelweg.\nClusius ligt overal vlakbij, iets ten noordwesten van het centrum van Leiden. En dat is handig. Voor je werk of natuurlijk in je vrije tijd. Je woont om de hoek van je favoriete restaurants en eetcafés.\nStrakke roodbruine gevels, grote ramen en zonnige balkons. Clusius herken je al van een afstand.\nDeze woning is inclusief een parkeerplaats.\nDE WONINGEN\nVan je voordeur tot je balkon en van je keuken tot je badkamer, in Clusius is alles gloednieuw. Dat is op zich al lekker. Maar de huurappartementen zijn\nook nog hoogwaardig afgewerkt. De keuken bestaat inbouwapparatuur van ATAG. En ook de badkamer is compleet en luxe. Voor wat extra opbergruimte heeft ieder appartement minimaal één berging in de woning.\nHoewel het park recht naast je deur ligt, kun je ook thuis genieten van de buitenlucht. Alle appartementen zijn voorzien van een balkon of een loggia.\nLet op: Foto's zijn ter indicatie",
+   "extra": {
+    "availability": "1 februari 2027",
+    "income_requirement": true,
+    "service_costs": 58,
+    "service_costs_note": "Servicekosten € € 57,50 /mnd per maand (MVGM lists them next to the rent)",
+    "service_costs_on_top": true
+   },
+   "furnished": null,
+   "image_url": "https://d.static.nbo.nl/media/81/81578cb690f2f8151fd9fc126eaa26d0/768x510/thumb.jpg",
+   "postcode": "2333BP",
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1221,
+   "property_type": "apartment",
+   "rooms": null,
+   "source": "ikwilhuren",
+   "source_id": "5fc6df7f3fa78d31cf49105c9ddaab25",
+   "title": "Appartement Kolffpad 172, Leiden",
+   "uid": "ikwilhuren:5fc6df7f3fa78d31cf49105c9ddaab25",
+   "url": "https://ikwilhuren.nu/object/leiden-2333bp-172-kolffpad-5fc6df7f3fa78d31cf49105c9ddaab25/"
+  },
+  "matches": [
+   {
+    "extra_pp": 29,
+    "persons": 2,
+    "price_pp": 611,
+    "search": "2 people",
+    "tier": "great"
+   }
+  ],
+  "price_drop_from": null
+ },
  "ikwilhuren:7951dd6b18142480e5e73f14904e6db5": {
   "best_tier": "great",
   "evidence": {
@@ -4915,7 +4972,7 @@
    "precision": "address",
    "q": "[\"eefkamerbeekstraat\",\"206\",\"1095mp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Eef Kamerbeekstraat 206",
    "area_m2": 57,
@@ -6103,7 +6160,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6162,7 +6219,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6221,7 +6278,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6284,7 +6341,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6341,7 +6398,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6394,7 +6451,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6450,7 +6507,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6503,7 +6560,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6970,7 +7027,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8100,7 +8157,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8342,7 +8399,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8523,7 +8580,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:16:13Z",
+  "last_seen": "2026-12-24T09:26:50Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
