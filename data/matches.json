@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2121,6 +2121,58 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 750,
+    "search": "2 people",
+    "tier": "ok"
+   }
+  ],
+  "price_drop_from": null
+ },
+ "directwonen:525770": {
+  "best_tier": "ok",
+  "evidence": {},
+  "first_seen": "2026-12-24T04:26:50Z",
+  "flags": [
+   "bedrooms_unconfirmed"
+  ],
+  "geo": {
+   "lat": 52.05776329,
+   "lon": 4.31761133,
+   "precision": "street",
+   "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
+  },
+  "last_seen": "2026-12-24T04:26:50Z",
+  "listing": {
+   "address": "Capadosestraat",
+   "area_m2": 64,
+   "available_from": null,
+   "available_until": null,
+   "bedrooms": null,
+   "city": "den-haag",
+   "description": null,
+   "extra": {
+    "age": null,
+    "details_unavailable": true,
+    "smart_only": true
+   },
+   "furnished": null,
+   "image_url": "https://resources.directwonen.nl/image/f99f2592-1a72-4751-b7c9-2361d3ddb93e",
+   "postcode": null,
+   "posted_at": null,
+   "price_includes_utilities": null,
+   "price_total": 1480,
+   "property_type": "apartment",
+   "rooms": 3,
+   "source": "directwonen",
+   "source_id": "525770",
+   "title": "Appartement Capadosestraat, Den Haag",
+   "uid": "directwonen:525770",
+   "url": "https://directwonen.nl/huurwoningen-huren/den-haag/capadosestraat/appartement-525770"
+  },
+  "matches": [
+   {
+    "extra_pp": 0,
+    "persons": 2,
+    "price_pp": 740,
     "search": "2 people",
     "tier": "ok"
    }
@@ -3404,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4863,7 +4915,7 @@
    "precision": "address",
    "q": "[\"eefkamerbeekstraat\",\"206\",\"1095mp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Eef Kamerbeekstraat 206",
    "area_m2": 57,
@@ -6051,7 +6103,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6110,7 +6162,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6169,7 +6221,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6232,7 +6284,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6342,7 +6394,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6398,7 +6450,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6451,7 +6503,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6918,7 +6970,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8048,7 +8100,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8290,7 +8342,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8471,7 +8523,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T04:16:17Z",
+  "last_seen": "2026-12-24T04:26:50Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
