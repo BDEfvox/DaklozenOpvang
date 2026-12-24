@@ -1828,7 +1828,7 @@
    "precision": "street",
    "q": "[\"wvhillegaersbergstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "W.v. Hillegaersbergstraat",
    "area_m2": 76,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"oostmaasstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Oostmaasstraat",
    "area_m2": 80,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -3456,7 +3456,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -4506,7 +4506,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4516,7 +4516,7 @@
    "city": "leiden",
    "description": "Wonen midden in Leiden\nVijf minuten fietsen naar de binnenstad. Op loopafstand van treinstation Leiden Centraal. En met de auto in een paar minuten op de snelweg.\nClusius ligt overal vlakbij, iets ten noordwesten van het centrum van Leiden. En dat is handig. Voor je werk of natuurlijk in je vrije tijd. Je woont om de hoek van je favoriete restaurants en eetcafés.\nStrakke roodbruine gevels, grote ramen en zonnige balkons. Clusius herken je al van een afstand.\nDeze woning is inclusief een parkeerplaats.\nDE WONINGEN\nVan je voordeur tot je balkon en van je keuken tot je badkamer, in Clusius is alles gloednieuw. Dat is op zich al lekker. Maar de huurappartementen zijn\nook nog hoogwaardig afgewerkt. De keuken bestaat inbouwapparatuur van ATAG. En ook de badkamer is compleet en luxe. Voor wat extra opbergruimte heeft ieder appartement minimaal één berging in de woning.\nHoewel het park recht naast je deur ligt, kun je ook thuis genieten van de buitenlucht. Alle appartementen zijn voorzien van een balkon of een loggia.\nLet op: Foto's zijn ter indicatie",
    "extra": {
-    "availability": "1 februari 2027",
+    "availability": "Beschikbaar vanaf 01-02-2027",
     "income_requirement": true,
     "service_costs": 58,
     "service_costs_note": "Servicekosten € € 57,50 /mnd per maand (MVGM lists them next to the rent)",
@@ -4541,65 +4541,6 @@
     "extra_pp": 29,
     "persons": 2,
     "price_pp": 611,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "ikwilhuren:7951dd6b18142480e5e73f14904e6db5": {
-  "best_tier": "great",
-  "evidence": {
-   "service_costs": "Servicekosten € € 45,- /mnd per maand (MVGM lists them next to the rent)",
-   "sharing_unclear": "De woning beschik tover twee slaapkamers en is daarmee ideaal voor een stel, klein gezet of bewoners die graag een extra kamer willen gebruiken als werkkamer…"
-  },
-  "first_seen": "2026-11-20T16:25:25Z",
-  "flags": [
-   "income_requirement",
-   "sharing_unclear",
-   "service_costs:45"
-  ],
-  "geo": {
-   "lat": 52.03883785,
-   "lon": 4.28441211,
-   "precision": "address",
-   "q": "[\"annefrankstraat\",\"29\",\"2548la\",\"denhaag\"]"
-  },
-  "last_seen": "2026-11-24T09:28:04Z",
-  "listing": {
-   "address": "Anne Frankstraat 29",
-   "area_m2": 59,
-   "available_from": "2027-01-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "den-haag",
-   "description": "Te huur: moderne flatwoning aan de Anne Frankstraat 29 – beschikbaar per 1 januari 2027\nAan de Anne Frankstraat 29 komt per 1 januari 2027 een moderne en energiezuinige flatwoning beschikbaar. De woning beschik tover twee slaapkamers en is daarmee ideaal voor een stel, klein gezet of bewoners die graag een extra kamer willen gebruiken als werkkamer of logeerkamer.\nDe woning is ruim en praktisch ingedeeld. De lichte woonkamer biedt een prettige leefruimte en geeft toegang tot een logia, waar u heerlijk kunt ontspannen en genieten van de buitenlucht. De keuken is modern en functioneel ingericht, voorzien van de nodige aansluitingen en voldoende opbergruimte. Daarnaast beschikt de woning over een nette badkamer.\nDe woning heeft een energielabel A+++, wat betekent dat deze zeer energiezuinig is en voorzien van de nieuwste duurzame technieken. Hierdoor geniet u van een comfortabel binnenklimaat en lage energielasten.\nFinanciële gegevens:\nHuurprijs: € 1.181,00 per maand\nServicekosten: € 45,00 per maand\nDe omgeving\nDe Anne Frankstraat ligt in een rustige en groene woonomgeving met diverse voorzieningen binnen handbereik. In de directe omgeving vindt u supermarkten, winkels, scholen en sportfaciliteiten. Ook zijn er parken en speelgelegenheden in de buurt, wat de wijk aantrekkelijk maakt voor zowel gezinnen als werkenden. Daarnaast zijn het openbaar vervoer en de uitvalswegen uitstekend bereikbaar, waardoor u binnen korte tijd in het stadscentrum of omliggende plaatsen bent.\nBeschikbaarheid en bezichtiging\nDe woning is beschikbaar vanaf 1 december 2026. Bent u geïnteresseerd? Dien dan eenvoudig een bezichtigingsaanvraag in via onze website.\nLet op: de informatie en afbeeldingen op onze website zijn uitsluitend bedoeld ter indicatie. Aan de inhoud kunnen geen rechten worden ontleend.",
-   "extra": {
-    "availability": "Beschikbaar vanaf 01-01-2027",
-    "income_requirement": true,
-    "service_costs": 45,
-    "service_costs_note": "Servicekosten € € 45,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://a.static.nbo.nl/media/86/86bdd31b7339de6a8cef8bcbbeb75ded/768x510/thumb.jpg",
-   "postcode": "2548LA",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1181,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "7951dd6b18142480e5e73f14904e6db5",
-   "title": "Anne Frankstraat 29, 's-gravenhage",
-   "uid": "ikwilhuren:7951dd6b18142480e5e73f14904e6db5",
-   "url": "https://ikwilhuren.nu/object/s-gravenhage-2548la-29-anne-frankstraat-7951dd6b18142480e5e73f14904e6db5/"
-  },
-  "matches": [
-   {
-    "extra_pp": 22,
-    "persons": 2,
-    "price_pp": 591,
     "search": "2 people",
     "tier": "great"
    }
@@ -4972,7 +4913,7 @@
    "precision": "address",
    "q": "[\"eefkamerbeekstraat\",\"206\",\"1095mp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Eef Kamerbeekstraat 206",
    "area_m2": 57,
@@ -6160,7 +6101,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6219,7 +6160,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6278,7 +6219,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6341,7 +6282,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6398,7 +6339,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6451,7 +6392,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6507,7 +6448,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6560,7 +6501,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7027,7 +6968,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8157,7 +8098,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8399,7 +8340,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8580,7 +8521,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-24T09:26:50Z",
+  "last_seen": "2026-12-24T09:37:00Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
