@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2192,7 +2192,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -3455,7 +3455,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3508,7 +3508,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -3919,66 +3919,6 @@
   ],
   "price_drop_from": null
  },
- "heimstaden:17c246b1-4d8f-440d-96a8-7b2dd18b77b0": {
-  "best_tier": "great",
-  "evidence": {
-   "income_requirement": "Noteer in de bericht minimaal je bruto maandinkomen",
-   "service_costs": "Servicekosten 65 euro (Heimstaden lists them next to the rent)",
-   "students_only": "Deze woning is enkel te huur voor een maximale periode van één jaar aan studenten"
-  },
-  "first_seen": "2026-11-18T12:39:04Z",
-  "flags": [
-   "income_requirement",
-   "students_only",
-   "service_costs:65"
-  ],
-  "geo": {
-   "lat": 51.94813794,
-   "lon": 4.55613287,
-   "precision": "address",
-   "q": "[\"grotebeer\",\"127\",\"3067tr\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-25T10:52:01Z",
-  "listing": {
-   "address": "Grote Beer 127",
-   "area_m2": 81,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Grote Beer 127 te Rotterdam\nLet wel! Deze woning is enkel te huur voor een maximale periode van één jaar aan studenten.\nU dient aan te tonen dat u momenteel nog student bent en een garantsteller heeft.\nHet belangrijkste voor ons:\n1. Het betreft een tijdelijke huurovereenkomst voor één jaar;\n2. Je moet niet Rotterdam komen maar wel in Rotterdam studeren;\n3. Je moet een borgsteller hebben;\n4. De woning is per direct beschikbaar dus willen het contract graag zo snel mogelijk in laten gaan;\nOp de zesde etage van dit nette appartementencomplex komt dit centraal gelegen\n3-kamer appartement met een standaard keuken en een balkon beschikbaar.\nDe Grote Beer is gelegen in de wijk Rotterdam Alexander. Direct naast het Alexandrium, metro/treinverbindingen en nabij snelwegen.\nDe bereikbaarheid is zeer goed door de aanwezigheid van station Rotterdam Alexander dichtbij met trein, metro en busverbindingen. Dichtbij de aansluiting naar de A16 en A20.\nHet gebouw telt 73 woningen verdeeld over 6 woonlagen. In het complex zijn verschillende types aanwezig variërend vanaf 56 tot 104 vierkante meter.\nIn het complex is een parkeergarage aanwezig waar het tegen meerprijs huren van een parkeerplaats mogelijk is. Het is niet mogelijk om een parkeervergunning op straat aan te vragen.\nWoningindeling:\nEntree: ruime hal met toegang tot alle vertrekken\nWoonkamer: ruime woonkamer met open keuken en toegang tot de patio.\nSlaapkamer 1: Ruimte slaapkamer aan de galerijkant van de woning\nSlaapkamer 2: Kleinere slaapkamer aan de galerijkant van de woning\nBadkamer: nette badkamer voorzien van inloopdouche en wastafel\nDe open keuken is voorzien van een standaard keukenblok en is voorzien van een afzuigkap, keramisch kookplaat 4 pits en spoelbak.\nBerging: berging voorzien van aansluiting voor wasmachine.\nIn de onderbouw is ook een berging aanwezig.\nWil je een woning in dit complex huren? Hou er dan rekening mee dat er kosten in rekening gebracht worden voor servicekosten (€ 42,00 per maand) en naamplaten van € 25,- incl. BTW.\nAfhankelijk van jouw situatie wordt bij het huren van een woning in dit complex standaard minimaal 1 maand waarborgsom gevraagd.\nHeb je interesse in deze woning, neem dan contact met ons op. Noteer in de bericht minimaal je bruto maandinkomen!\nAlle door ons verstrekte informatie is met de grootste aandacht en zorg samengesteld. Toch kan het voorkomen dat de informatie enigszins afwijkt van wat je in of rond de woning/complex ziet of hebt gezien. Hieraan kunnen dan ook geen rechten worden ontleend.",
-   "extra": {
-    "availability": "Beschikbaar Direct",
-    "income_requirement": true,
-    "service_costs": 65,
-    "service_costs_note": "Servicekosten 65 euro (Heimstaden lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://heimstaden.com/app/uploads/sites/2/heimstaden-ose/rental-object-attachments/17c246b1-4d8f-440d-96a8-7b2dd18b77b0/md/10-0-3c61e09086483422f90b71dc9dc61634.jpg",
-   "postcode": "3067TR",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1118,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "heimstaden",
-   "source_id": "17c246b1-4d8f-440d-96a8-7b2dd18b77b0",
-   "title": "Grote Beer 127, Rotterdam",
-   "uid": "heimstaden:17c246b1-4d8f-440d-96a8-7b2dd18b77b0",
-   "url": "https://heimstaden.com/nl/huurwoningen/ROTTERDAM-81m²-17c246b1-4d8f-440d-96a8-7b2dd18b77b0/"
-  },
-  "matches": [
-   {
-    "extra_pp": 33,
-    "persons": 2,
-    "price_pp": 559,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "housinganywhere:ut1752899": {
   "best_tier": "ok",
   "evidence": {
@@ -4331,7 +4271,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4559,7 +4499,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4616,7 +4556,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -5081,7 +5021,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6212,7 +6152,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6271,7 +6211,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6330,7 +6270,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6393,7 +6333,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6450,7 +6390,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6503,7 +6443,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6559,7 +6499,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6573,7 +6513,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/thumb.php?fileid=2334647&soort=huur&map=414x276&output=1",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2334647.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -6612,7 +6552,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -7079,7 +7019,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -8093,7 +8033,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8156,7 +8096,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -8398,7 +8338,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8579,7 +8519,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T10:43:54Z",
+  "last_seen": "2026-12-25T10:54:04Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
