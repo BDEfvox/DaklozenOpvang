@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1880,7 +1880,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -2088,7 +2088,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2140,7 +2140,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2192,7 +2192,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -3455,7 +3455,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3508,7 +3508,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -4271,7 +4271,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4499,7 +4499,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4556,7 +4556,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -5021,7 +5021,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6152,7 +6152,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6211,7 +6211,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6270,7 +6270,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6333,7 +6333,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6443,7 +6443,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6499,7 +6499,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6552,7 +6552,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6705,65 +6705,6 @@
   ],
   "price_drop_from": null
  },
- "vbtverhuur:amsterdam-hiraistraat-6a100": {
-  "best_tier": "ok",
-  "evidence": {
-   "income_requirement": "Inkomensnormen en inschrijfdocumentatie",
-   "service_costs": "Servicekosten: € 125,- (listed next to the rent)"
-  },
-  "first_seen": "2026-11-20T00:21:57Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:125"
-  ],
-  "geo": {
-   "lat": 52.307198,
-   "lon": 4.94620336,
-   "precision": "postcode",
-   "q": "[\"hiraistraat6a100\",\"\",\"1101da\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-11-25T21:04:02Z",
-  "listing": {
-   "address": "Hiraistraat 6 A100",
-   "area_m2": 74,
-   "available_from": "2026-12-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "amsterdam",
-   "description": "Modern 3-kamerappartement in gebouw Hazel binnen het populaire project SPOT\nBen je op zoek naar een comfortabele en eigentijdse woning in Amsterdam? Dit moderne 3-kamerappartement type 13A in gebouw Hazel, onderdeel van het populaire woonproject SPOT, biedt een ideale combinatie van ruimte, comfort en duurzaamheid. Met een woonoppervlakte van circa 74 m², een zonnig balkon en een uitstekende ligging is dit een woning waar je je direct thuis voelt.\nWoonkamer\nDankzij de hoekligging beschikt dit appartement over extra raampartijen, waardoor de woning profiteert van een prachtige lichtinval en fraaie uitzichten over de omgeving. De ruime woonkamer vormt samen met de open keuken het hart van de woning. De living grenst direct aan de buitenruimte, wat zorgt voor een prettige verbinding tussen binnen en buiten.\nKeuken\nDe moderne open keuken is voorzien van hoogwaardige Bosch inbouwapparatuur en biedt alle gemakken voor dagelijks gebruik. De open opzet zorgt ervoor dat koken en wonen naadloos in elkaar overlopen.\nSlaapkamers\nHet appartement beschikt over twee comfortabele slaapkamers die zich uitstekend lenen als hoofdslaapkamer, logeerkamer, werkkamer of kinderkamer. Dankzij de praktische indeling wordt de beschikbare ruimte optimaal benut.\nBadkamer\nDe moderne badkamer is compleet uitgevoerd met een dubbele wastafel, een douche en een designradiator. Daarnaast beschikt het appartement over een separate toiletruimte voor extra comfort.\nBalkon\nVanuit de woonkamer bereik je het ruime balkon, dat ideaal op het zuiden is gelegen. Hierdoor kun je gedurende een groot deel van de dag genieten van de zon en het uitzicht.\nBerging\nIn de inpandige berging bevinden zich de aansluitingen voor de wasmachine en droger. Daarnaast biedt deze ruimte voldoende mogelijkheden voor extra opslag.\nDuurzaamheid\nDe woningen binnen SPOT onderscheiden zich door hun duurzame karakter. Dankzij de energiezuinige bouw, stadsverwarming en hoogwaardige isolatie profiteer je van een comfortabel binnenklimaat én lagere energielasten. Zo woon je toekomstbestendig zonder in te leveren op wooncomfort.\nGebouw Hazel\nHazel is een stijlvolle en verfijnde woontoren met elegante lijnen en subtiele gouden accenten. De appartementen zijn ruim opgezet en bieden schitterende uitzichten over het Hondsrugpark. Alle woningen zijn voorzien van moderne keukens, luxe badkamers en duurzame installaties, waardoor Hazel een oase van rust vormt midden in de dynamiek van de stad.\nHet woongebouw omvat 152 middeldure huurwoningen en 57 vrije sector huurwoningen, waarvan één appartement is ingericht als gemeenschappelijke ruimte. Het woningaanbod varieert van ruime twee- en driekamerappartementen tot Friends-woningen die ideaal zijn voor samenwonende vrienden of collega's. Alle woningen beschikken over één of twee slaapkamers, een inpandige berging en een eigen buitenruimte in de vorm van een balkon of loggia.\nOmgeving\nSPOT combineert een stedelijke uitstraling met een prettig buurtgevoel. Waar vroeger vooral kantoren stonden, is inmiddels een levendige stadswijk ontstaan waar wonen, werken en voorzieningen samenkomen. De ligging nabij het water, het park en de Johan Cruijff ArenA maakt deze locatie bijzonder aantrekkelijk.\nDe wijk bestaat uit zes elegante en energiezuinige woontorens, ontworpen door gerenommeerde architectenbureaus. Hier vind je een breed aanbod aan huurwoningen met woonoppervlakten van circa 38 m² tot 118 m². Bovendien geldt: hoe hoger de verdieping, hoe indrukwekkender het uitzicht over Amsterdam en de omgeving.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met",
-   "extra": {
-    "min_stay_months": 12,
-    "reactions": 200,
-    "service_costs": 125,
-    "service_costs_note": "Servicekosten: € 125,- (listed next to the rent)",
-    "service_costs_on_top": true,
-    "status": "beschikbaar"
-   },
-   "furnished": null,
-   "image_url": "https://vbtverhuurmakelaars.nl/images/5c9fc7-w300-s-fwj/hiraistraat-6-a100",
-   "postcode": "1101DA",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1303,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "vbtverhuur",
-   "source_id": "amsterdam-hiraistraat-6a100",
-   "title": "Appartement Hiraistraat 6 A100, Amsterdam",
-   "uid": "vbtverhuur:amsterdam-hiraistraat-6a100",
-   "url": "https://vbtverhuurmakelaars.nl/woning/amsterdam-hiraistraat-6a100"
-  },
-  "matches": [
-   {
-    "extra_pp": 62,
-    "persons": 2,
-    "price_pp": 652,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "vbtverhuur:amsterdam-ottho-heldringstraat-3e76": {
   "best_tier": "great",
   "evidence": {
@@ -6879,69 +6820,6 @@
   ],
   "price_drop_from": null
  },
- "vbtverhuur:delft-maria-vincentiastraat-213": {
-  "best_tier": "ok",
-  "evidence": {
-   "income_requirement": "Inkomensnormen en inschrijfdocumentatie",
-   "mandatory_costs": "Bij deze woning is het huren van een parkeerplaats à €80 p/m servicekosten een vereiste.",
-   "service_costs": "Servicekosten: € 60,- (listed next to the rent)"
-  },
-  "first_seen": "2026-11-20T00:21:57Z",
-  "flags": [
-   "income_requirement",
-   "mandatory_costs:80",
-   "service_costs:60"
-  ],
-  "geo": {
-   "lat": 51.99731517,
-   "lon": 4.34161485,
-   "precision": "address",
-   "q": "[\"mariavincentiastraat\",\"213\",\"2625zk\",\"delft\"]"
-  },
-  "last_seen": "2026-11-25T21:04:02Z",
-  "listing": {
-   "address": "Maria Vincentiastraat 213",
-   "area_m2": 65,
-   "available_from": "2026-12-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "delft",
-   "description": "3-kamer appartement met een woonoppervlakte van 65 m2, volledig ingerichte moderne keuken met vijf apparaten en volledig betegelde badkamer met douche, wastafel met spiegel, vloerverwarming. In Bethelpark woon je heerlijk centraal, tussen groen en stad en 10 minuten fietsen van het historische centrum van Delft.\nVerder beschikt het appartement nog over 2 slaapkamers en een balkon van ca. 6 m2. Ook kun je je spullen gemakkelijk opbergen in de inpandige berging.\nIn Bethelpark woon je heerlijk centraal, tussen groen en stad en 10 minuten fietsen van het historische centrum van Delft.\nProject Bethelpark is duurzaam gebouwd. Energiezuinig en goed geïsoleerd.\nBethelpark ligt op fietsafstand van de gezellige historische Delftse binnenstad. In de buurt vind je winkelcentrum 'De Hoven Passage', het ziekenhuis Reinier de Graaf, diverse scholen en de groene ecologische zone.\n*Aan de inhoud van deze informatie is de grootst mogelijke zorg besteed. Alle informatie is nadrukkelijk onder voorbehoud. Hieraan kunnen geen rechten worden ontleend.\nLet op: foto's zijn ter impressie en zijn van een vergelijkbaar appartement\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch k",
-   "extra": {
-    "mandatory_costs": 80,
-    "mandatory_costs_note": "Bij deze woning is het huren van een parkeerplaats à €80 p/m servicekosten een vereiste.",
-    "min_stay_months": 12,
-    "reactions": 203,
-    "service_costs": 60,
-    "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
-    "service_costs_on_top": true,
-    "status": "i deze woning is momenteel aangeboden aan een kandidaat. je kunt nog reageren op deze woning, je komt dan op de wachtlijst. aangeboden"
-   },
-   "furnished": null,
-   "image_url": "https://vbtverhuurmakelaars.nl/images/3c94b6-w300-s-fwj/maria-vincentiastraat-213",
-   "postcode": "2625ZK",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1321,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "vbtverhuur",
-   "source_id": "delft-maria-vincentiastraat-213",
-   "title": "Appartement Maria Vincentiastraat 213, Delft",
-   "uid": "vbtverhuur:delft-maria-vincentiastraat-213",
-   "url": "https://vbtverhuurmakelaars.nl/woning/delft-maria-vincentiastraat-213"
-  },
-  "matches": [
-   {
-    "extra_pp": 70,
-    "persons": 2,
-    "price_pp": 661,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "vbtverhuur:delft-maria-vincentiastraat-25": {
   "best_tier": "ok",
   "evidence": {
@@ -7019,7 +6897,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7030,7 +6908,7 @@
    "description": "Welkom aan de Maria Vincentiastraat 31 in Delft. Dit comfortabele 3-kamerappartement in het moderne wooncomplex Bethelpark beschikt over een lichte woonkamer met open keuken, twee slaapkamers en een balkon van circa 6 m². Dankzij de praktische indeling en de grote raampartijen geniet je hier van een prettige lichtinval en een aangenaam wooncomfort. Daarnaast is de woning voorzien van een volledig ingerichte keuken, een moderne badkamer, een separate toiletruimte en een ruime inpandige berging. Hier combineer je duurzaam wonen met een aantrekkelijke ligging tussen het groen en de stad.\nDe woonkamer vormt het hart van het appartement en staat in open verbinding met de keuken. Met afmetingen van circa 3 bij 5 meter biedt deze ruimte voldoende plaats voor een comfortabele zithoek en een gezellige eethoek. De grote raampartij aan de balkonzijde zorgt voor een prettige lichtinval en versterkt het ruimtelijke gevoel. Dankzij de praktische, rechthoekige indeling kun je de woonkamer eenvoudig naar jouw eigen woonwensen inrichten.\nDe moderne open keuken bevindt zich langs de wand van de woonkamer en is uitgevoerd in een praktische rechte opstelling. De keuken is volledig ingericht en beschikt volgens de plattegrond over een kookplaat, spoelbak en kastruimte. Dankzij de open verbinding met de woonkamer blijf je tijdens het koken gemakkelijk in contact met je gasten. De keuken vormt daarmee een natuurlijk onderdeel van de leefruimte en biedt alle gemakken voor dagelijks gebruik.\nDe grootste slaapkamer heeft afmetingen van circa 3 bij 6 meter en bevindt zich aan de rechterzijde van het appartement. Dankzij de langgerekte indeling is er voldoende ruimte voor een tweepersoonsbed, nachtkastjes en een garderobekast. De grote raampartij zorgt voor natuurlijke lichtinval en maakt dit een fijne plek om tot rust te komen.\nDe tweede slaapkamer heeft afmetingen van circa 2 bij 5 meter en biedt verschillende indelingsmogelijkheden. Deze kamer is uitstekend geschikt als extra slaapkamer, logeerkamer, thuiswerkplek of hobbyruimte. Dankzij de langgerekte vorm kun je de ruimte efficiënt indelen en aanpassen aan jouw persoonlijke woonwensen.\nDe moderne badkamer is bereikbaar vanuit de centrale hal en heeft afmetingen van circa 2 bij 2 meter. Volgens de plattegrond beschikt de badkamer over een douche en wastafel. De praktische indeling zorgt ervoor dat de beschikbare ruimte optimaal wordt benut en biedt alle voorzieningen voor dagelijks comfort.\nHet appartement beschikt over een separ",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 50,
+    "reactions": 54,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -8033,7 +7911,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -8096,7 +7974,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -8338,7 +8216,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"46\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Betaplein 46",
    "area_m2": 84,
@@ -8519,7 +8397,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-25T20:59:25Z",
+  "last_seen": "2026-12-25T21:10:13Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
