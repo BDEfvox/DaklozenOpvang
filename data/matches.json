@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1884,7 +1884,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -1936,7 +1936,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -1988,7 +1988,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2040,7 +2040,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2092,7 +2092,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -3306,7 +3306,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3359,7 +3359,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -4122,7 +4122,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4350,7 +4350,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4407,7 +4407,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -4872,7 +4872,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6003,7 +6003,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6062,7 +6062,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6121,7 +6121,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6184,7 +6184,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6241,7 +6241,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6294,7 +6294,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6350,7 +6350,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6403,7 +6403,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6748,7 +6748,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7265,65 +7265,6 @@
   ],
   "price_drop_from": null
  },
- "vesteda:1786": {
-  "best_tier": "great",
-  "evidence": {
-   "service_costs": "Servicekosten p.m.: € 40,- (Vesteda lists them next to the rent)"
-  },
-  "first_seen": "2026-11-24T15:10:08Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:40"
-  ],
-  "geo": {
-   "lat": 51.92774058,
-   "lon": 4.48506102,
-   "precision": "address",
-   "q": "[\"linkerrottekade\",\"460\",\"3031we\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-11-26T16:25:30Z",
-  "listing": {
-   "address": "Linker Rottekade 460",
-   "area_m2": 68,
-   "available_from": "2027-01-19",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Bent u op zoek naar een fijne woonplek? Dan is dit appartement een uitstekende keuze.\nHet appartement is gelegen aan de Linker Rottekade, met uitzicht op het water en de mooie skyline van Rotterdam. De woning beschikt over twee slaapkamers, een lichte woonkamer en een half open keuken. Vanuit de woonkamer stapt u zo het balkon op: een fijne plek om de dag te beginnen of even te ontspannen aan het einde van de middag.\nDe ligging is rustig, maar toch ben je zo in het centrum. De supermarkt, het openbaar vervoer en leuke cafés in Crooswijk en Kralingen zijn allemaal op loopafstand. Ook het Kralingse Bos, Station Rotterdam Blaak en de Binnenrotte zijn makkelijk te bereiken. Voor wie de stad uit moet, zijn er goede verbindingen richting de snelweg.\nBent u geinteresseerd? Reageer dan op de woning en wie weet wordt dit uw nieuwe thuis.\nOpenbaar parkeren is betaald. Er is een parkeergarage bij het gebouw aanwezig waar u een vaste parkeerplek kunt huren.\nComplex Linker Rottekade",
-   "extra": {
-    "api_notes": "Complex Linker Rottekade",
-    "complex": "Linker Rottekade",
-    "income_requirement": true,
-    "service_costs": 40,
-    "service_costs_note": "Servicekosten p.m.: € 40,- (Vesteda lists them next to the rent)",
-    "service_costs_on_top": true,
-    "status": 1
-   },
-   "furnished": null,
-   "image_url": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/90/9074749ddd1f55a3ac50721573a24f60/o/10568-linker-rottekade-rotterdam-vrije-sector-huurwoningen-ft2265.jpg?rmode=crop&width=570&height=276&hmac=fd1f38ea17718d42ca5990bf3af6267a91d3d5f7806af699f6b0f89cdbbb97d5",
-   "postcode": "3031WE",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1207,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "vesteda",
-   "source_id": "1786",
-   "title": "Appartement Linker Rottekade 460, Rotterdam",
-   "uid": "vesteda:1786",
-   "url": "https://www.vesteda.com/nl/huurwoningen-rotterdam/linker-rottekade/linker-rottekade-460-rotterdam-1786"
-  },
-  "matches": [
-   {
-    "extra_pp": 20,
-    "persons": 2,
-    "price_pp": 604,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "vesteda:1833": {
   "best_tier": "great",
   "evidence": {
@@ -7643,7 +7584,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -7706,7 +7647,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -8129,7 +8070,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T16:15:56Z",
+  "last_seen": "2026-12-26T16:26:03Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
