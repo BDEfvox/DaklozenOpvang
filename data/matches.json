@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1884,7 +1884,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -1936,7 +1936,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -1988,7 +1988,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2040,7 +2040,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2092,7 +2092,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -3306,7 +3306,7 @@
    "precision": "street",
    "q": "[\"escamplaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Escamplaan",
    "area_m2": 74,
@@ -3359,7 +3359,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -4122,7 +4122,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4350,7 +4350,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4407,7 +4407,7 @@
    "precision": "address",
    "q": "[\"morssingel\",\"23\",\"2312az\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Morssingel 23",
    "area_m2": 61,
@@ -4872,7 +4872,7 @@
    "precision": "address",
    "q": "[\"bercylaan\",\"11\",\"1031kp\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Bercylaan 11",
    "area_m2": 87,
@@ -6003,7 +6003,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6062,7 +6062,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6121,7 +6121,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6184,7 +6184,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6241,7 +6241,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T16:46:15Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6294,7 +6294,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6350,7 +6350,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6403,7 +6403,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6748,7 +6748,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7584,7 +7584,7 @@
    "precision": "address",
    "q": "[\"groenehilledijk\",\"469h\",\"3075ea\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Groene Hilledijk 469 H",
    "area_m2": 82,
@@ -7647,7 +7647,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -7993,67 +7993,6 @@
   ],
   "price_drop_from": null
  },
- "vesteda:8702": {
-  "best_tier": "ok",
-  "evidence": {
-   "service_costs": "Servicekosten p.m.: € 55,- (Vesteda lists them next to the rent)",
-   "sharing_unclear": "Ideaal voor stellen, starters of iedereen die graag een extra kamer gebruikt als thuiskantoor, studeerkamer, hobbyruimte of logeerkamer"
-  },
-  "first_seen": "2026-11-17T17:29:02Z",
-  "flags": [
-   "income_requirement",
-   "sharing_unclear",
-   "service_costs:55"
-  ],
-  "geo": {
-   "lat": 52.14542931,
-   "lon": 4.49458175,
-   "precision": "address",
-   "q": "[\"betaplein\",\"66\",\"2321ks\",\"leiden\"]"
-  },
-  "last_seen": "2026-11-26T17:16:26Z",
-  "listing": {
-   "address": "Betaplein 66",
-   "area_m2": 84,
-   "available_from": "2026-12-25",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "leiden",
-   "description": "Een fijne woning in complex Alpha in Leiden. De woning beschikt over twee comfortabele slaapkamers en biedt daarmee een prettige combinatie van ruimte en flexibiliteit. Ideaal voor stellen, starters of iedereen die graag een extra kamer gebruikt als thuiskantoor, studeerkamer, hobbyruimte of logeerkamer. Woningen aan het Bètaplein met twee slaapkamers bieden rond de 75 m² woonruimte en liggen in een moderne woonomgeving die in 2018 is gerealiseerd. De lichte leefruimte vormt een aangename plek waar wonen, koken en ontspannen op een comfortabele manier samenkomen.\nDe ligging van het Bètaplein is een van de grote pluspunten. Je woont in de omgeving van Cronestein en de Lammenschansdriehoek, een modern en stedelijk deel van Leiden. In de directe omgeving zijn volop dagelijkse voorzieningen aanwezig. Zo bevinden zich supermarkten op zeer korte loopafstand en vind je daarnaast winkels, scholen, sportvoorzieningen en diverse horecagelegenheden in de buurt. Hierdoor heb je voor veel dagelijkse zaken de auto nauwelijks nodig.\nOok het historische centrum van Leiden is eenvoudig bereikbaar. Vanaf het Bètaplein fiets je gemakkelijk naar de binnenstad, waar je kunt genieten van de karakteristieke grachten, gezellige terrassen, uitstekende restaurants, musea en een uitgebreid winkelaanbod. Tegelijkertijd zijn er in de omgeving meerdere groene plekken en recreatiemogelijkheden, waardoor je stedelijk wonen prettig kunt afwisselen met een wandeling of fietstocht in het groen.\nDe bereikbaarheid met het openbaar vervoer is uitstekend. Station Leiden Lammenschans ligt op slechts enkele minuten lopen en ook verschillende bushaltes bevinden zich in de directe omgeving. Vanaf Leiden Lammenschans reis je gemakkelijk verder richting onder andere Leiden Centraal en andere steden in de Randstad. Voor wie met de auto reist, zijn de belangrijke uitvalswegen rondom Leiden eveneens goed bereikbaar, waardoor je snel richting de A4 en bestemmingen als Den Haag, Amsterdam en Schiphol kunt reizen.\nKortom: een fijne woning met twee slaapkamers op een moderne en uitstekend bereikbare locatie in Leiden. Met supermarkten en andere voorzieningen dichtbij, het historische centrum op fietsafstand en station Leiden Lammenschans vrijwel om de hoek is dit een ideale woning voor wie comfortabel en centraal wil wonen.\nComplex Alpha",
-   "extra": {
-    "api_notes": "Complex Alpha",
-    "complex": "Alpha",
-    "income_requirement": true,
-    "service_costs": 55,
-    "service_costs_note": "Servicekosten p.m.: € 55,- (Vesteda lists them next to the rent)",
-    "service_costs_on_top": true,
-    "status": 1
-   },
-   "furnished": null,
-   "image_url": "https://vst-web-prod-cdn-remote-media-endpoint-a4eufkf7anbjhkab.z03.azurefd.net/verhuuroffice.nl/media/80/8017084f53a41b164a2f3dd770e9015e/o/01.jpg?rmode=crop&width=570&height=276&hmac=3087b2037fb978271d89521e9a86b86279aad8876e502a92037c521318e1dd54",
-   "postcode": "2321KS",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1500,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "vesteda",
-   "source_id": "8702",
-   "title": "Appartement Betaplein 66, Leiden",
-   "uid": "vesteda:8702",
-   "url": "https://www.vesteda.com/nl/huurwoningen-leiden/alpha/betaplein-66-leiden-8702"
-  },
-  "matches": [
-   {
-    "extra_pp": 28,
-    "persons": 2,
-    "price_pp": 750,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
  "vesteda:8703": {
   "best_tier": "ok",
   "evidence": {
@@ -8070,7 +8009,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-26T17:06:32Z",
+  "last_seen": "2026-12-26T17:17:17Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
