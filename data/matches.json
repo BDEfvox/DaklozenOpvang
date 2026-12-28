@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1884,7 +1884,7 @@
    "precision": "street",
    "q": "[\"schubertlaan\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Schubertlaan",
    "area_m2": 80,
@@ -1936,7 +1936,7 @@
    "precision": "street",
    "q": "[\"kipstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Kipstraat",
    "area_m2": 70,
@@ -1988,7 +1988,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2040,7 +2040,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2092,7 +2092,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -3359,7 +3359,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -4066,7 +4066,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4123,7 +4123,7 @@
    "precision": "address",
    "q": "[\"tajmahalplaats\",\"71\",\"2624nm\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Taj Mahalplaats 71",
    "area_m2": 78,
@@ -4351,7 +4351,7 @@
    "precision": "address",
    "q": "[\"kolffpad\",\"172\",\"2333bp\",\"leiden\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Kolffpad 172",
    "area_m2": 59,
@@ -4408,7 +4408,7 @@
    "precision": "address",
    "q": "[\"rontgenweg\",\"132\",\"2624be\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Rontgenweg 132",
    "area_m2": 77,
@@ -4756,7 +4756,7 @@
    "precision": "address",
    "q": "[\"carolinamacgillavrylaan\",\"395\",\"1098xa\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Carolina MacGillavrylaan 395",
    "area_m2": 69,
@@ -5945,7 +5945,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -6004,7 +6004,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6063,7 +6063,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6126,7 +6126,7 @@
    "precision": "street",
    "q": "[\"alfabetweg\",\"\",\"2321lb\",\"leiden\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Alfabetweg",
    "area_m2": 66,
@@ -6236,7 +6236,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6292,7 +6292,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6345,7 +6345,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6631,7 +6631,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"25\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:01:07Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Maria Vincentiastraat 25",
    "area_m2": 73,
@@ -6642,7 +6642,7 @@
    "description": "Modern 3-kamerappartement op centrale locatie in Delft\nDit ruime 3-kamerappartement heeft een woonoppervlakte van 73 m² en biedt een comfortabele en moderne woonomgeving. De woning is voorzien van een stijlvolle afwerking en beschikt over alle gemakken voor prettig wonen.\nWoonkamer\nDe lichte woonkamer vormt het hart van de woning en biedt voldoende ruimte voor een gezellige zit- en eethoek. Dankzij de praktische indeling creëer je eenvoudig een comfortabel thuis.\nKeuken\nDe moderne, volledig ingerichte keuken is uitgerust met vijf inbouwapparaten en biedt alles wat je nodig hebt om uitgebreid te koken en te genieten van een maaltijd.\nSlaapkamers\nHet appartement beschikt over twee goed bemeten slaapkamers die naar wens kunnen worden ingericht als slaap-, werk- of hobbyruimte.\nBadkamer\nDe volledig betegelde badkamer is voorzien van een douche, een wastafel met spiegel en comfortabele vloerverwarming, wat zorgt voor extra gemak en luxe.\nOmgeving\nIn Bethelpark woon je op een ideale locatie, waar groen en stedelijke voorzieningen samenkomen. Het historische centrum van Delft bereik je al binnen 10 minuten fietsen, terwijl je in de directe omgeving volop kunt genieten van rust, natuur en alle dagelijkse voorzieningen.\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 125,
+    "reactions": 127,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -6690,7 +6690,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -6749,7 +6749,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-28T21:01:07Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -6986,7 +6986,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-28T21:01:07Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7529,7 +7529,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -7891,7 +7891,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-28T21:52:38Z",
+  "last_seen": "2026-12-28T22:02:43Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
