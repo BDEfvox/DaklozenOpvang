@@ -220,7 +220,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1988,7 +1988,7 @@
    "precision": "street",
    "q": "[\"mathenesserweg\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Mathenesserweg",
    "area_m2": 60,
@@ -2040,7 +2040,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -2092,7 +2092,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -2140,7 +2140,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -2192,7 +2192,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -2696,55 +2696,6 @@
    "title": "Funda: De Perponcherstraat 100 B",
    "uid": "email_alerts:funda-44698152",
    "url": "https://www.funda.nl/detail/huur/den-haag/appartement-de-perponcherstraat-100-b/44698152"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 700,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "email_alerts:funda-80042733": {
-  "best_tier": "great",
-  "evidence": {},
-  "first_seen": "2026-11-25T04:18:38Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": null,
-  "geo_q": "[\"beemsterstraat542e2\",\"\",\"\",\"amsterdam\"]",
-  "last_seen": "2026-11-29T23:49:47Z",
-  "listing": {
-   "address": "Beemsterstraat 542 E2",
-   "area_m2": 85,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "amsterdam",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "funda",
-    "site_prefiltered": true,
-    "via": "Funda"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-25T04:17:25Z",
-   "price_includes_utilities": null,
-   "price_total": 1400,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "email_alerts",
-   "source_id": "funda-80042733",
-   "title": "Funda: Beemsterstraat 542 E2",
-   "uid": "email_alerts:funda-80042733",
-   "url": "https://www.funda.nl/detail/huur/amsterdam/appartement-beemsterstraat-542-e2/80042733"
   },
   "matches": [
    {
@@ -3353,7 +3304,7 @@
    "precision": "street",
    "q": "[\"laancopesvancattenburch\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Laan Copes Van Cattenburch",
    "area_m2": 52,
@@ -4007,7 +3958,7 @@
    "precision": "address",
    "q": "[\"degroenehaven\",\"66\",\"2627cd\",\"delft\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "De Groene Haven 66",
    "area_m2": 49,
@@ -4349,7 +4300,7 @@
    "precision": "address",
    "q": "[\"rontgenweg\",\"132\",\"2624be\",\"delft\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Rontgenweg 132",
    "area_m2": 77,
@@ -5886,7 +5837,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5945,7 +5896,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -6004,7 +5955,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6126,7 +6077,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:28:02Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -6174,7 +6125,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6622,7 +6573,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"25\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-29T23:07:15Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Maria Vincentiastraat 25",
    "area_m2": 73,
@@ -6681,7 +6632,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -6740,7 +6691,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2026-12-29T23:07:15Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -6977,7 +6928,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-29T23:07:15Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7520,7 +7471,7 @@
    "precision": "address",
    "q": "[\"admiraalderuyterweg\",\"205\",\"3031aa\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Admiraal De Ruyterweg 205",
    "area_m2": 53,
@@ -7882,7 +7833,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-29T23:48:42Z",
+  "last_seen": "2026-12-29T23:58:47Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
