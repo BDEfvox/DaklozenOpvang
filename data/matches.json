@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1572,7 +1572,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1884,7 +1884,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1932,7 +1932,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2300,7 +2300,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2353,7 +2353,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3360,7 +3360,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3625,7 +3625,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -5773,7 +5773,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5832,7 +5832,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5891,7 +5891,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6013,7 +6013,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -6063,7 +6063,7 @@
    "precision": "street",
    "q": "[\"hoekersingel\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Hoekersingel",
    "area_m2": 86,
@@ -6157,7 +6157,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6210,7 +6210,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6266,7 +6266,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6319,7 +6319,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6608,7 +6608,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -6762,65 +6762,6 @@
     "extra_pp": 30,
     "persons": 2,
     "price_pp": 681,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "vbtverhuur:rotterdam-brede-hilledijk-322": {
-  "best_tier": "ok",
-  "evidence": {
-   "income_requirement": "Inkomensnormen en inschrijfdocumentatie",
-   "service_costs": "Servicekosten: € 110,- (listed next to the rent)"
-  },
-  "first_seen": "2026-11-20T00:21:57Z",
-  "flags": [
-   "service_costs:110",
-   "income_requirement"
-  ],
-  "geo": {
-   "lat": 51.9017878,
-   "lon": 4.49299681,
-   "precision": "address",
-   "q": "[\"bredehilledijk\",\"322\",\"3072nk\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-12-01T21:04:31Z",
-  "listing": {
-   "address": "Brede Hilledijk 322",
-   "area_m2": 70,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Wonen op hoogte in het populaire De Groene Kaap?\nDit moderne driekamerappartement combineert comfort, een slimme indeling en een prachtig uitzicht over Rotterdam.\nGelegen op de 13e verdieping biedt dit appartement een woonoppervlakte van circa 70,4 m² en een royaal balkon van maar liefst 12,3 m² op het zuiden. Hier geniet je van veel lichtinval, een comfortabele leefruimte en een unieke woonomgeving in het levendige Katendrecht.\nBij binnenkomst kom je in de hal, die toegang biedt tot de verschillende vertrekken van de woning. De ruime woonkamer met open keuken vormt het hart van het appartement. Dankzij de grote raampartijen profiteer je van veel natuurlijk licht en een aangename woonsfeer. De leefruimte biedt volop mogelijkheden voor een comfortabele zit- en eethoek en staat in directe verbinding met het balkon.\nDe moderne open keuken is volledig uitgerust met diverse inbouwapparatuur, waaronder een vaatwasser, combioven, kookplaat, afzuigkap, koelkast en vriezer. Hierdoor beschik je over alle gemakken voor dagelijks wooncomfort.\nHet appartement beschikt over twee slaapkamers van circa 12,6 m² en 9,3 m². De tweede slaapkamer is uitstekend geschikt als logeerkamer, thuiswerkplek of hobbyruimte. Dankzij de praktische indeling biedt de woning volop mogelijkheden voor verschillende woonwensen.\nDe moderne badkamer is voorzien van een ruime inloopdouche en een dubbele wastafel met spiegel. Daarnaast beschikt het appartement over een separaat toilet, wat extra comfort biedt voor bewoners en bezoekers.\nOok aan praktische voorzieningen is gedacht. De inpandige berging biedt ruimte voor de wasapparatuur, technische installaties en extra opslagmogelijkheden.\nVanuit de woonkamer heb je direct toegang tot het royale balkon van circa 12,3 m². Door de ligging op het zuiden is dit een heerlijke plek om van de zon te genieten en uit te kijken over de omgeving.\nHet appartement maakt deel uit van De Groene Kaap, een bijzonder woonconcept in Rotterdam met woontorens, gestapelde stadswoningen, groene binnentuinen en daktuinen. Bewoners kunnen gebruikmaken van de wandelroute door het complex en over de daken, terwijl het sfeervolle hofje een groene ontmoetingsplek vormt midden in de stad.\nDe woning bevindt zich in het populaire Katendrecht, één van de meest geliefde wijken van Rotterdam. In de directe omgeving vind je het Deliplein, Theater Walhalla, de Fenix Food Factory, het SS Rotterdam en de Wilhelminapier met onder andere Hotel New York, het Nieuwe Luxor Theater en divers",
-   "extra": {
-    "min_stay_months": 12,
-    "reactions": 143,
-    "service_costs": 110,
-    "service_costs_note": "Servicekosten: € 110,- (listed next to the rent)",
-    "service_costs_on_top": true,
-    "status": "i deze woning is momenteel aangeboden aan een kandidaat. je kunt nog reageren op deze woning, je komt dan op de wachtlijst. aangeboden"
-   },
-   "furnished": null,
-   "image_url": "https://vbtverhuurmakelaars.nl/images/d14085-w300-s-fwj/brede-hilledijk-322",
-   "postcode": "3072NK",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1424,
-   "property_type": "apartment",
-   "rooms": 3,
-   "source": "vbtverhuur",
-   "source_id": "rotterdam-brede-hilledijk-322",
-   "title": "Appartement Brede Hilledijk 322, Rotterdam",
-   "uid": "vbtverhuur:rotterdam-brede-hilledijk-322",
-   "url": "https://vbtverhuurmakelaars.nl/woning/rotterdam-brede-hilledijk-322"
-  },
-  "matches": [
-   {
-    "extra_pp": 55,
-    "persons": 2,
-    "price_pp": 712,
     "search": "2 people",
     "tier": "ok"
    }
@@ -7746,7 +7687,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-31T20:58:27Z",
+  "last_seen": "2026-12-31T21:08:27Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
