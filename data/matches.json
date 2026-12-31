@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1572,7 +1572,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1884,7 +1884,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1932,7 +1932,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -2036,7 +2036,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2300,7 +2300,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2353,7 +2353,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3360,7 +3360,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3625,7 +3625,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -4564,64 +4564,6 @@
     "price_pp": 713,
     "search": "2 people",
     "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "ikwilhuren:a5d78167b8c850e9fb448039c5cfed00": {
-  "best_tier": "great",
-  "evidence": {
-   "income_requirement": "Hiervoor gelden inkomensrichtlijnen",
-   "service_costs": "Servicekosten € € 55,- /mnd per maand (MVGM lists them next to the rent)"
-  },
-  "first_seen": "2026-11-30T12:46:04Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:55"
-  ],
-  "geo": {
-   "lat": 52.4006846,
-   "lon": 4.93225532,
-   "precision": "address",
-   "q": "[\"buikslotermeerplein\",\"1714\",\"1025xl\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-12-01T12:14:46Z",
-  "listing": {
-   "address": "Buikslotermeerplein 1714",
-   "area_m2": 65,
-   "available_from": "2027-01-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "amsterdam",
-   "description": "Te huur: prachtig appartement in complex Paddington\nPaddington is geen saaie, uniforme woonkolos, maar een mooie combinatie van delen die in hoogte verschillen: 1x laag, 2x hoog met in het hart van het gebouw een binnentuin. Op de begane grond vind je commerciële ruimten, de parkeergarage en fietsenstallingen\nWie kan een appartement huren in Paddington?\nJe kunt een huis huren als je er zelf in gaat wonen én je na de verhuizing inschrijft op het gehuurde adres in de Basisregistratie Personen (BRP) van de gemeente Amsterdam. Een andere belangrijke voorwaarde is dat je over voldoende inkomen beschikt om de huur te kunnen betalen, nu en in de toekomst. Hiervoor gelden inkomensrichtlijnen. Daarnaast is het noodzakelijk dat je geen negatieve BKR-registratie hebt. Onderdeel van de verhuurprocedure die wij uitvoeren is een BKR Credit Check en/of Sanctietoets.\nPaddington heeft een ondergelegen parkeergarage met 41 parkeerplaatsen. Deze parkeerplaatsen zijn los te huur voor de woninghuurders. In totaal zijn er 16 parkeerplaatsen welke zijn voorzien van een laadpaal.\nIndeling:\nDit appartement ligt op de 9e etage, heeft een ruime woonkamer met open keuken en toegang tot balkon. Keuken in hoek-opstelling voorzien van zwart composiet aanrechtblad en ATAG inbouwapparatuur: koel/vries combi, combimagnetron, inductiekookplaat, wandschouwkap en vaatwasser. Verder twee slaapkamers, badkamer met douche, glazen douchescherm en wastafel.\nDan nog een separaat toilet, berging voorzien van opstelplaats voor wasmachine en droger, separate kast voor WTW-installatie.\nDe gebruikte foto's dienen ter indicatie want het appartement is nog bewoond.",
-   "extra": {
-    "availability": "Beschikbaar vanaf 01-01-2027",
-    "income_requirement": true,
-    "service_costs": 55,
-    "service_costs_note": "Servicekosten € € 55,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://d.static.nbo.nl/media/38/3818ce1cb388c98ac5b01800afe14b9e/768x510/thumb.jpg",
-   "postcode": "1025XL",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1263,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "a5d78167b8c850e9fb448039c5cfed00",
-   "title": "Appartement Buikslotermeerplein 1714, Amsterdam",
-   "uid": "ikwilhuren:a5d78167b8c850e9fb448039c5cfed00",
-   "url": "https://ikwilhuren.nu/object/amsterdam-1025xl-1714-buikslotermeerplein-a5d78167b8c850e9fb448039c5cfed00/"
-  },
-  "matches": [
-   {
-    "extra_pp": 27,
-    "persons": 2,
-    "price_pp": 632,
-    "search": "2 people",
-    "tier": "great"
    }
   ],
   "price_drop_from": null
@@ -5831,7 +5773,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5890,7 +5832,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5949,7 +5891,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -6215,7 +6157,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6268,7 +6210,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6324,7 +6266,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6377,7 +6319,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6666,7 +6608,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7867,7 +7809,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2026-12-31T12:07:43Z",
+  "last_seen": "2026-12-31T12:18:29Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
