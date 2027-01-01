@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1520,7 +1520,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1880,7 +1880,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2248,7 +2248,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2301,7 +2301,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3255,7 +3255,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3520,7 +3520,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -3573,7 +3573,7 @@
    "precision": "street",
    "q": "[\"parelmoerhorst\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Parelmoerhorst",
    "area_m2": 92,
@@ -5101,65 +5101,6 @@
   ],
   "price_drop_from": null
  },
- "kamernet:2422200": {
-  "best_tier": "great",
-  "evidence": {
-   "max_persons": "It’s ideal for a single person or a couple looking for a warm, calm place to stay while we’re away",
-   "sharing_unclear": "It’s ideal for a single person or a couple looking for a warm, calm place to stay while we’re away"
-  },
-  "first_seen": "2026-12-01T09:34:02Z",
-  "flags": [
-   "max_persons:2",
-   "sharing_unclear",
-   "short_term",
-   "utilities_included"
-  ],
-  "geo": {
-   "lat": 52.37936486,
-   "lon": 4.8555527,
-   "precision": "address",
-   "q": "[\"vierheemskinderenstraat\",\"41\",\"1055ll\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-12-02T17:06:05Z",
-  "listing": {
-   "address": "Vier Heemskinderenstraat 41",
-   "area_m2": 60,
-   "available_from": "2026-12-18",
-   "available_until": "2027-01-10",
-   "bedrooms": 2,
-   "city": "amsterdam",
-   "description": "AMSTERDAM WEST COZY APART W/ GARDEN\nHi! My girlfriend and I will be travelling from 18th December to 10th January, so we’re looking for someone nice to stay in our apartment while we’re away 🌿\nOur home is about 60 m², located in Amsterdam West, and comes with a private garden.\nIt has:\n🛌a comfy bedroom with lots of light and garden view• a modern bathroom (rain shower, new sink & mirror)\n👨‍🍳a fully equipped kitchen (oven, dishwasher, induction stove, etc.)\n🛋️a cozy living room with a big sofa, plants, and a nice vibe\n🪴garden and gas BBQ equipped available to use\nThere’s also a small separate room in the garden that we’ll keep closed for storage during our trip.\nIt’s ideal for a single person or a couple looking for a warm, calm place to stay while we’re away.\nSend us a quick message if you’re interested — we’d love to find someone who’ll enjoy the space as much as we do 🌸",
-   "extra": {
-    "deposit": 1000,
-    "max_persons": 2,
-    "site_facts": "Aantal huurders: 2 personen · Leeftijd: 18 - 99 jaar · Geslacht: Niet belangrijk · Bezigheid: Iedereen welkom",
-    "student_house": false
-   },
-   "furnished": "furnished",
-   "image_url": "https://resources.kamernet.nl/image/8fc80e83-932a-4ea0-96a8-952b03645669/resize/422-225",
-   "postcode": "1055LL",
-   "posted_at": null,
-   "price_includes_utilities": true,
-   "price_total": 1300,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "kamernet",
-   "source_id": "2422200",
-   "title": "Appartement te huur: Vier Heemskinderenstraat",
-   "uid": "kamernet:2422200",
-   "url": "https://kamernet.nl/huren/appartement-amsterdam/vier-heemskinderenstraat/appartement-2422200"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 650,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "kamernet:2422888": {
   "best_tier": "ok",
   "evidence": {
@@ -5607,7 +5548,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5666,7 +5607,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5725,7 +5666,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -5847,7 +5788,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -5897,7 +5838,7 @@
    "precision": "street",
    "q": "[\"hoekersingel\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Hoekersingel",
    "area_m2": 86,
@@ -6044,7 +5985,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6100,7 +6041,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6153,7 +6094,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6167,7 +6108,7 @@
     "label": "binnenkort beschikbaar"
    },
    "furnished": null,
-   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2357288.jpg",
+   "image_url": "https://www.vanderlinden.nl/media_huur/thumbs/414x276/2357340.jpg",
    "postcode": null,
    "posted_at": null,
    "price_includes_utilities": null,
@@ -6442,7 +6383,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -6501,7 +6442,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T16:07:05Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -6679,7 +6620,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T16:07:05Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -7462,7 +7403,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2027-01-01T16:57:48Z",
+  "last_seen": "2027-01-01T17:07:47Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
