@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1520,7 +1520,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1880,7 +1880,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2248,7 +2248,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2301,7 +2301,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3255,7 +3255,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3520,7 +3520,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -3573,7 +3573,7 @@
    "precision": "street",
    "q": "[\"parelmoerhorst\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Parelmoerhorst",
    "area_m2": 92,
@@ -3660,63 +3660,6 @@
     "extra_pp": 0,
     "persons": 2,
     "price_pp": 750,
-    "search": "2 people",
-    "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "ikwilhuren:06f626ea0ef02f5e883090b0617f5bd9": {
-  "best_tier": "ok",
-  "evidence": {
-   "service_costs": "Servicekosten € € 70,- /mnd per maand (MVGM lists them next to the rent)"
-  },
-  "first_seen": "2026-12-01T15:41:59Z",
-  "flags": [
-   "income_requirement",
-   "service_costs:70"
-  ],
-  "geo": {
-   "lat": 51.99989691,
-   "lon": 4.35892739,
-   "precision": "address",
-   "q": "[\"rontgenweg\",\"80\",\"2624be\",\"delft\"]"
-  },
-  "last_seen": "2026-12-02T11:45:56Z",
-  "listing": {
-   "address": "Rontgenweg 80",
-   "area_m2": 78,
-   "available_from": "2027-01-16",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "delft",
-   "description": "DÉ PLEK WAAR JULLIE THUIS ZIJN\nThe Family: jouw huis, jouw thuis\nWoon in de stad vlakbij het historische centrum van Delft: kom wonen in The Family!\nEen bijzonder complex met een nieuwe woonvorm aan de Röntgenweg ten zuidoosten van het centrum. De appartementen variëren in grootte van circa 50 m² tot 116 m². In totaal zijn er 94 huurappartementen op een ideale locatie. Of je nu alleen woont, met je gezin, partner, trouwe viervoeter of een combinatie hiervan. In The Family voelt iedereen zich thuis!\nThe Family is een duurzaam woongebouw. Elke woning heeft een bodemwarmtepomp, regenwater wordt gebufferd op de groene daken en energie komt van zonnepanelen op het dak van de toren.\nDaarnaast heeft het complex een mobiliteitshub voor e-bikes (fietsen en bakfietsen) en elektrische scooters. Makkelijk voor als je even geen zin hebt om op je gewone stadsfiets de straat op te gaan. Je eigen fiets kun je trouwens altijd kwijt in de gedeelde fietsenberging. Zo staat jouw stalen ros altijd veilig.\nLet op: de foto's dienen ter indicatie; hier kunnen geen rechten aan worden ontleend.",
-   "extra": {
-    "availability": "Beschikbaar vanaf 15-01-2027",
-    "income_requirement": true,
-    "service_costs": 70,
-    "service_costs_note": "Servicekosten € € 70,- /mnd per maand (MVGM lists them next to the rent)",
-    "service_costs_on_top": true
-   },
-   "furnished": null,
-   "image_url": "https://d.static.nbo.nl/media/b7/b774efb02338f66f987dbf556499faf7/768x510/thumb.jpg",
-   "postcode": "2624BE",
-   "posted_at": null,
-   "price_includes_utilities": null,
-   "price_total": 1427,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "ikwilhuren",
-   "source_id": "06f626ea0ef02f5e883090b0617f5bd9",
-   "title": "Rontgenweg 80, Delft",
-   "uid": "ikwilhuren:06f626ea0ef02f5e883090b0617f5bd9",
-   "url": "https://ikwilhuren.nu/object/delft-2624be-80-rontgenweg-06f626ea0ef02f5e883090b0617f5bd9/"
-  },
-  "matches": [
-   {
-    "extra_pp": 35,
-    "persons": 2,
-    "price_pp": 714,
     "search": "2 people",
     "tier": "ok"
    }
@@ -5721,7 +5664,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5780,7 +5723,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5839,7 +5782,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -5961,7 +5904,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -6011,7 +5954,7 @@
    "precision": "street",
    "q": "[\"hoekersingel\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Hoekersingel",
    "area_m2": 86,
@@ -6105,7 +6048,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -6158,7 +6101,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6214,7 +6157,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6267,7 +6210,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6556,7 +6499,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7576,7 +7519,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2027-01-01T11:41:37Z",
+  "last_seen": "2027-01-01T11:51:47Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
