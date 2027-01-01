@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1520,7 +1520,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1880,7 +1880,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2248,7 +2248,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2301,7 +2301,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3255,7 +3255,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3520,7 +3520,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -3573,7 +3573,7 @@
    "precision": "street",
    "q": "[\"parelmoerhorst\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Parelmoerhorst",
    "area_m2": 92,
@@ -5548,7 +5548,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5607,7 +5607,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5666,7 +5666,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -5788,7 +5788,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -5838,7 +5838,7 @@
    "precision": "street",
    "q": "[\"hoekersingel\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Hoekersingel",
    "area_m2": 86,
@@ -5932,7 +5932,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -5985,7 +5985,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6041,7 +6041,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6094,7 +6094,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6383,7 +6383,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -6442,7 +6442,7 @@
    "precision": "address",
    "q": "[\"theodoraeigemanpad\",\"274\",\"2625dz\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T21:01:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Theodora Eigemanpad 274",
    "area_m2": 66,
@@ -6453,7 +6453,7 @@
    "description": "Op zoek naar een comfortabel appartement met twee slaapkamers en een fijne buitenruimte? In het Bethelpark in Delft vind je dit appartement met een woonoppervlakte van circa 65 à 66 m². De woning beschikt over een praktische indeling, een lichte woonkamer met open keuken en een balkon van circa 6 m².\nIndeling\nBij binnenkomst kom je in de hal, die toegang biedt tot de verschillende vertrekken. De woonkamer vormt samen met de open keuken een prettige leefruimte, waar je voldoende mogelijkheden hebt om een gezellige zithoek en een eethoek te creëren. Vanuit de woonkamer heb je toegang tot het balkon, waar je heerlijk buiten kunt zitten.\nHet appartement beschikt over twee slaapkamers. De hoofdslaapkamer biedt ruimte voor een tweepersoonsbed en een kledingkast. De tweede slaapkamer is ideaal als werk-, logeer- of extra slaapkamer.\nDe badkamer is bereikbaar vanuit de hal. Daarnaast beschikt de woning over een separaat toilet en een praktische inpandige berging met aansluitingen voor een wasmachine en droger.\nBuitenruimte\nHet balkon van circa 6 m² vormt een fijne aanvulling op de woonruimte. Hier kun je genieten van de buitenlucht en een gezellig zitje creëren.\nOmgeving\nHet appartement is gelegen aan het Theodora Eigemanpad in het Bethelpark in Delft. Hier geniet je van een woonomgeving met de stad binnen bereik.\nBijzonderheden\nMet twee slaapkamers, een open keuken, een praktische berging en een eigen balkon biedt dit appartement een comfortabele woonruimte. Een fijne plek voor wie op zoek is naar een appartement in Delft!\nLet op!\nDe getoonde afbeeldingen zijn ter illustratie en kunnen dus afwijken van de werkelijkheid.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de werksituatie van de kandidaten.\nHuurprijswijziging\nVoor huurwoningen met een geliberaliseerde huurprijs geldt een jaarlijkse huurverhoging van maximaal CPI +3%, tenzij er in enig jaar door de Rijksoverheid een andere maximale huurprijsverhoging voor geliberaliseerde zelfstandige huurwoningen is vastgesteld. In het geval van een gereguleerde huurprijs bepaalt de Rijksoverheid jaarlijks het percentage van de huurverhoging.\n**Vb&t streeft ernaar om je zo goed mogelijk aan een passende huurwoning te helpen. Om dit te realiseren verzoeken wij je om jezelf in te schrijven via onze website. Inschrijven is altijd kosteloos en geheel vrijblijvend. Je kunt je inschrijven voor woningen die direct beschikbaar zijn, maar ook voor woningen die mogelijk toekomstig beschikbaar komen. Op basis van de door jou verstrekte informatie word je door ons automatisch per e-mail geïnformeerd wanneer er woningen beschikbaar zijn die voldoen aan je woonwensen. Je kunt gratis en eenvoudig inschrijven op onze website.**\n**Deze informatie is met de grootst mogelijke zorg samengesteld. Toch kunnen wij niet altijd voorkomen dat de informatie enigszins afwijkt van hetgeen je in of rond de woning ziet of hebt gezien. Dit kan met name gelden voor de brochure tekst, de plattegronden en maatvoeringen. Hieraan kunnen dan ook geen rechten worden ontleend.**",
    "extra": {
     "min_stay_months": 12,
-    "reactions": 139,
+    "reactions": 141,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -6620,7 +6620,7 @@
    "precision": "address",
    "q": "[\"presidentkennedylaan\",\"104k\",\"2517lb\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T21:01:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "President Kennedylaan 104 K",
    "area_m2": 60,
@@ -6630,7 +6630,7 @@
    "city": "den-haag",
    "description": "Modern en energiezuinig wonen aan de President Kennedylaan 104K in Den Bosch!\nBen je op zoek naar een comfortabel en modern appartement met volop ruimte en een fijne buitenruimte? Dan is dit appartement aan de President Kennedylaan 104K in Den Bosch zeker een bezichtiging waard! Met een uitstekend energielabel A+++, een ruime woonkamer, een aparte slaapkamer en een extra werkkamer biedt dit appartement een prettige combinatie van comfort, ruimte en energiezuinig wonen.\nIndeling\nEntree en hal\nJe komt het appartement binnen via de hal, die toegang biedt tot de verschillende vertrekken, waaronder de woonkamer, slaapkamer, badkamer, het separate toilet en de technische ruimte.\nWoonkamer en keuken\nDe ruime woonkamer met open keuken heeft een oppervlakte van circa 22,5 m². Dankzij de open indeling is dit een lichte en uitnodigende leefruimte met voldoende plaats voor zowel een comfortabele zithoek als een eethoek. Vanuit de woonkamer heb je direct toegang tot het balkon.\nBalkon\nHet appartement beschikt over een royaal balkon van circa 9,9 m². Een heerlijke buitenruimte waar je kunt ontspannen en genieten van de frisse lucht.\nSlaapkamer\nDe separate slaapkamer heeft een oppervlakte van circa 13,2 m² en biedt voldoende ruimte voor een tweepersoonsbed en een kledingkast.\nWerkkamer\nNaast de slaapkamer beschikt het appartement over een separate werkkamer van circa 7 m². Deze ruimte is ideaal om thuis te werken, te studeren of in te richten als hobbyruimte.\nBadkamer en toilet\nDe badkamer heeft een oppervlakte van circa 3,7 m². Daarnaast beschikt het appartement over een separaat toilet, praktisch gelegen nabij de hal.\nBerging en technische ruimte\nEr is een separate technische ruimte aanwezig met aansluitingen voor een wasmachine en droger. Daarnaast is er ruimte voor extra opslag.\nLocatie en omgeving\nDe President Kennedylaan ligt in Den Bosch, een stad die bekendstaat om haar sfeervolle historische binnenstad, gezellige karakter en uitgebreide voorzieningen. In de directe omgeving vind je diverse winkels, supermarkten, restaurants en cafés. Ook het stadscentrum biedt volop mogelijkheden om te winkelen, uit eten te gaan en te genieten van alles wat de stad te bieden heeft.\nInteresse?\nGa in de woningpresentatie op onze website naar [REAGEER] en geef hiermee aan dat je geïnteresseerd bent.\nInkomensnormen en inschrijfdocumentatie\nHiervoor verwijzen we je door naar onze website.\nBorg\nVerhuurder kan om haar moverende redenen borg vragen. Dit kan o.a. afhankelijk zijn van de ",
    "extra": {
-    "reactions": 88,
+    "reactions": 89,
     "service_costs": 60,
     "service_costs_note": "Servicekosten: € 60,- (listed next to the rent)",
     "service_costs_on_top": true,
@@ -7403,7 +7403,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2027-01-01T21:52:47Z",
+  "last_seen": "2027-01-01T22:02:49Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
