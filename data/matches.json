@@ -168,7 +168,7 @@
    "precision": "street",
    "q": "[\"flakkeesestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Flakkeesestraat",
    "area_m2": 96,
@@ -1520,7 +1520,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1880,7 +1880,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2248,7 +2248,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2301,7 +2301,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -2390,59 +2390,6 @@
     "price_pp": 773,
     "search": "2 people",
     "tier": "ok"
-   }
-  ],
-  "price_drop_from": null
- },
- "email_alerts:funda-44690496": {
-  "best_tier": "great",
-  "evidence": {},
-  "first_seen": "2026-11-28T04:07:55Z",
-  "flags": [
-   "bedrooms_unknown"
-  ],
-  "geo": {
-   "lat": 52.33161641,
-   "lon": 4.86645273,
-   "precision": "address",
-   "q": "[\"arentjanszoonernststraat\",\"1089\",\"\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-12-02T23:26:52Z",
-  "listing": {
-   "address": "Arent Janszoon Ernststraat 1089",
-   "area_m2": null,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "amsterdam",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "funda",
-    "site_prefiltered": true,
-    "via": "Funda"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-28T03:59:33Z",
-   "price_includes_utilities": null,
-   "price_total": 1400,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "email_alerts",
-   "source_id": "funda-44690496",
-   "title": "Funda: Arent Janszoon Ernststraat 1089",
-   "uid": "email_alerts:funda-44690496",
-   "url": "https://www.funda.nl/detail/huur/amsterdam/appartement-arent-janszoon-ernststraat-1089/44690496"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 700,
-    "search": "2 people",
-    "tier": "great"
    }
   ],
   "price_drop_from": null
@@ -3255,7 +3202,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3520,7 +3467,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -3573,7 +3520,7 @@
    "precision": "street",
    "q": "[\"parelmoerhorst\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Parelmoerhorst",
    "area_m2": 92,
@@ -3609,59 +3556,6 @@
     "price_pp": 698,
     "search": "2 people",
     "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
- "email_alerts:pararius-fc96a089": {
-  "best_tier": "ok",
-  "evidence": {},
-  "first_seen": "2026-11-28T09:02:48Z",
-  "flags": [
-   "bedrooms_unconfirmed"
-  ],
-  "geo": {
-   "lat": 52.3649245,
-   "lon": 4.90090827,
-   "precision": "street",
-   "q": "[\"amstel\",\"\",\"\",\"amsterdam\"]"
-  },
-  "last_seen": "2026-12-02T23:26:52Z",
-  "listing": {
-   "address": "Amstel",
-   "area_m2": 70,
-   "available_from": null,
-   "available_until": null,
-   "bedrooms": null,
-   "city": "amsterdam",
-   "description": null,
-   "extra": {
-    "private_text": true,
-    "site": "pararius",
-    "site_prefiltered": true,
-    "via": "Pararius"
-   },
-   "furnished": null,
-   "image_url": null,
-   "postcode": null,
-   "posted_at": "2026-11-28T09:06:27Z",
-   "price_includes_utilities": null,
-   "price_total": 1500,
-   "property_type": null,
-   "rooms": 3,
-   "source": "email_alerts",
-   "source_id": "pararius-fc96a089",
-   "title": "Pararius: Amstel",
-   "uid": "email_alerts:pararius-fc96a089",
-   "url": "https://www.pararius.nl/appartement-te-huur/amsterdam/fc96a089/amstel"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 750,
-    "search": "2 people",
-    "tier": "ok"
    }
   ],
   "price_drop_from": null
@@ -5548,7 +5442,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5607,7 +5501,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5666,7 +5560,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -5932,7 +5826,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -5985,7 +5879,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -6041,7 +5935,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -6094,7 +5988,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6383,7 +6277,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7403,7 +7297,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2027-01-01T23:24:36Z",
+  "last_seen": "2027-01-01T23:35:02Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
