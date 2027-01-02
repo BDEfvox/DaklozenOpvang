@@ -1520,7 +1520,7 @@
    "precision": "street",
    "q": "[\"vaerssenstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "V. Aerssenstraat",
    "area_m2": 100,
@@ -1780,7 +1780,7 @@
    "precision": "street",
    "q": "[\"capadosestraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Capadosestraat",
    "area_m2": 64,
@@ -1832,7 +1832,7 @@
    "precision": "street",
    "q": "[\"texelsestraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Texelsestraat",
    "area_m2": 135,
@@ -1880,7 +1880,7 @@
   ],
   "geo": null,
   "geo_q": "[\"3schansstraat\",\"\",\"\",\"rotterdam\"]",
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "3. Schansstraat",
    "area_m2": 102,
@@ -1932,7 +1932,7 @@
    "precision": "street",
    "q": "[\"walravenstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Walravenstraat",
    "area_m2": 77,
@@ -1984,7 +1984,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 90,
@@ -2248,7 +2248,7 @@
    "precision": "address",
    "q": "[\"annablamansingel\",\"125\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Anna Blamansingel 125",
    "area_m2": null,
@@ -2301,7 +2301,7 @@
    "precision": "address",
    "q": "[\"loevesteinlaan\",\"401\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Loevesteinlaan 401",
    "area_m2": 83,
@@ -3202,7 +3202,7 @@
    "precision": "street",
    "q": "[\"jagerstraat\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Jagerstraat",
    "area_m2": 54,
@@ -3467,7 +3467,7 @@
    "precision": "street",
    "q": "[\"regentesselaan\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Regentesselaan",
    "area_m2": 48,
@@ -3520,7 +3520,7 @@
    "precision": "street",
    "q": "[\"parelmoerhorst\",\"\",\"\",\"denhaag\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Parelmoerhorst",
    "area_m2": 92,
@@ -4701,65 +4701,6 @@
   ],
   "price_drop_from": null
  },
- "kamernet:2419824": {
-  "best_tier": "great",
-  "evidence": {
-   "max_persons": "Aantal huurders: 2 personen · Leeftijd: 16 - 99 jaar · Geslacht: Niet belangrijk · Bezigheid: Student, Werkende student, Werkend, Werkzoekend",
-   "students_ok": "Ideaal voor studenten of personen die zoeken naar een tijdelijk bedrijf"
-  },
-  "first_seen": "2026-11-20T08:08:24Z",
-  "flags": [
-   "students_ok",
-   "max_persons:2",
-   "utilities_included"
-  ],
-  "geo": {
-   "lat": 51.91635577,
-   "lon": 4.45082616,
-   "precision": "postcode",
-   "q": "[\"vierambachtsstraat54c01\",\"\",\"3023ap\",\"rotterdam\"]"
-  },
-  "last_seen": "2026-12-03T14:18:40Z",
-  "listing": {
-   "address": "Vierambachtsstraat 54C-01",
-   "area_m2": 90,
-   "available_from": "2026-12-01",
-   "available_until": null,
-   "bedrooms": 2,
-   "city": "rotterdam",
-   "description": "Vierambachtsstraat R'dam\nHierbij aangeboden, een appartement bestaande uit een eerste etage aan de Vierambachtsstraat. Het object beschikt over een volledig ingerichte ruime woonkamer en slaapkamer. Tevens is er een tweede (niet ingerichte) slaapkamer.De douche- en toiletruimte zijn van elkaar gescheiden.\nHet appartement wordt volledig gestoffeerd en gemeubileerd verhuurd. Ideaal voor studenten of personen die zoeken naar een tijdelijk bedrijf. Internet- en televisieverbinding zijn reeds aanwezig.\nDe Vierambachtsstraat is een levendige winkelstraat nabij het stadscentrum van Rotterdam. Vanaf de tramhalte Vierambachtsstraat is het Centraal Station slechts 4 haltes verwijderd. Na inschrijving bij de gemeente kan ook een parkeervergunning worden aangevraagd.\nDe huurprijs bedraagt 1.200 euro . Tevens dient er bij aanvaarding van de huurovereenkomst een bedrag ter beschikking te worden gesteld als borg.\nIndien u nog verdere vragen heeft naar aanleiding van deze advertentie of interesse heeft in het huren van de woning, kunt u mij een bericht sturen.\nVierambachtsstraat R'dam\nThis apartment is located on the Vierambachtsstraat (Rotterdam), one floor above street level. It's equipped with a nice spacious living room and bedroom. Also, there is a second (smaller) bedroom available.\nThis apartment has one main bathroom and a separated restroom.\nThe place is fully furnished (see pictures). Internet and television services are also available. This place is perfect for students or persons who are looking for a temporal place to stay.\nRent for this apartment amounts 1.200 euros/month. When accepting the contract, please be aware that a one-time deposit must be provided.\nIf you have any further questions regarding this advertisement or if you are interested in renting this object, please contact me by sending me a message.",
-   "extra": {
-    "deposit": 1200,
-    "max_persons": 2,
-    "site_facts": "Aantal huurders: 2 personen · Leeftijd: 16 - 99 jaar · Geslacht: Niet belangrijk · Bezigheid: Student, Werkende student, Werkend, Werkzoekend",
-    "site_students_ok": true,
-    "student_house": false
-   },
-   "furnished": "furnished",
-   "image_url": "https://resources.kamernet.nl/image/08b7d49d-7655-417a-9e93-0be3dfd5e87a/resize/422-225",
-   "postcode": "3023AP",
-   "posted_at": null,
-   "price_includes_utilities": true,
-   "price_total": 1200,
-   "property_type": "apartment",
-   "rooms": null,
-   "source": "kamernet",
-   "source_id": "2419824",
-   "title": "Appartement te huur: Vierambachtsstraat",
-   "uid": "kamernet:2419824",
-   "url": "https://kamernet.nl/huren/appartement-rotterdam/vierambachtsstraat/appartement-2419824"
-  },
-  "matches": [
-   {
-    "extra_pp": 0,
-    "persons": 2,
-    "price_pp": 600,
-    "search": "2 people",
-    "tier": "great"
-   }
-  ],
-  "price_drop_from": null
- },
  "kamernet:2421046": {
   "best_tier": "great",
   "evidence": {
@@ -5380,7 +5321,7 @@
    "precision": "address",
    "q": "[\"kareldestouteplein\",\"15a\",\"3082rm\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Karel De Stouteplein 15 A",
    "area_m2": 99,
@@ -5439,7 +5380,7 @@
    "precision": "postcode",
    "q": "[\"kleiweg249a1\",\"\",\"3051xl\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Kleiweg 249 A1",
    "area_m2": 48,
@@ -5498,7 +5439,7 @@
    "precision": "postcode",
    "q": "[\"spoorsingel70b1\",\"\",\"3033gp\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Spoorsingel 70 B1",
    "area_m2": 83,
@@ -5620,7 +5561,7 @@
    "precision": "street",
    "q": "[\"3eschansstraat\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "3e Schansstraat",
    "area_m2": 102,
@@ -5670,7 +5611,7 @@
    "precision": "street",
    "q": "[\"hoekersingel\",\"\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Hoekersingel",
    "area_m2": 86,
@@ -5764,7 +5705,7 @@
    "precision": "address",
    "q": "[\"pasteursingel\",\"25b\",\"\",\"rotterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Pasteursingel 25 B",
    "area_m2": 80,
@@ -5817,7 +5758,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"552\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Bert Haanstrakade 552",
    "area_m2": 77,
@@ -5873,7 +5814,7 @@
    "precision": "address",
    "q": "[\"berthaanstrakade\",\"880\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Bert Haanstrakade 880",
    "area_m2": 73,
@@ -5926,7 +5867,7 @@
    "precision": "address",
    "q": "[\"krijntaconiskade\",\"86\",\"\",\"amsterdam\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Krijn Taconiskade 86",
    "area_m2": 78,
@@ -6215,7 +6156,7 @@
    "precision": "address",
    "q": "[\"mariavincentiastraat\",\"31\",\"2625zk\",\"delft\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Maria Vincentiastraat 31",
    "area_m2": 66,
@@ -7235,7 +7176,7 @@
    "precision": "address",
    "q": "[\"betaplein\",\"68\",\"2321ks\",\"leiden\"]"
   },
-  "last_seen": "2027-01-02T14:17:06Z",
+  "last_seen": "2027-01-02T14:27:04Z",
   "listing": {
    "address": "Betaplein 68",
    "area_m2": 86,
